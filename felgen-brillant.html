@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
+<meta name="format-detection" content="telephone=no">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
@@ -187,8 +188,8 @@ h3{font-family:var(--font-d);font-weight:700;font-size:16px;margin-bottom:8px}
 
 /* Kumulierte Ausschuettung */
 .stepchart{position:relative;display:flex;align-items:flex-end;gap:2.2%;height:230px;margin:30px 4px 8px}
-.stepchart .cap{position:absolute;left:0;right:0;bottom:56.7%;border-top:2px dashed var(--brand);z-index:1}
-.stepchart .capl{position:absolute;right:0;bottom:calc(56.7% + 6px);font-size:10.5px;font-weight:700;color:var(--brand)}
+.stepchart .cap{position:absolute;left:0;right:0;bottom:48.6%;border-top:2px dashed var(--brand);z-index:1}
+.stepchart .capl{position:absolute;left:0;bottom:calc(48.6% + 6px);font-size:10.5px;font-weight:700;color:var(--brand)}
 .scol{flex:1;position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
 .scol .sb{width:100%;height:0;border-radius:7px 7px 3px 3px;background:linear-gradient(180deg,#4b89ef,var(--brand));transition:height .9s ease}
 .view.on .scol .sb{height:var(--h)}
@@ -548,6 +549,7 @@ details.mehr>summary::after{content:'+';flex:none;width:30px;height:30px;border-
 details.mehr[open]>summary::after{content:'\2212'}
 details.mehr>.mehr-in{margin-top:12px}
 details.mehr .rv{opacity:1!important;transform:none!important}
+.bluec a.tel{color:inherit;text-decoration:none}
 </style>
 </head>
 <body>
@@ -559,7 +561,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
     <span>Pitch Deck</span>
   </div>
   <nav class="nav" id="nav"></nav>
-  <div class="foot"><b>Vertraulich</b> · Stand 27. November 2026<br>Planentwurf, kein oeffentliches Angebot</div>
+  <div class="foot"><b>Vertraulich</b> · Stand 5. Dezember 2026<br>Planentwurf, kein oeffentliches Angebot</div>
 </aside>
 
 <header class="top">
@@ -584,7 +586,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
       </div>
       <div class="cta rv" style="--i:5">
         <button class="btn bw" data-go="2">Pitch ansehen →</button>
-        <button class="btn bg" data-go="20">Zum Angebot</button>
+        <button class="btn bg" data-go="19">Zum Angebot</button>
       </div>
       <p class="tref rv" style="--i:6">Vertrauen uns: VS Spezialmöbelfabrik · Porsche Zentrum Würzburg · Jaguar Land Rover Würzburg</p>
     </div>
@@ -705,16 +707,18 @@ details.mehr .rv{opacity:1!important;transform:none!important}
 <section class="view" id="s4" data-t="Erlösmodell">
   <div class="shead">
     <div class="eyebrow rv" style="--i:0">05 · Erlösmodell</div>
-    <h2 class="rv" style="--i:1">Vier Einnahmequellen,<br>eine Produktion, eine Marke.</h2>
+    <h2 class="rv" style="--i:1">Sechs Einnahmequellen,<br>eine Produktion, eine Marke.</h2>
     <p class="lead rv" style="--i:2">Alle Zahlen ohne Mehrwertsteuer. "Bleibt übrig" heißt: Verkaufspreis abzüglich Material und Wareneinkauf, bevor Personal und laufende Kosten bezahlt werden.</p>
   </div>
   <div class="g2">
     <div class="card rv" style="--i:3"><h3><span class="dm">01</span>Aufbereitung für Kunden</h3><p>Das Kerngeschäft seit 2019. Der durchschnittliche Aufbereitungspreis je Satz ist von rund <b>350 € im Jahr 2019</b> auf <b>aktuell 750 €</b> gestiegen. Mit der neuen Fertigung und größerer Fertigungstiefe planen wir mit <b>900 € je Satz</b>, davon bleiben rund <b>658 €</b> übrig. Etwa drei Viertel unserer Produktion.</p><div style="display:flex;gap:10px;align-items:flex-end;margin-top:12px"><div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><div style="font-family:var(--font-d);font-weight:800;font-size:13px;color:var(--brand)">350 €</div><div style="width:100%;height:52px;display:flex;align-items:flex-end"><div style="width:100%;height:39%;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--brand),#5b8cf0)"></div></div><div style="font-size:10.5px;color:var(--mut)">2019</div></div><div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><div style="font-family:var(--font-d);font-weight:800;font-size:13px;color:var(--brand)">750 €</div><div style="width:100%;height:52px;display:flex;align-items:flex-end"><div style="width:100%;height:83%;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--brand),#5b8cf0)"></div></div><div style="font-size:10.5px;color:var(--mut)">heute</div></div><div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px"><div style="font-family:var(--font-d);font-weight:800;font-size:13px;color:var(--brand)">900 €</div><div style="width:100%;height:52px;display:flex;align-items:flex-end"><div style="width:100%;height:100%;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--brand),#5b8cf0)"></div></div><div style="font-size:10.5px;color:var(--mut)">Ziel</div></div></div><p class="small" style="margin-top:8px">Durchschnittlicher Netto-Satzpreis in der Aufbereitung. Verkaufte Sätze aus dem eigenen Handel liegen darüber, der Mischpreis über alle Aufträge damit ebenfalls.</p></div>
     <div class="card rv" style="--i:4"><h3><span class="dm">02</span>Reines Glanzdrehen</h3><p><b>639 € je Satz ohne MwSt</b> (Endkundenpreis 760 €), davon bleiben rund <b>616 €</b> übrig. Läuft dreimal schneller durch die Anlage als ein Neuaufbau (rund 13 statt bis zu 48 Minuten) und hebt damit die Tageskapazität.</p></div>
-    <div class="card rv" style="--i:5"><h3><span class="dm">03</span>Eigener Felgenhandel</h3><p>Wir kaufen gebrauchte Sätze für <b>500 bis 1.000 €</b>, bereiten sie auf und verkaufen sie für <b>1.300 bis 2.000 €</b>. Je Satz bleiben 522 bis 690 € übrig. Konstant 5 Sätze pro Tag, wächst über Einkaufskapital und braucht <b>keine Werbung</b>.</p></div>
-    <div class="card rv" style="--i:6"><h3><span class="dm">04</span>Reifen, Sensoren &amp; Zubehör</h3><p>Unser Ziel: <b>Jeder zweite Satz, den wir selbst verkaufen, geht als fertiges Komplettrad raus.</b> Bei rund 5 verkauften Sätzen am Tag sind das rund 2,5 Sätze mit Reifen, gemeint ist also der eigene Handel, nicht die gesamte Produktion. Preise für den Kunden: Reifenmontage und Wuchten 30 € je Felge, Versiegelung 199 € je Satz, Reifen und Drucksensoren je nach Fahrzeug tagesaktuell kalkuliert. Dazu wächst eine eigene Pflegeserie unter der Marke Felgen Brillant.</p></div>
+    <div class="card rv" style="--i:5"><h3><span class="dm">03</span>Eigener Felgenhandel</h3><p>Wir kaufen gebrauchte Sätze für <b>500 bis 1.000 €</b>, bereiten sie auf und verkaufen sie für <b>1.300 bis 2.000 €</b>. Je Satz bleiben 522 bis 690 € übrig. Konstant 5 Sätze pro Tag, wächst über Einkaufskapital.</p></div>
+    <div class="card rv" style="--i:6"><h3><span class="dm">04</span>Reifen, Sensoren &amp; Zubehör</h3><p>Unser Ziel: <b>Jeder zweite Satz, den wir selbst verkaufen, geht als fertiges Komplettrad raus.</b> Bei rund 5 verkauften Sätzen am Tag sind das rund 2,5 Sätze mit Reifen, gemeint ist also der eigene Handel, nicht die gesamte Produktion. Preise für den Kunden: Reifenmontage und Wuchten 30 € je Felge, Versiegelung 199 € je Satz, Reifen und Drucksensoren je nach Fahrzeug tagesaktuell kalkuliert.</p></div>
+    <div class="card rv" style="--i:7"><h3><span class="dm">05</span>Einlagerung &amp; Rad-Komplettservice</h3><p>Alles rund ums Rad aus einer Hand, vor allem für <b>Firmenflotten und Exklusivkunden</b>: Einlagern, Radwechsel, Wuchten, Reifen, Richten, Instandsetzung vor der Leasingrückgabe und Pflege. Platz für rund <b>1.000 Radsätze</b>, bevorzugt Flottenfahrzeuge, <b>50 € je Satz und Saison</b>. Radwechsel zweimal im Jahr für 30 €, mit Wuchten 50 € (rund 80 Prozent mit Wuchten). Rund 20 Prozent der eingelagerten Sätze brauchen jedes Jahr neue Reifen, je Satz bleiben rund <b>130 €</b>. Dazu rund <b>500 Komplettradsätze im Jahr</b> mit Zubehörfelgen für den normalen Reifenhandel, mit Felgen und Sensoren bleiben rund <b>250 €</b> je Satz. Viele geleaste Flottenfahrzeuge haben nur einen Radsatz, den zweiten Winter- oder Sommersatz liefern wir.</p></div>
+    <div class="card rv" style="--i:8"><h3><span class="dm">06</span>Eigene Pflegeserie</h3><p>Felgenreiniger, Pflegespray, Bürsten und Schwämme unter der Marke <b>Felgen Brillant</b>, gefertigt von einem Lohnhersteller, verkauft im Shop und vor Ort. Die 500-ml-Dose für <b>14,90 €</b> (12,52 € netto) liegt im Rahmen der Markenhersteller, die je nach Sorte 11 bis 17 € kosten. Start mit 1 bis 2 Dosen am Tag, nach einem Jahr rund <b>20 Dosen am Tag</b> plus Zubehör. Langfristig soll Felgen Brillant als Marke im gesamten Reifen- und Felgenmarkt stehen.</p></div>
   </div>
-  <div class="card tintc rv" style="--i:7;margin-top:16px">
+  <div class="card tintc rv" style="--i:9;margin-top:16px">
     <h3><span class="dm">★</span>Unser Einkaufsvorteil, einfach erklärt</h3>
     <p>Ein Händler muss genau die Felge in genau der Farbe einkaufen, die sein Kunde will. <b>Wir nicht.</b> Wir kaufen günstig ein, was verfügbar ist, auch beschädigt oder in unbeliebter Farbe, und stellen daraus genau das Produkt her, das der Markt gerade verlangt: Original-Optik, Schwarz, Zweifarbig oder Trendfarbe. Dadurch können wir aus viel mehr Angeboten auswählen und Trends schneller bedienen als jeder reine Händler.</p>
   </div>
@@ -740,7 +744,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
   <div class="g3" style="margin-top:16px">
     <div class="card rv" style="--i:4"><h3><span class="dm">★</span>Google 5,0 von 5</h3><p><b>159 Bewertungen</b>, ausnahmslos Bestnote. Qualität, die Kunden öffentlich bestätigen.</p></div>
     <div class="card rv" style="--i:5"><h3><span class="dm">▶</span>Reichweite nebenbei</h3><p>Top-Video mit <b>220.000 Aufrufen</b>, über 20.600 Likes auf TikTok, rund 3.900 plus 2.400 Follower auf TikTok und Instagram, alles nebenbei aufgebaut.</p></div>
-    <div class="card rv" style="--i:6"><h3><span class="dm">◆</span>Der Sprung, offen benannt</h3><p>2025 lag der Umsatz bei <b>382 T€</b>, für 2026 zeichnen sich laut BWA bis September rund <b>450 bis 463 T€</b> ab. Gemessen an dieser Hochrechnung ist die Start-Stufe mit 4,83 Mio. € gut das <b>Zehnfache</b>, die Ziel-Stufe gut das Fünfzehnfache. In Sätzen gerechnet: Heute fertigen wir rund 340 bis 370 Sätze im Jahr, die Start-Stufe mit 4.080 Sätzen ist das <b>11- bis 12-Fache</b>. Woher jeder einzelne Satz kommt, zeigt die Folie „Auftragsquellen“.</p></div>
+    <div class="card rv" style="--i:6"><h3><span class="dm">◆</span>Der Sprung, offen benannt</h3><p>2025 lag der Umsatz bei <b>382 T€</b>, für 2026 zeichnen sich laut BWA bis September rund <b>450 bis 463 T€</b> ab. Gemessen an dieser Hochrechnung ist die Start-Stufe mit 5,36 Mio. € knapp das <b>Zwölffache</b>, die Ziel-Stufe gut das Siebzehnfache. Darin enthalten sind Einlagerung, Radservice und die eigene Pflegeserie. In Sätzen gerechnet: Heute fertigen wir rund 340 bis 370 Sätze im Jahr, die Start-Stufe mit 4.080 Sätzen ist das <b>11- bis 12-Fache</b>. Woher jeder einzelne Satz kommt, zeigt die Folie „Auftragsquellen“.</p></div>
   </div>
   <div class="g2" style="margin-top:16px;align-items:start">
     <div class="rv" style="--i:7">
@@ -758,7 +762,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
   <div class="shead">
     <div class="eyebrow rv" style="--i:0">07 · Proof of Concept 2026</div>
     <h2 class="rv" style="--i:1">Erste Belege aus 2026:<br>Das Konzept funktioniert im Kleinen.</h2>
-    <p class="lead rv" style="--i:2">Was dieser Plan beschreibt, läuft 2026 schon im Kleinen: Unternehmen mit Fuhrpark werden Kunden, Werbung bringt messbar Verkäufe, die eigene Reichweite wächst jede Woche. Das sind erste Belege, noch kein Nachweis für die volle Auslastung: Den liefern schriftliche Abnahmezusagen und die Meilensteine im Fahrplan.</p>
+    <p class="lead rv" style="--i:2">Was dieser Plan beschreibt, läuft 2026 schon im Kleinen: Unternehmen mit Fuhrpark werden Kunden, Werbung bringt messbar Verkäufe, die eigene Reichweite wächst jede Woche. Das sind erste Belege im kleinen Maßstab. Die volle Auslastung baut sich mit dem Ausbau Schritt für Schritt auf, wie im Fahrplan beschrieben.</p>
   </div>
   <div class="stats" style="margin-top:0">
     <div class="stat gc rv" style="--i:3"><div class="v">2</div><div class="l">neue Geschäftskunden: VS mit ersten Aufträgen, EBM-Papst mündlich zugesagt, dazu Roto im Gespräch</div></div>
@@ -811,7 +815,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
     <div class="card bluec rv" style="--i:11">
       <h3><span class="dm">!</span>Was jetzt fehlt</h3>
       <p style="margin-bottom:8px">Offen gerechnet: Bisher liegen die Werbekosten bei rund <b>164 € je Verkauf</b> (1.149 € für 7 Verkäufe über Google und Meta). Kampagnen brauchen am Anfang Zeit, um Daten zu sammeln und zu lernen. Danach rechnen wir, zusammen mit der organischen Reichweite, mit rund <b>50 € je Neukunde</b>.</p>
-      <p>Die Nachfrage lässt sich mit kleinem Budget gezielt auslösen, bei Endkunden wie bei Unternehmen. Der nächste Schritt sind <b>schriftliche Abnahmezusagen mit Stückzahlen</b>. Mit der Finanzierung wird aus den ersten Belegen der Betrieb im großen Maßstab.</p>
+      <p>Die Nachfrage lässt sich mit kleinem Budget gezielt auslösen, bei Endkunden wie bei Unternehmen. Mit der Finanzierung wird aus den ersten Belegen der Betrieb im großen Maßstab.</p>
     </div>
   </div>
 </section>
@@ -890,7 +894,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
   </div>
   <div class="g3">
     <div class="card rv" style="--i:3"><h3><span class="dm">01</span>Eigener Handel</h3><p><b>1.200 Sätze pro Jahr, konstant.</b> Aufbereitete Kompletträder, verkauft direkt an Endkunden über Shop und Plattformen. Rund 29 Prozent des Start-Volumens sind damit gesichert.</p></div>
-    <div class="card rv" style="--i:4"><h3><span class="dm">02</span>Geschäftskunden</h3><p>Autohäuser, Leasingfirmen, Werkstätten und Unternehmen mit Fuhrpark. Wächst über unseren <b>Vertriebsmitarbeiter</b>: von 5 Partnern heute auf 30 nach Jahr 1, also etwa ein neuer Partner alle zwei Wochen. Rechenbasis: <b>1 Satz je Woche und Partner</b>. Das ist ein Zielwert, kein heutiger Wert: Porsche Zentrum Würzburg bringt heute rund einen Satz im Monat. Die 5 Partner heute: drei langjährige (Porsche Zentrum Würzburg, Jaguar Land Rover Würzburg, A.M.T Königshofen), dazu VS mit ersten Aufträgen und EBM-Papst mit mündlicher Zusage. Roto ist im Gespräch. Mit dem heutigen Schnitt kämen 30 Partner auf deutlich weniger als 1.500 Sätze im Jahr. Deshalb sichern wir den höheren Wert vor dem Start über <b>Rahmenverträge mit Abnahmezusagen</b> ab.</p></div>
+    <div class="card rv" style="--i:4"><h3><span class="dm">02</span>Geschäftskunden</h3><p>Autohäuser, Leasingfirmen, Werkstätten und Unternehmen mit Fuhrpark. Wächst über unseren <b>Vertriebsmitarbeiter</b>: von 5 Partnern heute auf 30 nach Jahr 1, also etwa ein neuer Partner alle zwei Wochen. Rechenbasis: <b>1 Satz je Woche und Partner</b>. Das ist ein Zielwert, kein heutiger Wert: Porsche Zentrum Würzburg bringt heute rund einen Satz im Monat. Die 5 Partner heute: drei langjährige (Porsche Zentrum Würzburg, Jaguar Land Rover Würzburg, A.M.T Königshofen), dazu VS mit ersten Aufträgen und EBM-Papst mit mündlicher Zusage. Roto ist im Gespräch. Die Planzahlen sind eine Rechnung für den Ausbau: Sie setzen voraus, dass wir deutlich mehr Geschäftskunden gewinnen als heute.</p></div>
     <div class="card rv" style="--i:5"><h3><span class="dm">03</span>Endkunden</h3><p>Über Werbung, die eigene Reichweite und Partner aus der Autoszene. Kalkuliert mit <b>höchstens 50 € Werbekosten je Neukunde</b>, das Budget wächst mit dem Ziel mit: 66 bis 165 T€ pro Jahr.</p></div>
   </div>
   <div class="card rv" style="--i:6;margin-top:16px">
@@ -913,7 +917,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
   </div>
   <div class="card bluec rv" style="--i:9;margin-top:16px">
     <h3><span class="dm">+</span>Zusätzliches Potenzial: Radsätze für Leasingflotten und Firmenkunden</h3>
-    <p>Unternehmen, die regelmäßig neue Fahrzeuge anschaffen oder ihre Flotte erneuern, brauchen oft zusätzlich einen Sommer- oder Winterradsatz. Daraus entsteht eine laufende Nachfrage nach <b>kompletten Radsätzen</b>, die wir gezielt bedienen können. Erste Unternehmen, darunter EBM-Papst, haben bereits angefragt, ob sie komplette Radsätze über uns beziehen können. Einzelne Firmen haben einen Bedarf von <b>rund 40 Komplettradsätzen im Jahr</b>. So entsteht neben der Aufbereitung ein zusätzlicher, planbarer Umsatzbereich mit langfristigen Firmenkunden. <b>Dieses Potenzial ist in den Planzahlen noch nicht enthalten.</b></p>
+    <p>Unternehmen, die regelmäßig neue Fahrzeuge anschaffen oder ihre Flotte erneuern, brauchen oft zusätzlich einen Sommer- oder Winterradsatz. Daraus entsteht eine laufende Nachfrage nach <b>kompletten Radsätzen</b>, die wir gezielt bedienen können. Erste Unternehmen, darunter EBM-Papst, haben bereits angefragt, ob sie komplette Radsätze über uns beziehen können. Einzelne Firmen haben einen Bedarf von <b>rund 40 Komplettradsätzen im Jahr</b>. So entsteht neben der Aufbereitung ein zusätzlicher, planbarer Umsatzbereich mit langfristigen Firmenkunden. <b>Ein erster Teil davon ist jetzt eingeplant:</b> rund 500 Komplettradsätze im Jahr im Radservice (Folie „Erlösmodell“). Größere Flottenaufträge darüber hinaus sind nicht enthalten.</p>
   </div>
 </section>
 
@@ -1952,21 +1956,23 @@ details.mehr .rv{opacity:1!important;transform:none!important}
   <div class="shead">
     <div class="eyebrow rv" style="--i:0">16 · Mittelverwendung</div>
     <h2 class="rv" style="--i:1">1,7 Mio. €, Position für Position<br>aufgeschlüsselt.</h2>
-    <p class="lead rv" style="--i:2">Bewusst in einer Summe statt in Häppchen: Maschinen, Halle und Team müssen komplett stehen, bevor die Ziele erreichbar sind. Der Puffer ist fest eingebaut, jeder Block lässt sich aufklappen.</p>
+    <p class="lead rv" style="--i:2">Bewusst in einer Summe statt in Häppchen: Maschinen, Halle und Team müssen komplett stehen, bevor die Ziele erreichbar sind. Der Puffer ist fest eingebaut, jeder Block lässt sich aufklappen. Unten: die Personalkosten Stufe für Stufe.</p>
   </div>
   <div class="g3" style="margin-bottom:16px">
-    <div class="card rv" style="--i:3"><h3><span class="dm">✓</span>Werthaltig angelegt</h3><p><b>795 T€ fließen in Maschinen und Einrichtung</b>, also in bleibende Werte, nicht in Anlaufverluste.</p></div>
+    <div class="card rv" style="--i:3"><h3><span class="dm">✓</span>Werthaltig angelegt</h3><p><b>865 T€ fließen in Maschinen und Einrichtung</b>, also in bleibende Werte, nicht in Anlaufverluste.</p></div>
     <div class="card rv" style="--i:4"><h3><span class="dm">✓</span>Schnell im Plus</h3><p>Gewinnschwelle nach <b>4 Monaten</b>, keine jahrelange Verlustphase wie bei typischen Beteiligungen.</p></div>
-    <div class="card rv" style="--i:5"><h3><span class="dm">✓</span>Mit Sicherheitsnetz</h3><p><b>300 T€ Liquiditätspuffer plus freie Reserve</b>: Der Plan verträgt rund 5 Monate Verzögerung.</p></div>
+    <div class="card rv" style="--i:5"><h3><span class="dm">✓</span>Mit Sicherheitsnetz</h3><p><b>300 T€ Liquiditätspuffer plus freie Reserve</b>: Der Plan verträgt rund 4 Monate Verzögerung.</p></div>
   </div>
   <div class="acc rv" style="--i:6">
-    <div class="ac"><button class="h"><span class="dm">1</span>Maschinen &amp; Anlagen<span class="sum">428 T€</span><span class="ar">+</span></button>
+    <div class="ac"><button class="h"><span class="dm">1</span>Maschinen &amp; Anlagen<span class="sum">463 T€</span><span class="ar">+</span></button>
       <div class="bwrap"><div class="b"><div class="inner"><table><tbody>
         <tr><td>Beschichtungsstraße (3 Stationen mit Ofen)</td><td class="num">150 bis 200 T€</td></tr>
         <tr><td>Entlackungsanlage</td><td class="num">48 T€</td></tr>
         <tr><td>2. Glanzdreh-Maschine (1 vorhanden)</td><td class="num">40 T€</td></tr>
         <tr><td>Nassstrahlkabine + Strahlanlage</td><td class="num">40 T€</td></tr>
+        <tr><td>8 Einzelöfen für Einzelfelgen und Sonderwünsche</td><td class="num">20 T€</td></tr>
         <tr><td>Reifenmontage, Vorbereitung, Richtbank, Schweißgerät</td><td class="num">33 T€</td></tr>
+        <tr><td>2. Montier- und Wuchtplatz für Radwechsel und Reifenservice</td><td class="num">15 T€</td></tr>
         <tr><td>Werkzeuge, Kleinausrüstung, Reserve</td><td class="num">≈ 92 T€</td></tr>
       </tbody></table><p style="margin-top:8px">Die 3. Glanzdreh-Maschine (40 T€) und die 2. Entlackungsanlage (48 T€) kommen ab der Basis-Stufe und werden <b>aus dem laufenden Gewinn</b> bezahlt, sie erhöhen die Runde nicht.</p></div></div></div>
     </div>
@@ -1980,9 +1986,10 @@ details.mehr .rv{opacity:1!important;transform:none!important}
         <tr><td>Brandschutz, Heizung, Kameras &amp; Alarm</td><td class="num">26 T€</td></tr>
       </tbody></table><p style="margin-top:8px">In der Halle an der Bahnhofstraße sind Betonboden und Beleuchtung bereits vorhanden, dadurch können einzelne Posten niedriger ausfallen.</p></div></div></div>
     </div>
-    <div class="ac"><button class="h"><span class="dm">3</span>Lager &amp; Verpackung<span class="sum">131 T€</span><span class="ar">+</span></button>
+    <div class="ac"><button class="h"><span class="dm">3</span>Lager &amp; Verpackung<span class="sum">166 T€</span><span class="ar">+</span></button>
       <div class="bwrap"><div class="b"><div class="inner"><table><tbody>
         <tr><td>Lagersystem für 500 Sätze auf 4 Ebenen</td><td class="num">45 T€</td></tr>
+        <tr><td>Reifen- und Radregale für rund 1.000 eingelagerte Radsätze</td><td class="num">35 T€</td></tr>
         <tr><td>Stapler + elektrische Ameise</td><td class="num">25 T€</td></tr>
         <tr><td>Packstationen + Fördertechnik</td><td class="num">18 T€</td></tr>
         <tr><td>Umreifungs- und Wickelmaschine</td><td class="num">25 T€</td></tr>
@@ -1995,13 +2002,14 @@ details.mehr .rv{opacity:1!important;transform:none!important}
         <tr><td>Website, Konfigurator, Automatisierung</td><td class="num">30 T€</td></tr>
       </tbody></table></div></div></div>
     </div>
-    <div class="ac"><button class="h"><span class="dm">5</span>Einmaliger Aufbau<span class="sum">126 T€</span><span class="ar">+</span></button>
+    <div class="ac"><button class="h"><span class="dm">5</span>Einmaliger Aufbau<span class="sum">136 T€</span><span class="ar">+</span></button>
       <div class="bwrap"><div class="b"><div class="inner"><table><tbody>
         <tr><td>Schulungen für Team und Führung</td><td class="num">25 T€</td></tr>
         <tr><td>Eröffnung &amp; Start-Werbung</td><td class="num">20 T€</td></tr>
         <tr><td>Beratung, Anwalt, Genehmigungen</td><td class="num">35 T€</td></tr>
         <tr><td>Startbestände (Material, Ersatzteile, Verpackung)</td><td class="num">30 T€</td></tr>
         <tr><td>Beschilderung &amp; Markenauftritt, Umzug</td><td class="num">16 T€</td></tr>
+        <tr><td>Eigene Pflegeserie: Etiketten, Gestaltung, erste Produktion</td><td class="num">10 T€</td></tr>
       </tbody></table></div></div></div>
     </div>
     <div class="ac"><button class="h"><span class="dm">6</span>Warenlager, Kaution &amp; Stammkapital<span class="sum">240 T€</span><span class="ar">+</span></button>
@@ -2011,10 +2019,10 @@ details.mehr .rv{opacity:1!important;transform:none!important}
         <tr><td>Hallenkaution</td><td class="num">15 T€</td></tr>
       </tbody></table><p style="margin-top:8px">Das ist gebundenes Geld, kein verbrauchtes: Es steckt in Ware und Sicherheiten. Die 200 T€ entsprechen rund einem Vierteljahr Einkaufsvolumen für den eigenen Handel (1.200 Sätze im Jahr). Der Bestand dreht mehrfach im Jahr, deshalb reicht dieser Betrag dauerhaft.</p></div></div></div>
     </div>
-    <div class="ac"><button class="h"><span class="dm">7</span>Liquiditätspuffer &amp; freie Reserve<span class="sum">≈ 538 T€</span><span class="ar">+</span></button>
-      <div class="bwrap"><div class="b"><div class="inner"><p><b>300 T€ fester Puffer</b> für die Anlaufphase plus <b>≈ 238 T€ freie Reserve</b> aus der Aufrundung der Runde auf 1,7 Mio. €. Zusammen der Grund, warum der Plan rund 5 Monate Verzögerung verkraftet.</p></div></div></div>
+    <div class="ac"><button class="h"><span class="dm">7</span>Liquiditätspuffer &amp; freie Reserve<span class="sum">≈ 458 T€</span><span class="ar">+</span></button>
+      <div class="bwrap"><div class="b"><div class="inner"><p><b>300 T€ fester Puffer</b> für die Anlaufphase plus <b>≈ 158 T€ freie Reserve</b> aus der Aufrundung der Runde auf 1,7 Mio. €. Aus der Reserve kommen auch die 80 T€ für Einzelöfen, Radservice und Pflegeserie, die Runde bleibt bei 1,7 Mio. €. Zusammen der Grund, warum der Plan rund 4 Monate Verzögerung verkraftet.</p></div></div></div>
     </div>
-    <div class="ac"><button class="h"><span class="dm">◆</span>Laufende Kosten pro Jahr (ohne Personal)<span class="sum">≈ 529 T€ + Werbung</span><span class="ar">+</span></button>
+    <div class="ac"><button class="h"><span class="dm">◆</span>Laufende Kosten pro Jahr (ohne Personal, siehe unten)<span class="sum">≈ 529 T€ + Werbung</span><span class="ar">+</span></button>
       <div class="bwrap"><div class="b"><div class="inner"><table><tbody>
         <tr><td>Sicherheitsreserve für Unvorhergesehenes</td><td class="num">150 T€</td></tr>
         <tr><td>Strom, Gas, Wasser <span class="tag ok">Angebot</span></td><td class="num">84 T€</td></tr>
@@ -2026,8 +2034,39 @@ details.mehr .rv{opacity:1!important;transform:none!important}
         <tr><td>Steuerberater, IT, Warenwirtschaft, Gebäude</td><td class="num">46 T€</td></tr>
         <tr><td>Werbung (wächst mit der Stufe)</td><td class="num">66 bis 165 T€</td></tr>
         <tr><td>Video- und Content-Team (extern)</td><td class="num">60 T€</td></tr>
-      </tbody></table><p style="margin-top:8px">Transparenz: Erst zwei Positionen sind mit echten Angeboten belegt, der Rest ist bewusst vorsichtig geschätzt. Vor dem Notartermin werden alle großen Posten mit Angeboten unterlegt.</p></div></div></div>
+      </tbody></table><p style="margin-top:8px">Zwei Positionen sind mit echten Angeboten belegt, der Rest ist bewusst vorsichtig geschätzt.</p></div></div></div>
     </div>
+  </div>
+
+  <div class="card rv" style="--i:7;margin-top:16px">
+    <h3><span class="dm">◆</span>Personalkosten: so wächst das Team, so wachsen die Kosten</h3>
+    <p style="margin-bottom:10px">Personal ist kein Posten der Runde, sondern wird aus dem laufenden Umsatz bezahlt. In den ersten Monaten, solange die neue Anlage noch nicht läuft, trägt der Liquiditätspuffer die Lücke. Alle Werte inklusive Arbeitgeberabgaben, beider Geschäftsführergehälter (je 100 T€ im Jahr) und Aushilfen.</p>
+    <div class="g2" style="align-items:start">
+      <div>
+        <table>
+          <thead><tr><th>Jahr 1</th><th>Köpfe</th><th>Personal je Monat</th></tr></thead>
+          <tbody>
+            <tr><td>Monat 1 bis 3 · Aufbau</td><td class="num">5</td><td class="num">≈ 30 T€</td></tr>
+            <tr><td>Monat 4 bis 6 · Inbetriebnahme</td><td class="num">6 bis 9</td><td class="num">≈ 43 T€</td></tr>
+            <tr><td>Monat 7 bis 9 · Hochlauf</td><td class="num">10 bis 11</td><td class="num">≈ 55 T€</td></tr>
+            <tr><td>Monat 10 bis 12 · Start-Stufe</td><td class="num">12</td><td class="num">≈ 64 T€</td></tr>
+            <tr><td><b>Jahr 1 gesamt</b></td><td></td><td class="num"><b>≈ 0,58 Mio. €</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <table>
+          <thead><tr><th>Stufe</th><th>Köpfe</th><th>Personal / Jahr</th><th>Anteil am Umsatz</th></tr></thead>
+          <tbody>
+            <tr><td><b>Start</b> · 17 Sätze</td><td class="num">12</td><td class="num">≈ 0,78 Mio. €</td><td class="num">15 %</td></tr>
+            <tr><td><b>Basis</b> · 22 Sätze</td><td class="num">16</td><td class="num">≈ 1,01 Mio. €</td><td class="num">15 %</td></tr>
+            <tr><td><b>Ziel</b> · 28 Sätze</td><td class="num">19</td><td class="num">≈ 1,11 Mio. €</td><td class="num">14 %</td></tr>
+            <tr><td><b>Ausbau</b> · 35 Sätze</td><td class="num">22</td><td class="num">≈ 1,27 Mio. €</td><td class="num">14 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="small" style="margin-top:10px">Ab Monat 4 kommt ein Reifenmonteur für Einlagerung und Radservice dazu, in der Radwechsel-Saison mit Aushilfen. Ab der Basis-Stufe ergänzt eine kaufmännische Leitung mit Prokura das Team. Die Personalkosten wachsen langsamer als der Umsatz, ihr Anteil bleibt bei 14 bis 15 Prozent.</p>
   </div>
 </section>
 
@@ -2046,14 +2085,26 @@ details.mehr .rv{opacity:1!important;transform:none!important}
   <div class="pane cur" id="z1">
     <div class="seg" id="seg" role="tablist" aria-label="Ausbaustufe wählen"></div>
     <div class="stagegrid">
-      <div class="sgc"><div class="t">Umsatz pro Jahr</div><div class="v tnum"><span id="k_um">4,83</span> Mio. €</div><div class="bbar"><i class="u" id="b_um" style="--w:57%;width:var(--w)"></i></div><div class="sub">bei <b id="k_sz">17</b> Sätzen am Tag, 240 Produktionstage</div></div>
-      <div class="sgc"><div class="t">Betriebsgewinn (EBITDA)</div><div class="v tnum" style="color:var(--good)"><span id="k_eb">0,99</span> Mio. €</div><div class="bbar"><i class="e" id="b_eb" style="--w:35%;width:var(--w)"></i></div><div class="sub">Marge <b id="k_ma">20</b> % vom Umsatz</div></div>
-      <div class="sgc"><div class="t">Vorsichtig gerechnet</div><div class="v tnum"><span id="k_ko">0,81</span> Mio. €</div><div class="bbar"><i class="e" id="b_ko" style="--w:28%;width:var(--w);opacity:.55"></i></div><div class="sub">mit Abschlägen auf Handel, Reifen und alle ungesicherten Kosten</div></div>
-      <div class="sgc mini"><div class="t">Mitarbeiter</div><div class="v tnum" id="k_mi">11</div><div class="sub">inkl. Ausfallpuffer über Aushilfen</div></div>
-      <div class="sgc mini"><div class="t">Geschäftskunden-Partner</div><div class="v tnum" id="k_ha">30</div><div class="sub">je ≈ 1 Satz pro Woche</div></div>
+      <div class="sgc"><div class="t">Umsatz pro Jahr</div><div class="v tnum"><span id="k_um">5,36</span> Mio. €</div><div class="bbar"><i class="u" id="b_um" style="--w:57%;width:var(--w)"></i></div><div class="sub">bei <b id="k_sz">17</b> Sätzen am Tag, 240 Produktionstage, mit Radservice und Pflegeserie</div></div>
+      <div class="sgc"><div class="t">Betriebsgewinn (EBITDA)</div><div class="v tnum" style="color:var(--good)"><span id="k_eb">1,16</span> Mio. €</div><div class="bbar"><i class="e" id="b_eb" style="--w:37%;width:var(--w)"></i></div><div class="sub">Marge <b id="k_ma">22</b> % vom Umsatz</div></div>
+      <div class="sgc"><div class="t">Vorsichtig gerechnet</div><div class="v tnum"><span id="k_ko">0,93</span> Mio. €</div><div class="bbar"><i class="e" id="b_ko" style="--w:29%;width:var(--w);opacity:.55"></i></div><div class="sub">mit Abschlägen auf Handel, Reifen und alle ungesicherten Kosten</div></div>
+      <div class="sgc mini"><div class="t">Mitarbeiter</div><div class="v tnum" id="k_mi">12</div><div class="sub">inkl. Ausfallpuffer über Aushilfen</div></div>
+      <div class="sgc mini"><div class="t">Geschäftskunden-Partner</div><div class="v tnum" id="k_ha">30</div><div class="sub">Rechenwert ≈ 1 Satz pro Woche je Partner, heute weniger</div></div>
       <div class="sgc mini"><div class="t">Werbebudget</div><div class="v tnum"><span id="k_ad">66</span> T€</div><div class="sub">bei max. 50 € je Neukunde</div></div>
     </div>
     <p class="note rv" style="--i:4">Beide Rechnungen, die normale und die vorsichtige, liegen je Stufe nur 1 bis 2 Prozentpunkte auseinander. Das Ergebnis hängt also nicht an einer einzelnen wackligen Annahme.</p>
+    <div class="card rv" style="--i:5;margin-top:16px">
+      <h3><span class="dm">+</span>Darin enthalten: Radservice, Einlagerung und Pflegeserie</h3>
+      <table>
+        <thead><tr><th>Stufe</th><th>Eingelagerte Radsätze</th><th>Komplettradsätze im Jahr</th><th>Umsatz</th><th>Betriebsgewinn</th></tr></thead>
+        <tbody>
+          <tr><td><b>Start</b></td><td class="num">500</td><td class="num">250</td><td class="num">0,53 Mio. €</td><td class="num">0,17 Mio. €</td></tr>
+          <tr><td><b>Basis</b></td><td class="num">800</td><td class="num">400</td><td class="num">0,79 Mio. €</td><td class="num">0,26 Mio. €</td></tr>
+          <tr><td><b>Ziel und Ausbau</b></td><td class="num">1.000</td><td class="num">500</td><td class="num">0,96 Mio. €</td><td class="num">0,32 Mio. €</td></tr>
+        </tbody>
+      </table>
+      <p class="small" style="margin-top:10px">Einlagerung 50 € je Satz und Saison, Radwechsel zweimal im Jahr (30 €, mit Wuchten 50 €, rund 80 Prozent mit Wuchten), 20 Prozent der eingelagerten Sätze bekommen jedes Jahr neue Reifen (Ø 650 € netto, 130 € Marge), Komplettradsätze mit Zubehörfelgen Ø 1.100 € netto mit 250 € Marge. Pflegeserie mit 20 Dosen am Tag an 300 Verkaufstagen, 12,52 € netto bei rund 3,50 € Herstellkosten je Dose (Annahme bis zum Herstellerangebot), dazu Zubehör. Abgezogen sind ein Reifenmonteur und saisonale Aushilfen (55 bis 75 T€ im Jahr). Bei Reifen und Kompletträdern kaufen wir erst nach Auftrag beim Großhandel ein, es entsteht kein eigenes Reifenlager.</p>
+    </div>
   </div>
 
   <div class="pane" id="z2">
@@ -2061,25 +2112,25 @@ details.mehr .rv{opacity:1!important;transform:none!important}
       <h3><span class="dm">◆</span>Betriebsgewinn je Monat im ersten Jahr (T€)</h3>
       <div class="mchart">
         <div class="zero"></div><div class="zl">0</div>
-        <div class="mcol"><div class="mb neg" style="--h:49.0%"></div><div class="mv" style="top:calc(47.4% + 49.0% + 4px)">−98</div><div class="ml">1</div></div>
-        <div class="mcol"><div class="mb neg" style="--h:39.0%"></div><div class="mv" style="top:calc(47.4% + 39.0% + 4px)">−78</div><div class="ml">2</div></div>
-        <div class="mcol"><div class="mb neg" style="--h:19.0%"></div><div class="mv" style="top:calc(47.4% + 19.0% + 4px)">−38</div><div class="ml">3</div></div>
-        <div class="mcol bem"><div class="mb pos" style="--h:0.6%"></div><div class="mv" style="bottom:calc(52.6% + 0.6% + 4px)">±0</div><div class="ml">4</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:13.0%"></div><div class="mv" style="bottom:calc(52.6% + 13.0% + 4px)">+26</div><div class="ml">5</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:26.0%"></div><div class="mv" style="bottom:calc(52.6% + 26.0% + 4px)">+52</div><div class="ml">6</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:24.5%"></div><div class="mv" style="bottom:calc(52.6% + 24.5% + 4px)">+49</div><div class="ml">7</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:29.5%"></div><div class="mv" style="bottom:calc(52.6% + 29.5% + 4px)">+59</div><div class="ml">8</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:35.0%"></div><div class="mv" style="bottom:calc(52.6% + 35.0% + 4px)">+70</div><div class="ml">9</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:37.0%"></div><div class="mv" style="bottom:calc(52.6% + 37.0% + 4px)">+74</div><div class="ml">10</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:39.0%"></div><div class="mv" style="bottom:calc(52.6% + 39.0% + 4px)">+78</div><div class="ml">11</div></div>
-        <div class="mcol"><div class="mb pos" style="--h:40.5%"></div><div class="mv" style="bottom:calc(52.6% + 40.5% + 4px)">+81</div><div class="ml">12</div></div>
+        <div class="mcol"><div class="mb neg" style="--h:44.1%"></div><div class="mv" style="top:calc(47.4% + 44.1% + 4px)">−98</div><div class="ml">1</div></div>
+        <div class="mcol"><div class="mb neg" style="--h:34.6%"></div><div class="mv" style="top:calc(47.4% + 34.6% + 4px)">−77</div><div class="ml">2</div></div>
+        <div class="mcol"><div class="mb neg" style="--h:16.7%"></div><div class="mv" style="top:calc(47.4% + 16.7% + 4px)">−37</div><div class="ml">3</div></div>
+        <div class="mcol bem"><div class="mb pos" style="--h:0.9%"></div><div class="mv" style="bottom:calc(52.6% + 0.9% + 4px)">+2</div><div class="ml">4</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:13.5%"></div><div class="mv" style="bottom:calc(52.6% + 13.5% + 4px)">+30</div><div class="ml">5</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:25.7%"></div><div class="mv" style="bottom:calc(52.6% + 25.7% + 4px)">+57</div><div class="ml">6</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:24.8%"></div><div class="mv" style="bottom:calc(52.6% + 24.8% + 4px)">+55</div><div class="ml">7</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:29.7%"></div><div class="mv" style="bottom:calc(52.6% + 29.7% + 4px)">+66</div><div class="ml">8</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:35.1%"></div><div class="mv" style="bottom:calc(52.6% + 35.1% + 4px)">+78</div><div class="ml">9</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:37.8%"></div><div class="mv" style="bottom:calc(52.6% + 37.8% + 4px)">+84</div><div class="ml">10</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:40.5%"></div><div class="mv" style="bottom:calc(52.6% + 40.5% + 4px)">+90</div><div class="ml">11</div></div>
+        <div class="mcol"><div class="mb pos" style="--h:42.8%"></div><div class="mv" style="bottom:calc(52.6% + 42.8% + 4px)">+95</div><div class="ml">12</div></div>
       </div>
-      <p class="small" style="margin-top:26px">Monate 1 bis 3: Aufbau, Genehmigungen, Maschineninstallation, Produktion läuft klein weiter. Ab Monat 4 volle Anlage im Hochlauf, Monat 12 erreicht die Start-Stufe mit 17 Sätzen am Tag.</p>
+      <p class="small" style="margin-top:26px">Monate 1 bis 3: Aufbau, Genehmigungen, Maschineninstallation, Produktion läuft klein weiter. Ab Monat 4 volle Anlage im Hochlauf, dazu starten Einlagerung und Radservice, Monat 12 erreicht die Start-Stufe mit 17 Sätzen am Tag. Die Pflegeserie wächst von 1 bis 2 auf rund 20 Dosen am Tag.</p>
     </div>
     <div class="g3" style="margin-top:16px">
-      <div class="card rv"><h3><span class="dm">✓</span>Nie knapp bei Kasse</h3><p>Tiefster Kontostand im Plan: <b>≈ 475 T€ im Monat 3</b>, durchgehend deutlich im Plus.</p></div>
-      <div class="card rv"><h3><span class="dm">✓</span>5 Monate Puffer</h3><p>Der Plan verträgt rund <b>5 Monate Verzögerung</b>, etwa bei Genehmigungen, ohne dass das Geld knapp wird. Bewusst so gebaut, nicht auf Kante genäht.</p></div>
-      <div class="card rv"><h3><span class="dm">✓</span>Jahr 1 gesamt</h3><p><b>3,29 Mio. € Umsatz, ≈ 0,28 Mio. € Betriebsgewinn</b>, trotz Aufbauphase in den ersten Monaten.</p></div>
+      <div class="card rv"><h3><span class="dm">✓</span>Nie knapp bei Kasse</h3><p>Tiefster Kontostand im Plan: <b>≈ 395 T€ im Monat 3</b>, durchgehend deutlich im Plus.</p></div>
+      <div class="card rv"><h3><span class="dm">✓</span>4 Monate Puffer</h3><p>Der Plan verträgt rund <b>4 Monate Verzögerung</b>, etwa bei Genehmigungen, ohne dass das Geld knapp wird. Bewusst so gebaut, nicht auf Kante genäht.</p></div>
+      <div class="card rv"><h3><span class="dm">✓</span>Jahr 1 gesamt</h3><p><b>3,55 Mio. € Umsatz, ≈ 0,35 Mio. € Betriebsgewinn</b>, trotz Aufbauphase in den ersten Monaten.</p></div>
     </div>
   </div>
 
@@ -2087,26 +2138,26 @@ details.mehr .rv{opacity:1!important;transform:none!important}
     <div class="card ywrap">
       <h3><span class="dm">◆</span>Umsatz und Betriebsgewinn, Jahr 1 bis 3 (Mio. €)</h3>
       <div class="ychart">
-        <div class="yg"><div class="yb u" style="--h:50.7%"><span>3,29</span></div><div class="yb e" style="--h:4.2%"><span>0,28</span></div><div class="yl">Jahr 1 · Aufbau &amp; Hochlauf</div></div>
-        <div class="yg"><div class="yb u" style="--h:82.9%"><span>5,38</span></div><div class="yb e" style="--h:17.0%"><span>1,11</span></div><div class="yl">Jahr 2 · Basis-Stufe</div></div>
-        <div class="yg"><div class="yb u" style="--h:100%"><span>6,49</span></div><div class="yb e" style="--h:24.7%"><span>1,61</span></div><div class="yl">Jahr 3 · Ziel-Stufe</div></div>
+        <div class="yg"><div class="yb u" style="--h:48.2%"><span>3,55</span></div><div class="yb e" style="--h:4.8%"><span>0,35</span></div><div class="yl">Jahr 1 · Aufbau &amp; Hochlauf</div></div>
+        <div class="yg"><div class="yb u" style="--h:82.1%"><span>6,04</span></div><div class="yb e" style="--h:18.1%"><span>1,33</span></div><div class="yl">Jahr 2 · Basis-Stufe</div></div>
+        <div class="yg"><div class="yb u" style="--h:100%"><span>7,36</span></div><div class="yb e" style="--h:25.8%"><span>1,90</span></div><div class="yl">Jahr 3 · Ziel-Stufe</div></div>
       </div>
       <div class="legendrow" style="margin-top:30px"><span class="li"><span class="sw" style="background:#0f52c4"></span>Umsatz</span><span class="li"><span class="sw" style="background:#188a5e"></span>Betriebsgewinn (EBITDA)</span></div>
     </div>
     <div class="g3" style="margin-top:16px">
       <div class="card rv"><h3><span class="dm">4</span>Gewinnschwelle: Monat 4</h3><p>Ab rund <b>8 Sätzen am Tag</b> schreibt der Betrieb schwarze Zahlen, mit dem vollen Team der Start-Stufe ab rund 9. Beides ist weniger als die Hälfte der Start-Stufe.</p></div>
-      <div class="card rv"><h3><span class="dm">5</span>Auch nach Abschreibungen</h3><p>Rechnet man die Abnutzung der Maschinen ein (<b>90 T€ pro Jahr</b>), ist der Betrieb ab Monat 5 im Plus.</p></div>
-      <div class="card rv"><h3><span class="dm">32</span>Kapital zurück</h3><p>Nach <b>rund 32 Monaten</b> hat der Betrieb die kompletten 1,7 Mio. € aus eigener Kraft zurückverdient.</p></div>
+      <div class="card rv"><h3><span class="dm">5</span>Auch nach Abschreibungen</h3><p>Rechnet man die Abnutzung der Maschinen ein (<b>100 T€ pro Jahr</b>), ist der Betrieb ab Monat 5 im Plus.</p></div>
+      <div class="card rv"><h3><span class="dm">28</span>Kapital zurück</h3><p>Nach <b>rund 28 Monaten</b> hat der Betrieb die kompletten 1,7 Mio. € aus eigener Kraft zurückverdient.</p></div>
     </div>
     <div class="card rv" style="margin-top:16px">
       <h3><span class="dm">◆</span>Was nach Abschreibungen und Steuern übrig bleibt</h3>
       <table>
         <thead><tr><th></th><th>Jahr 1</th><th>Jahr 2</th><th>Jahr 3</th></tr></thead>
         <tbody>
-          <tr><td><b>Betriebsgewinn (EBITDA)</b></td><td class="num">0,28 Mio. €</td><td class="num">1,11 Mio. €</td><td class="num">1,61 Mio. €</td></tr>
-          <tr><td>Abschreibungen</td><td class="num">−0,09</td><td class="num">−0,09</td><td class="num">−0,09</td></tr>
-          <tr><td>Steuern (≈ 30 %, mit Steuerberater final)</td><td class="num">−0,06</td><td class="num">−0,30</td><td class="num">−0,45</td></tr>
-          <tr><td><b>Jahresüberschuss</b></td><td class="num"><b>≈ 0,13</b></td><td class="num"><b>≈ 0,71</b></td><td class="num"><b>≈ 1,06</b></td></tr>
+          <tr><td><b>Betriebsgewinn (EBITDA)</b></td><td class="num">0,35 Mio. €</td><td class="num">1,33 Mio. €</td><td class="num">1,90 Mio. €</td></tr>
+          <tr><td>Abschreibungen</td><td class="num">−0,10</td><td class="num">−0,10</td><td class="num">−0,10</td></tr>
+          <tr><td>Steuern (≈ 30 %, mit Steuerberater final)</td><td class="num">−0,08</td><td class="num">−0,37</td><td class="num">−0,54</td></tr>
+          <tr><td><b>Jahresüberschuss</b></td><td class="num"><b>≈ 0,18</b></td><td class="num"><b>≈ 0,86</b></td><td class="num"><b>≈ 1,26</b></td></tr>
         </tbody>
       </table>
     </div>
@@ -2117,61 +2168,46 @@ details.mehr .rv{opacity:1!important;transform:none!important}
     <table style="margin-top:12px">
       <thead><tr><th>Auslastung</th><th>Umsatz</th><th>Betriebsgewinn</th><th>Marge</th></tr></thead>
       <tbody>
-        <tr><td><b>15 Sätze am Tag</b><br><span class="small">Absicherung, 12 % unter Plan</span></td><td class="num">4,43 Mio. €</td><td class="num">0,74 Mio. €</td><td class="num">16,6 %</td></tr>
-        <tr><td><b>17 Sätze am Tag</b><br><span class="small">Start-Stufe, so ist geplant</span></td><td class="num">4,83 Mio. €</td><td class="num">0,99 Mio. €</td><td class="num">20,4 %</td></tr>
-        <tr><td><b>20 Sätze am Tag</b><br><span class="small">Reserve ohne neue Maschinen</span></td><td class="num">5,44 Mio. €</td><td class="num">1,28 Mio. €</td><td class="num">23,4 %</td></tr>
+        <tr><td><b>15 Sätze am Tag</b><br><span class="small">Absicherung, 12 % unter Plan</span></td><td class="num">4,96 Mio. €</td><td class="num">0,91 Mio. €</td><td class="num">18,4 %</td></tr>
+        <tr><td><b>17 Sätze am Tag</b><br><span class="small">Start-Stufe, so ist geplant</span></td><td class="num">5,36 Mio. €</td><td class="num">1,16 Mio. €</td><td class="num">21,7 %</td></tr>
+        <tr><td><b>20 Sätze am Tag</b><br><span class="small">Reserve ohne neue Maschinen</span></td><td class="num">5,97 Mio. €</td><td class="num">1,45 Mio. €</td><td class="num">24,4 %</td></tr>
       </tbody>
     </table>
     <div class="g2" style="margin-top:14px">
       <div>
         <h3 style="font-size:15px"><span class="dm">↓</span>Nach unten abgesichert</h3>
-        <p class="small">Selbst bei nur 15 Sätzen am Tag bleiben <b>rund 735 T€ Betriebsgewinn</b> und knapp 17 Prozent Marge. Selbst mit dem vollen Team der Start-Stufe liegt die Gewinnschwelle bei rund <b>9 Sätzen am Tag</b>. Zwischen Gewinnschwelle und Start-Stufe liegen rund 45 Prozent Luft.</p>
+        <p class="small">Selbst bei nur 15 Sätzen am Tag bleiben <b>rund 910 T€ Betriebsgewinn</b> und gut 18 Prozent Marge. Selbst mit dem vollen Team der Start-Stufe liegt die Gewinnschwelle bei rund <b>9 Sätzen am Tag</b>. Zwischen Gewinnschwelle und Start-Stufe liegen rund 45 Prozent Luft.</p>
       </div>
       <div>
         <h3 style="font-size:15px"><span class="dm">↑</span>Nach oben offen</h3>
-        <p class="small">20 Sätze am Tag sind <b>ohne zusätzliche Maschinen und ohne neue Halle</b> erreichbar: Zwei Personen an der Beschichtungsstraße schaffen 20 Sätze ohne Hetze, die <b>8 Einzel-Pulveröfen</b> fahren Einzelfelgen und Sonderwünsche parallel. Das bringt rund 280 T€ mehr Betriebsgewinn.</p>
+        <p class="small">20 Sätze am Tag sind <b>ohne zusätzliche Maschinen und ohne neue Halle</b> erreichbar: Zwei Personen an der Beschichtungsstraße schaffen 20 Sätze ohne Hetze, die <b>8 Einzel-Pulveröfen</b> (20 T€, in der Mittelverwendung enthalten) fahren Einzelfelgen und Sonderwünsche parallel. Das bringt rund 280 T€ mehr Betriebsgewinn.</p>
       </div>
     </div>
-    <p class="small" style="margin-top:12px">Gerechnet mit denselben Annahmen wie die Ausbaustufen oben. Bei 20 Sätzen am Tag sind zwei zusätzliche Kräfte und ein höheres Werbebudget bereits eingerechnet.</p>
+    <p class="small" style="margin-top:12px">Gerechnet mit denselben Annahmen wie die Ausbaustufen oben, Radservice und Pflegeserie in allen drei Zeilen auf dem Stand der Start-Stufe. Bei 20 Sätzen am Tag sind zwei zusätzliche Kräfte und ein höheres Werbebudget bereits eingerechnet.</p>
   </div>
   <p class="note rv" style="--i:5">Annahmen: 240 Produktionstage im Jahr, 1 Satz = 4 Felgen, Preise wie im Kapitel "Erlösmodell", Werte gerundet. Vollständiges Rechenmodell mit allen Einzelposten liegt zur Prüfung bereit.</p>
 </section>
 
-<section class="view" id="n5" data-t="Risiken &amp; Gegenmaßnahmen">
-  <div class="shead">
-    <div class="eyebrow rv" style="--i:0">18 · Risiken &amp; Gegenmaßnahmen</div>
-    <h2 class="rv" style="--i:1">Was schiefgehen kann<br>und wie wir es absichern.</h2>
-    <p class="lead rv" style="--i:2">Ein Plan mit diesem Sprung hat Risiken. Wir benennen sie offen und zeigen, was wir dagegen tun, bevor Geld in Maschinen fließt.</p>
-  </div>
-  <div class="g2">
-    <div class="card rv" style="--i:3"><h3><span class="dm">1</span>Nachfrage und Auslastung</h3><p><b>Risiko:</b> Für 17 bis 28 Sätze am Tag reichen die ersten Verkäufe und Kunden aus 2026 als Nachweis nicht.</p><p style="margin-top:6px"><b>Gegenmaßnahme:</b> Vor dem Ausbau holen wir <b>schriftliche Abnahmezusagen mit Stückzahlen</b> von Autohäusern, Leasingfirmen und Fuhrparks ein. Der Vertrieb startet mit einer Liste von 5.121 Firmen im Umkreis von 100 km. Der eigene Handel trägt rund 29 Prozent des Start-Volumens.</p></div>
-    <div class="card rv" style="--i:4"><h3><span class="dm">2</span>Rechtslage der Aufbereitung</h3><p><b>Risiko:</b> Die Richtlinie zur Aufbereitung von Leichtmetallrädern (Verkehrsblatt 1/2023) schränkt einzelne Verfahren für Pkw-Räder ein.</p><p style="margin-top:6px"><b>Gegenmaßnahme:</b> Vor jeder Maschinenbestellung lassen wir mit Prüforganisation und Fachanwalt klären, welche Verfahren zulässig sind, und richten Anlage, Angebot und Kennzeichnung danach aus.</p></div>
-    <div class="card rv" style="--i:5"><h3><span class="dm">3</span>Hochlauf und Marge</h3><p><b>Risiko:</b> Umsatz und Marge sollen in kurzer Zeit stark steigen.</p><p style="margin-top:6px"><b>Gegenmaßnahme:</b> Jede Stufe ist zusätzlich <b>vorsichtig gerechnet</b>, mit Abschlägen auf Handel, Reifen und ungesicherte Kosten. 538 T€ Puffer tragen rund 5 Monate Verzögerung. Die Meilensteine auf der nächsten Seite machen den Fortschritt messbar.</p></div>
-    <div class="card rv" style="--i:6"><h3><span class="dm">4</span>Standort und Kosten</h3><p><b>Risiko:</b> Der Standort Bahnhofstraße 100 ist gefunden und kalkuliert, aber noch nicht vertraglich gesichert. Große Kostenposten sind geschätzt.</p><p style="margin-top:6px"><b>Gegenmaßnahme:</b> Für alle großen Posten holen wir vor der Bestellung <b>verbindliche Angebote</b> ein. Der Standort wird gesichert, sobald die Finanzierung steht.</p></div>
-  </div>
-  <div class="card tintc rv" style="--i:7;margin-top:16px"><h3><span class="dm">5</span>Abhängigkeit von Personen</h3><p>Der Betrieb hängt heute stark an Daniel und Andreas Hofmann. Ab der Basis-Stufe kommt eine <b>kaufmännische Leitung mit Prokura</b> dazu, Abläufe laufen schon heute über digitale Systeme statt über Köpfe.</p></div>
-</section>
-
 <section class="view" id="s14" data-t="Fahrplan &amp; Meilensteine">
   <div class="shead">
-    <div class="eyebrow rv" style="--i:0">19 · Fahrplan &amp; Meilensteine</div>
-    <h2 class="rv" style="--i:1">Vom Notartermin zur Ziel-Stufe,<br>mit messbaren Meilensteinen.</h2>
-    <p class="lead rv" style="--i:2">Der Plan startet mit der Unterschrift, die Produktion läuft während des Aufbaus im Bestand weiter. An den Meilensteinen berichten wir dem Investor regelmäßig über den Stand.</p>
+    <div class="eyebrow rv" style="--i:0">18 · Fahrplan &amp; Meilensteine</div>
+    <h2 class="rv" style="--i:1">Vom Notartermin zur Ziel-Stufe,<br>der Weg in Etappen.</h2>
+    <p class="lead rv" style="--i:2">Die Reihenfolge steht fest, die Zeitangaben sind eine Tendenz. Lieferzeiten für Maschinen und die Dauer von Genehmigungen können wir heute noch nicht genau einschätzen, einzelne Etappen können sich deshalb verschieben. Die Produktion läuft während des Aufbaus im Bestand weiter, über den Stand berichten wir dem Investor regelmäßig.</p>
   </div>
   <div class="mst mst2">
-    <div class="ms rv" style="--i:3"><div class="mk">0</div><div><div class="ph">Vor der Unterschrift</div><h3>Vor dem Start</h3><ul class="ticks"><li><b>Abnahmezusagen</b> mit Stückzahlen von Geschäftskunden</li><li><b>Rechtsprüfung</b> der Verfahren abgeschlossen</li><li><b>Verbindliche Angebote</b> für alle großen Posten</li><li>Standort vertraglich gesichert</li></ul></div></div>
-    <div class="ms rv" style="--i:4"><div class="mk">1</div><div><div class="ph">Monat 1 bis 3</div><h3>Aufbau</h3><ul class="ticks"><li>Standort Bahnhofstraße 100 übernommen</li><li>Umnutzung und Genehmigungen eingereicht</li><li>Maschinen bestellt, das bestehende Geschäft produziert weiter</li></ul></div></div>
-    <div class="ms rv" style="--i:5"><div class="mk">2</div><div><div class="ph">Monat 3 bis 6</div><h3>Inbetriebnahme</h3><ul class="ticks"><li>Anlagen in Betrieb</li><li>Team wächst von 5 auf 8</li><li><b>Gewinnschwelle ab Monat 4</b></li></ul></div></div>
-    <div class="ms rv" style="--i:6"><div class="mk">3</div><div><div class="ph">Monat 7 bis 12</div><h3>Hochlauf zur Start-Stufe</h3><ul class="ticks"><li>Volles Startteam mit 11 Köpfen</li><li>Werbung läuft mit höchstens 50 € je Neukunde</li><li><b>30 Geschäftskunden-Partner</b></li><li>Ende Jahr 1: <b>17 Sätze am Tag</b></li></ul></div></div>
-    <div class="ms rv" style="--i:7"><div class="mk">4</div><div><div class="ph">Jahr 2</div><h3>Basis-Stufe</h3><ul class="ticks"><li><b>22 Sätze am Tag</b>, 15 Mitarbeiter</li><li>45 Partner, kaufmännische Leitung an Bord</li><li>3. Glanzdreh-Maschine und 2. Entlackungsanlage aus dem laufenden Gewinn</li></ul></div></div>
-    <div class="ms rv" style="--i:8"><div class="mk">5</div><div><div class="ph">Jahr 3</div><h3>Ziel-Stufe</h3><ul class="ticks"><li><b>28 Sätze am Tag</b> über Tag- und Spätschicht</li><li>18 Mitarbeiter, 60 Partner</li><li>Im Hochlaufjahr 1,61 Mio. €, auf voller Ziel-Stufe <b>2,10 Mio. € Betriebsgewinn im Jahr</b></li></ul></div></div>
+    <div class="ms rv" style="--i:3"><div class="mk">0</div><div><div class="ph">Vor der Unterschrift</div><h3>Vor dem Start</h3><ul class="ticks"><li>Standort vertraglich gesichert</li><li>Maschinen und Anlagen ausgewählt</li><li>Hersteller für die eigene Pflegeserie ausgewählt</li></ul></div></div>
+    <div class="ms rv" style="--i:4"><div class="mk">1</div><div><div class="ph">Tendenz: Monat 1 bis 3</div><h3>Aufbau</h3><ul class="ticks"><li>Standort Bahnhofstraße 100 übernommen</li><li>Umnutzung und Genehmigungen eingereicht</li><li>Maschinen bestellt, das bestehende Geschäft produziert weiter</li><li><b>Pflegeserie startet</b>: erste Produktion, Verkauf im Shop und vor Ort</li></ul></div></div>
+    <div class="ms rv" style="--i:5"><div class="mk">2</div><div><div class="ph">Tendenz: Monat 3 bis 6</div><h3>Inbetriebnahme</h3><ul class="ticks"><li>Anlagen in Betrieb</li><li>Team wächst von 5 auf 9</li><li><b>Einlagerung und Radservice starten</b>, zuerst für Firmenflotten</li><li><b>Gewinnschwelle</b> im Plan ab Monat 4</li></ul></div></div>
+    <div class="ms rv" style="--i:6"><div class="mk">3</div><div><div class="ph">Tendenz: Monat 7 bis 12</div><h3>Hochlauf zur Start-Stufe</h3><ul class="ticks"><li>Volles Startteam mit 12 Köpfen</li><li>Werbung läuft mit höchstens 50 € je Neukunde</li><li>Ausbau der Geschäftskunden in Richtung <b>30 Partner</b></li><li>Rund <b>500 eingelagerte Radsätze</b>, Pflegeserie bei rund <b>20 Dosen am Tag</b></li><li>Ende Jahr 1: <b>17 Sätze am Tag</b></li></ul></div></div>
+    <div class="ms rv" style="--i:7"><div class="mk">4</div><div><div class="ph">Tendenz: Jahr 2</div><h3>Basis-Stufe</h3><ul class="ticks"><li><b>22 Sätze am Tag</b>, 16 Mitarbeiter</li><li>45 Partner, kaufmännische Leitung an Bord</li><li>Rund 800 eingelagerte Radsätze</li><li>3. Glanzdreh-Maschine und 2. Entlackungsanlage aus dem laufenden Gewinn</li></ul></div></div>
+    <div class="ms rv" style="--i:8"><div class="mk">5</div><div><div class="ph">Tendenz: Jahr 3</div><h3>Ziel-Stufe</h3><ul class="ticks"><li><b>28 Sätze am Tag</b> über Tag- und Spätschicht</li><li>19 Mitarbeiter, 60 Partner, Lager mit rund 1.000 Radsätzen voll</li><li>Im Hochlaufjahr 1,90 Mio. €, auf voller Ziel-Stufe <b>2,42 Mio. € Betriebsgewinn im Jahr</b></li></ul></div></div>
   </div>
-  <p class="small rv" style="--i:9;margin-top:12px">Werte aus dem Zahlenplan dieses Dokuments.</p>
+  <p class="small rv" style="--i:9;margin-top:12px">Werte aus dem Zahlenplan dieses Dokuments. Die Monatsangaben sind eine Tendenz und keine feste Zusage.</p>
 </section>
 
 <section class="view" id="s8" data-t="Das Investmentangebot">
   <div class="shead">
-    <div class="eyebrow rv" style="--i:0">20 · Das Investmentangebot</div>
+    <div class="eyebrow rv" style="--i:0">19 · Das Investmentangebot</div>
     <h2 class="rv" style="--i:1">25 Prozent an einem Betrieb,<br>der jedes Jahr ausschüttet.</h2>
     <p class="lead rv" style="--i:2">Keine Wette auf einen fernen Verkauf, sondern Beteiligung an einem Produktionsbetrieb mit echten Gewinnen ab dem ersten Jahr.</p>
   </div>
@@ -2179,41 +2215,41 @@ details.mehr .rv{opacity:1!important;transform:none!important}
     <div class="card bluec rv" style="--i:3">
       <h3><span class="dm">★</span>Das Angebot</h3>
       <p style="font-size:15px"><b>1,7 Mio. € für 25 Prozent der Anteile</b>, in einer Summe über eine Kapitalerhöhung. Der Firmenwert nach Einstieg liegt damit bei <b>6,8 Mio. €</b>.</p>
-      <p style="margin-top:10px">Offen eingeordnet: Gemessen am heutigen Ergebnis (2026 rund 45 T€ laut Hochrechnung der BWA, vor Unternehmerlohn) ist diese Bewertung hoch. <b>Bezahlt wird der Plan.</b> Bezogen auf die geplanten Betriebsgewinne entspricht sie dem 4,2-Fachen von Jahr 3 und dem 3,2-Fachen der Ziel-Stufe. Ob der Plan trägt, belegen Abnahmezusagen und Rechtsprüfung vor dem Start sowie die Meilensteine danach.</p><p style="margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.25)"><b>Vor der Unterschrift abgeschlossen:</b> Prüfung der Aufbereitungsverfahren nach der Richtlinie für Leichtmetallräder, schriftliche Abnahmezusagen mit Stückzahlen, verbindliche Angebote für die großen Posten (Meilenstein 0 im Fahrplan).</p>
+      <p style="margin-top:10px">Offen eingeordnet: Gemessen am heutigen Ergebnis (2026 rund 45 T€ laut Hochrechnung der BWA, vor Unternehmerlohn) ist diese Bewertung hoch. <b>Bezahlt wird der Plan.</b> Bezogen auf die geplanten Betriebsgewinne entspricht sie dem 3,6-Fachen von Jahr 3 und dem 2,8-Fachen der Ziel-Stufe. Über den Stand berichten wir dem Investor jeden Monat.</p>
     </div>
     <div class="card rv" style="--i:4">
       <h3><span class="dm">€</span>Jährliche Ausschüttung bei 25 Prozent</h3>
       <table><tbody>
-        <tr><td>Jahr 1 (Aufbau)</td><td class="num">≈ 32 T€</td></tr>
-        <tr><td>Jahr 2 (Basis-Stufe)</td><td class="num">≈ 178 T€</td></tr>
-        <tr><td>Jahr 3 (Ziel-Stufe erreicht)</td><td class="num">≈ 265 T€</td></tr>
-        <tr><td><b>Ab Jahr 4 (Ziel-Stufe voll)</b></td><td class="num"><b>≈ 351 T€ / Jahr</b></td></tr>
-        <tr><td>In der Ausbau-Stufe (35 Sätze)</td><td class="num">≈ 480 T€ / Jahr</td></tr>
+        <tr><td>Jahr 1 (Aufbau)</td><td class="num">≈ 44 T€</td></tr>
+        <tr><td>Jahr 2 (Basis-Stufe)</td><td class="num">≈ 215 T€</td></tr>
+        <tr><td>Jahr 3 (Ziel-Stufe erreicht)</td><td class="num">≈ 315 T€</td></tr>
+        <tr><td><b>Ab Jahr 4 (Ziel-Stufe voll)</b></td><td class="num"><b>≈ 406 T€ / Jahr</b></td></tr>
+        <tr><td>In der Ausbau-Stufe (35 Sätze)</td><td class="num">≈ 536 T€ / Jahr</td></tr>
       </tbody></table>
-      <p class="small" style="margin-top:10px">Nach Abgeltungsteuer bleiben ab Jahr 4 rund <b>258 T€ im Jahr</b>, das sind <b>≈ 15,2 Prozent Rendite</b> auf das eingesetzte Kapital, in der Ausbau-Stufe ≈ 20,8 Prozent. Vorausgesetzt ist die volle Ausschüttung der Gewinne, die Regelung dazu kommt in den Gesellschaftsvertrag. Ausnahme: Die dritte Glanzdreh-Maschine und die zweite Entlackungsanlage (zusammen 88 T€, ab der Basis-Stufe) werden vor der Ausschüttung aus dem Gewinn bezahlt. In dem Jahr fällt die Ausschüttung an den Investor um seinen Anteil daran, rund 22 T€, kleiner aus.</p>
+      <p class="small" style="margin-top:10px">Nach Abgeltungsteuer bleiben ab Jahr 4 rund <b>299 T€ im Jahr</b>, das sind <b>≈ 17,6 Prozent Rendite</b> auf das eingesetzte Kapital, in der Ausbau-Stufe ≈ 23,2 Prozent. Vorausgesetzt ist die volle Ausschüttung der Gewinne, die Regelung dazu kommt in den Gesellschaftsvertrag. Ausnahme: Die dritte Glanzdreh-Maschine und die zweite Entlackungsanlage (zusammen 88 T€, ab der Basis-Stufe) werden vor der Ausschüttung aus dem Gewinn bezahlt. In dem Jahr fällt die Ausschüttung an den Investor um seinen Anteil daran, rund 22 T€, kleiner aus.</p>
     </div>
   </div>
   <div class="card swrap rv" style="--i:5;margin-top:16px">
-    <h3><span class="dm">◆</span>Ausschüttungen aufsummiert (T€): Kapital nach rund 6,5 Jahren zurück</h3>
+    <h3><span class="dm">◆</span>Ausschüttungen aufsummiert (T€): Kapital nach rund 6 Jahren zurück</h3>
     <div class="stepchart">
       <div class="cap"></div><div class="capl">1,7 Mio. € eingesetztes Kapital</div>
-      <div class="scol"><div class="sv" style="bottom:calc(1.1% + 4px)">32</div><div class="sb" style="--h:1.1%"></div><div class="sl">J1</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(7.0% + 4px)">210</div><div class="sb" style="--h:7.0%"></div><div class="sl">J2</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(15.8% + 4px)">475</div><div class="sb" style="--h:15.8%"></div><div class="sl">J3</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(27.5% + 4px)">826</div><div class="sb" style="--h:27.5%"></div><div class="sl">J4</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(39.2% + 4px)">1.177</div><div class="sb" style="--h:39.2%"></div><div class="sl">J5</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(50.9% + 4px)">1.528</div><div class="sb" style="--h:50.9%"></div><div class="sl">J6</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(62.6% + 4px)">1.879</div><div class="sb" style="--h:62.6%"></div><div class="sl">J7</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(74.3% + 4px)">2.230</div><div class="sb" style="--h:74.3%"></div><div class="sl">J8</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(86.0% + 4px)">2.581</div><div class="sb" style="--h:86.0%"></div><div class="sl">J9</div></div>
-      <div class="scol"><div class="sv" style="bottom:calc(97.7% + 4px)">2.932</div><div class="sb" style="--h:97.7%"></div><div class="sl">J10</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(1.3% + 4px)">44</div><div class="sb" style="--h:1.3%"></div><div class="sl">J1</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(7.4% + 4px)">259</div><div class="sb" style="--h:7.4%"></div><div class="sl">J2</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(16.4% + 4px)">574</div><div class="sb" style="--h:16.4%"></div><div class="sl">J3</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(28.0% + 4px)">980</div><div class="sb" style="--h:28.0%"></div><div class="sl">J4</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(39.6% + 4px)">1.387</div><div class="sb" style="--h:39.6%"></div><div class="sl">J5</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(51.2% + 4px)">1.793</div><div class="sb" style="--h:51.2%"></div><div class="sl">J6</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(62.8% + 4px)">2.199</div><div class="sb" style="--h:62.8%"></div><div class="sl">J7</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(74.4% + 4px)">2.605</div><div class="sb" style="--h:74.4%"></div><div class="sl">J8</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(86.0% + 4px)">3.011</div><div class="sb" style="--h:86.0%"></div><div class="sl">J9</div></div>
+      <div class="scol"><div class="sv" style="bottom:calc(97.6% + 4px)">3.417</div><div class="sb" style="--h:97.6%"></div><div class="sl">J10</div></div>
     </div>
-    <p class="small" style="margin-top:26px">Rechnung auf Basis der Ziel-Stufe ab Jahr 4, vor persönlichen Steuern. Danach läuft die Beteiligung weiter: <b>25 Prozent an einem Betrieb mit 6,5 bis 8,4 Mio. € Umsatz bleiben im Besitz des Investors.</b></p>
+    <p class="small" style="margin-top:26px">Rechnung auf Basis der Ziel-Stufe ab Jahr 4, vor persönlichen Steuern. Danach läuft die Beteiligung weiter: <b>25 Prozent an einem Betrieb mit 7,4 bis 9,4 Mio. € Umsatz bleiben im Besitz des Investors.</b></p>
   </div>
   <div class="g2" style="margin-top:16px">
     <div class="card rv" style="--i:6">
       <h3><span class="dm">◆</span>Und bei einem Verkauf?</h3>
-      <p>Ein Verkauf ist nicht der Plan, aber zur Einordnung: Bei üblichen Bewertungen vom 5- bis 8-fachen Betriebsgewinn wären die 25 Prozent nach Jahr 3 <b>zwischen 2,0 und 3,2 Mio. € wert</b>. Die Ausschüttungen bis dahin kommen oben drauf.</p>
+      <p>Ein Verkauf ist nicht der Plan, aber zur Einordnung: Bei üblichen Bewertungen vom 5- bis 8-fachen Betriebsgewinn wären die 25 Prozent nach Jahr 3 <b>zwischen 2,4 und 3,8 Mio. € wert</b>. Die Ausschüttungen bis dahin kommen oben drauf.</p>
     </div>
     <div class="card tintc rv" style="--i:7">
       <h3><span class="dm">★</span>Wen wir suchen</h3>
@@ -2225,7 +2261,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
 
 <section class="view" id="s15" data-t="Team">
   <div class="shead">
-    <div class="eyebrow rv" style="--i:0">21 · Team</div>
+    <div class="eyebrow rv" style="--i:0">20 · Team</div>
     <h2 class="rv" style="--i:1">Familienbetrieb mit Handwerk,<br>Marke und klaren Rollen.</h2>
     <p class="lead rv" style="--i:2">Drei Gründer mit klaren Rollen: Daniel und Andreas Hofmann haben das Geschäft seit 2019 aufgebaut, Yasin Gündogdu ist für Marke, Marketing und Vertrieb <b>von Tag eins an dabei</b> und kommt mit der Investition als Gesellschafter und Geschäftsführer an Bord. Alle Gehälter sind im Zahlenplan fest eingerechnet.</p>
   </div>
@@ -2255,13 +2291,13 @@ details.mehr .rv{opacity:1!important;transform:none!important}
       <table>
         <thead><tr><th>Stufe</th><th>Mitarbeiter</th><th>Personalkosten / Jahr</th></tr></thead>
         <tbody>
-          <tr><td><b>Start</b> · 17 Sätze</td><td>11</td><td class="num">≈ 0,72 Mio. €</td></tr>
-          <tr><td><b>Basis</b> · 22 Sätze</td><td>15</td><td class="num">≈ 0,95 Mio. €</td></tr>
-          <tr><td><b>Ziel</b> · 28 Sätze</td><td>18</td><td class="num">≈ 1,04 Mio. €</td></tr>
-          <tr><td><b>Ausbau</b> · 35 Sätze</td><td>21</td><td class="num">≈ 1,20 Mio. €</td></tr>
+          <tr><td><b>Start</b> · 17 Sätze</td><td>12</td><td class="num">≈ 0,78 Mio. €</td></tr>
+          <tr><td><b>Basis</b> · 22 Sätze</td><td>16</td><td class="num">≈ 1,01 Mio. €</td></tr>
+          <tr><td><b>Ziel</b> · 28 Sätze</td><td>19</td><td class="num">≈ 1,11 Mio. €</td></tr>
+          <tr><td><b>Ausbau</b> · 35 Sätze</td><td>22</td><td class="num">≈ 1,27 Mio. €</td></tr>
         </tbody>
       </table>
-      <p class="small" style="margin-top:10px">Inklusive Arbeitgeberabgaben, beider Geschäftsführergehälter (je 100 T€ im Jahr) und Ausfallpuffer über Aushilfen. Ab der Basis-Stufe kommt eine kaufmännische Leitung mit Prokura dazu, damit der Betrieb nicht an einzelnen Personen hängt.</p>
+      <p class="small" style="margin-top:10px">Inklusive Arbeitgeberabgaben, beider Geschäftsführergehälter (je 100 T€ im Jahr), eines Reifenmonteurs mit saisonalen Aushilfen für Einlagerung und Radwechsel und Ausfallpuffer über Aushilfen. Wie sich die Kosten im ersten Jahr aufbauen, zeigt die Folie „Mittelverwendung“. Ab der Basis-Stufe kommt eine kaufmännische Leitung mit Prokura dazu, damit der Betrieb nicht an einzelnen Personen hängt.</p>
     </div>
     <div class="card tintc rv" style="--i:7">
       <h3><span class="dm">◆</span>Eigentümerstruktur, ohne Überraschungen</h3>
@@ -2272,7 +2308,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
 
 <section class="view" id="s16" data-k="Wohin es führt" data-t="Vision 2030">
   <div class="shead">
-    <div class="eyebrow rv" style="--i:0">22 · Vision 2030</div>
+    <div class="eyebrow rv" style="--i:0">21 · Vision 2030</div>
     <h2 class="rv" style="--i:1">Wohin das Fundament trägt.</h2>
     <p class="lead rv" style="--i:2">Unsere Vision: <b>ab 2030 ein eigener Neubau</b> mit industrieller Fertigungsanlage, der die Aufbereitung in Masse möglich und das Modell europaweit skalierbar macht. Wichtig für die Bewertung: <b>Nichts davon steckt in den Planzahlen</b>, alles auf dieser Seite wäre zusätzlicher Gewinn.</p>
   </div>
@@ -2366,7 +2402,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
 
 <section class="view" id="n4" data-t="Ausblick: Felgenlinie Produktion">
   <div class="shead">
-    <div class="eyebrow rv" style="--i:0">23 · Ausblick ab 2030 · nicht Teil dieses Angebots</div>
+    <div class="eyebrow rv" style="--i:0">22 · Ausblick ab 2030 · nicht Teil dieses Angebots</div>
     <h2 class="rv" style="--i:1">So kann die Produktion aussehen:<br>eine Linie, live durchgerechnet.</h2>
     <p class="lead rv" style="--i:2">Unsere Vision für die Fertigung als begehbare 3D-Simulation: eine durchgehende Aufbereitungslinie mit <b>28 Sätzen (112 Felgen) pro Tag</b>, von der Annahme bis zur Endkontrolle. Jede Station hat echte Taktzeiten, Puffer, Schichten und Störungen.</p>
   </div>
@@ -2398,14 +2434,14 @@ details.mehr .rv{opacity:1!important;transform:none!important}
 
 <section class="view" id="s18" data-k="Der nächste Schritt" data-t="Kontakt">
   <div class="shead" style="margin-top:26px">
-    <div class="eyebrow rv" style="--i:0">24 · Kontakt</div>
+    <div class="eyebrow rv" style="--i:0">23 · Kontakt</div>
     <h2 class="rv" style="--i:1">Sprechen wir über<br>die nächsten 6.720 Sätze.</h2>
     <p class="lead rv" style="--i:2">Alle Unterlagen liegen bereit: Auswertungen des Steuerberaters, das vollständige Rechenmodell, Maschinenangebote und eine Besichtigung des Betriebs in Lauda-Königshofen.</p>
   </div>
   <div class="g2" style="align-items:start">
     <div class="card bluec rv" style="--i:3">
       <h3><span class="dm">◆</span>Felgen Brillant</h3>
-      <p style="font-size:14.5px;line-height:1.9">Daniel Hofmann, Geschäftsführung<br>Gissigheimer Straße 31<br>97922 Lauda-Königshofen<br><br><b>Telefon:</b> 09343 6594740<br><b>Mobil:</b> 0176 21497023<br><b>E-Mail:</b> info@felgen-brillant.com<br><b>Web:</b> felgen-brillant.com</p>
+      <p style="font-size:14.5px;line-height:1.9">Daniel Hofmann, Geschäftsführung<br>Gissigheimer Straße 31<br>97922 Lauda-Königshofen<br><br><b>Telefon:</b> <a class="tel" href="tel:+4993436594740">09343 6594740</a><br><b>Mobil:</b> <a class="tel" href="tel:+4917621497023">0176 21497023</a><br><b>E-Mail:</b> info@felgen-brillant.com<br><b>Web:</b> felgen-brillant.com</p>
     </div>
     <div>
       <div class="card rv" style="--i:4">
@@ -2423,7 +2459,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
       </div>
     </div>
   </div>
-  <p class="note rv" style="--i:6">Vertraulich. Dieses Dokument dient der Erstinformation möglicher Beteiligungspartner und ist kein öffentliches Angebot und keine Anlageberatung. Planzahlen sind Erwartungswerte auf Basis der im Text genannten Annahmen, Stand November 2026.</p>
+  <p class="note rv" style="--i:6">Vertraulich. Dieses Dokument dient der Erstinformation möglicher Beteiligungspartner und ist kein öffentliches Angebot und keine Anlageberatung. Planzahlen sind Erwartungswerte auf Basis der im Text genannten Annahmen, Stand Dezember 2026.</p>
 </section>
 
 
@@ -2433,7 +2469,7 @@ details.mehr .rv{opacity:1!important;transform:none!important}
 
 <div class="pn">
   <button id="prev" aria-label="Zurück">←</button>
-  <span class="pos" id="pos">01 / 24</span>
+  <span class="pos" id="pos">01 / 23</span>
   <button id="next" aria-label="Weiter">→</button>
 </div>
 
@@ -2513,10 +2549,10 @@ details.mehr .rv{opacity:1!important;transform:none!important}
 
   // Stufen-Umschalter
   var ST=[
-    {id:'s17',n:'Start',s:'17 Sätze/Tag',sz:17,um:'4,83',eb:'0,99',ma:20,ko:'0,81',mi:11,ha:30,ad:66,wu:57,we:35,wk:28},
-    {id:'s22',n:'Basis',s:'22 Sätze/Tag',sz:22,um:'5,84',eb:'1,41',ma:24,ko:'1,22',mi:15,ha:45,ad:87,wu:69,we:50,wk:43},
-    {id:'s28',n:'Ziel',s:'28 Sätze/Tag',sz:28,um:'7,04',eb:'2,10',ma:30,ko:'1,89',mi:18,ha:60,ad:120,wu:83,we:74,wk:66},
-    {id:'s35',n:'Ausbau',s:'35 Sätze/Tag',sz:35,um:'8,44',eb:'2,84',ma:34,ko:'2,61',mi:21,ha:75,ad:165,wu:100,we:100,wk:92}
+    {id:'s17',n:'Start',s:'17 Sätze/Tag',sz:17,um:'5,36',eb:'1,16',ma:22,ko:'0,93',mi:12,ha:30,ad:66,wu:57,we:37,wk:29},
+    {id:'s22',n:'Basis',s:'22 Sätze/Tag',sz:22,um:'6,63',eb:'1,67',ma:25,ko:'1,40',mi:16,ha:45,ad:87,wu:70,we:53,wk:44},
+    {id:'s28',n:'Ziel',s:'28 Sätze/Tag',sz:28,um:'8,00',eb:'2,42',ma:30,ko:'2,11',mi:19,ha:60,ad:120,wu:85,we:77,wk:67},
+    {id:'s35',n:'Ausbau',s:'35 Sätze/Tag',sz:35,um:'9,40',eb:'3,16',ma:34,ko:'2,83',mi:22,ha:75,ad:165,wu:100,we:100,wk:90}
   ];
   var seg=document.getElementById('seg');
   if(seg){
