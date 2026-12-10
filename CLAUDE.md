@@ -13,7 +13,7 @@ Lies gezielt (INDEX → relevante Seite → Links), nie den ganzen Vault.
 
 ## Harte Regeln (Kurzform — Details in der Constitution)
 - **DE ist Master (§B1):** Jede Design-, Struktur- oder Textänderung passiert ZUERST am deutschen Master, die EN-Seite wird IM SELBEN Arbeitspaket nachgezogen. Nie nur eine Sprache ändern, nie eine Sprach-Drift committen.
-- **Navbar + Footer + DNA unantastbar (§A1):** Jede Seite trägt identische Nav, identischen Footer, Canvas-Hintergrund, Orbs, Grid, Grain, Glass-Cards und (außer Rechtsseiten) Cookie-Banner. Nie vereinfachen, nie entfernen.
+- **Navbar + Footer + DNA unantastbar (§A1):** Jede Seite trägt identische Nav, identischen Footer, den Flow-Hintergrund (`.flow` mit vier blauen Farbfeldern auf `--bg #020C12`, `mix-blend-mode: screen`, `blur(52px)`), das Grain, Glass-Cards und (außer Rechtsseiten) Cookie-Banner. Nie vereinfachen, nie entfernen. **Keine Orbs, kein Raster, keine Canvas-Partikel** — die wurden am 2026-09-20 vom Flow abgelöst (Constitution v1.8). verify.py prüft `class="flow"` auf jeder DNA-Seite.
 - **Keine Gedankenstriche (§A2):** Kein Em-Dash (—) im sichtbaren Text, deutsch wie englisch. Einzige Ausnahme: Title-Tag "Seite — YG MEDIA". verify.py prüft das.
 - **Safari-Regel (§A4):** NIEMALS `aspect-ratio` auf die `.ref-feature`-Bildspalte. Desktop absolute+min-height, Mobile static+auto. Dieser Bug wurde teuer behoben.
 - **Logo + Badge (§A5):** Logo nur aus echten Assets extrahieren, nie pixelweise umfärben. App-Store-Badge nie umfärben, beschneiden oder verzerren.
