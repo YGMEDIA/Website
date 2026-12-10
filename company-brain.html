@@ -26,6 +26,13 @@
   color-scheme: dark;
   --grund: #020C12;
   --flaeche: rgba(255,255,255,0.012);
+  /* Modul-Glas, Werte aus der alten Site: deutlich kraeftiger als der Flaechen-Hauch,
+     dazu die Glanzkante oben, die den Glas-Eindruck ueberhaupt erst erzeugt. */
+  --modul: rgba(255,255,255,0.04);
+  --modul-linie: rgba(255,255,255,0.15);
+  --modul-glanz: inset 0 1px 0 rgba(255,255,255,0.10);
+  --modul-klein: rgba(255,255,255,0.03);
+  --modul-klein-linie: rgba(255,255,255,0.12);
   --flaeche2: rgba(255,255,255,0.030);
   --linie: rgba(255,255,255,0.07);
   --linie2: rgba(255,255,255,0.14);
@@ -75,7 +82,7 @@ h1 em { font-family: var(--serif); font-style: italic; font-weight: 600; color: 
 
 .band { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--linie); border: 1px solid var(--linie); border-radius: 20px; overflow: hidden; margin-top: 26px; }
 @media (min-width: 560px) { .band { grid-template-columns: repeat(4, 1fr); } }
-.band div { background: var(--flaeche); padding: 17px 16px; backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.band div { background: var(--modul-klein); padding: 24px 18px; box-shadow: var(--modul-glanz); backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .band b { display: block; font-size: 1.95rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1.1; }
 .band span { font-size: 0.77rem; color: var(--gedaempft); line-height: 1.4; display: block; margin-top: 1px; }
 .band div:nth-child(1) b { color: var(--hell); }
@@ -83,14 +90,10 @@ h1 em { font-family: var(--serif); font-style: italic; font-weight: 600; color: 
 .band div:nth-child(3) b { color: var(--mint); }
 .band div:nth-child(4) b { color: var(--koralle); }
 
-section { position: relative; padding: 68px 0; }
-section::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 50vw); width: 100vw;
-  z-index: -1; border-top: 1px solid var(--linie2); }
-/* Jedes zweite Modul legt sich als ruhige Flaeche ueber den Flow, statt ihn durchscheinen zu lassen.
-   Gedunkelt, nicht aufgehellt: die Glas-Karten (0.012 Weiss) muessen heller bleiben als ihr Untergrund,
-   sonst versinken sie darin. */
-section:nth-of-type(even)::before { background: rgba(1,7,11,0.62); }
-section:first-of-type::before { border-top: none; }
+/* Abschnitte tragen nur Abstand, keinen eigenen Rahmen: der Flow bleibt durchgehend.
+   Die Module sind die Inhaltskarten darin. Muster und Werte aus website.html der
+   alten Site (geloescht 2026-09-19, hier aus der Git-Historie geholt). */
+section { margin-top: 74px; }
 /* Modulnummer vor der Abschnittsmarke: macht sichtbar, dass die Seite aus Bausteinen besteht. */
 section > .vor::before { counter-increment: modul; content: counter(modul, decimal-leading-zero);
   margin-right: 10px; opacity: 0.45; font-variant-numeric: tabular-nums; }
@@ -104,7 +107,7 @@ p + p { margin-top: 12px; }
 .raster { display: grid; gap: 11px; margin-top: 16px; }
 .r2 { grid-template-columns: 1fr; } .r3 { grid-template-columns: 1fr; } .r4 { grid-template-columns: 1fr 1fr; }
 @media (min-width: 680px) { .r2 { grid-template-columns: 1fr 1fr; } .r3 { grid-template-columns: repeat(3, 1fr); } .r4 { grid-template-columns: repeat(4, 1fr); } }
-.karte { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 20px; padding: 16px 18px;
+.karte { background: var(--modul); border: 1px solid var(--modul-linie); border-radius: 20px; padding: 26px 24px; box-shadow: var(--modul-glanz);
          backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .karte p { font-size: 0.87rem; margin-top: 2px; line-height: 1.5; }
 .karte .zahl { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; display: block; line-height: 1.2; }
@@ -118,14 +121,14 @@ p + p { margin-top: 12px; }
 .saeulen { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; margin-top: 16px; }
 @media (min-width: 560px) { .saeulen { grid-template-columns: repeat(4, 1fr); } }
 @media (min-width: 820px) { .saeulen { grid-template-columns: repeat(7, 1fr); } }
-.saeule { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 14px; padding: 11px 8px; text-align: center;
+.saeule { background: var(--modul-klein); border: 1px solid var(--modul-klein-linie); border-radius: 16px; padding: 16px 8px; text-align: center; box-shadow: var(--modul-glanz);
           backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .saeule b { display: block; font-size: 1.1rem; font-weight: 800; color: var(--amber); font-variant-numeric: tabular-nums; line-height: 1.2; }
 .saeule span { font-size: 0.69rem; color: var(--gedaempft); display: block; line-height: 1.28; margin-top: 1px; }
 .saeule.summe { background: rgba(43,134,167,0.20); border-color: var(--akzent); }
 .saeule.summe b { color: var(--hell); } .saeule.summe span { color: var(--text); }
 
-.meldung { background: var(--flaeche); border: 1px solid var(--linie); border-left: 2px solid var(--gedaempft); border-radius: 0 20px 20px 0; padding: 12px 16px;
+.meldung { background: var(--modul-klein); border: 1px solid var(--modul-klein-linie); border-left: 2px solid var(--gedaempft); border-radius: 0 20px 20px 0; padding: 18px 22px; box-shadow: var(--modul-glanz);
            backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .meldung b { display: block; font-size: 0.86rem; font-weight: 600; color: var(--text); line-height: 1.45; }
 .meldung span.txt { font-size: 0.83rem; color: var(--gedaempft); line-height: 1.45; display: block; margin-top: 1px; }
@@ -143,7 +146,7 @@ ul.liste { list-style: none; display: grid; gap: 8px; margin-top: 4px; }
 ul.liste li { padding-left: 18px; position: relative; color: var(--gedaempft); max-width: 66ch; font-size: 0.91rem; line-height: 1.5; }
 ul.liste li::before { content: ""; position: absolute; left: 0; top: 0.58em; width: 6px; height: 6px; border-radius: 50%; background: var(--koralle); }
 ul.liste li strong { color: var(--text); font-weight: 600; }
-.grenze { border: 1px solid var(--linie); border-radius: 20px; padding: 18px 21px; margin-top: 16px; background: var(--flaeche);
+.grenze { border: 1px solid var(--modul-linie); border-radius: 20px; padding: 28px 26px; margin-top: 20px; background: var(--modul); box-shadow: var(--modul-glanz);
           backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .offen { border: 1px dashed var(--amber); border-radius: 20px; padding: 18px 20px; margin-top: 16px; background: rgba(227,168,87,0.07); }
 .offen .mini { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--amber); font-weight: 700; display: block; margin-bottom: 5px; }
@@ -177,21 +180,27 @@ footer a { color: var(--hell); }
 .knopf.neben:hover { border-color: var(--hell); }
 .tat .dazu { font-size: 0.8rem; color: var(--gedaempft); }
 .tat .dazu a { color: var(--hell); }
-.zwischenruf { margin: 44px 0 10px; padding: 20px 24px; border-radius: 20px; background: var(--flaeche);
-  border: 1px solid var(--linie); border-left: 2px solid var(--akzent);
+.zwischenruf { margin: 74px 0 0; padding: 26px 28px; border-radius: 20px; background: var(--modul);
+  border: 1px solid var(--modul-linie); border-left: 2px solid var(--akzent); box-shadow: var(--modul-glanz);
   backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .zwischenruf p { max-width: none; color: var(--text); }
 .zwischenruf a { color: var(--hell); font-weight: 600; }
-.abschluss { margin: 54px 0 0; padding: 30px 28px; border-radius: 20px; background: var(--flaeche2);
-  border: 1px solid var(--linie2); backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.abschluss { margin: 74px 0 0; padding: 44px 40px; border-radius: 28px; background: var(--modul);
+  border: 1px solid var(--modul-linie); box-shadow: var(--modul-glanz); backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .abschluss h2 { margin-bottom: 8px; }
 .werke { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 18px; }
-.werk { padding: 14px 16px; border-radius: 14px; background: var(--flaeche); border: 1px solid var(--linie);
+.werk { padding: 22px 20px; border-radius: 16px; background: var(--modul-klein); border: 1px solid var(--modul-klein-linie); box-shadow: var(--modul-glanz);
   backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .werk b { display: block; font-size: 0.86rem; color: var(--text); margin-bottom: 3px; }
 .werk span { display: block; font-size: 0.78rem; color: var(--gedaempft); line-height: 1.5; }
 @media (min-width: 620px) { .werke { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 640px) { .blatt { padding: 38px 20px 46px; } section { padding: 48px 0; } }
+@media (max-width: 640px) {
+  .blatt { padding: 38px 20px 46px; }
+  section { margin-top: 52px; }
+  .karte { padding: 20px 18px; } .grenze { padding: 22px 20px; } .werk { padding: 18px 16px; }
+  .abschluss { padding: 28px 22px; } .zwischenruf { padding: 20px 20px; margin-top: 52px; }
+  .band div { padding: 18px 14px; }
+}
 @media print {
   body { background: #fff; color: #111; }
   .flow, body::after { display: none; }
@@ -222,9 +231,9 @@ footer a { color: var(--hell); }
   .zwischenruf p, .werk b { color: #111; }
   .werk span, .tat .dazu { color: #444; }
   .zwischenruf a, .tat .dazu a { color: #0A5C7A; }
-  section::before { background: none !important; border-top-color: #ccc !important; }
   section > .vor::before { opacity: 0.6; }
-  section { padding: 24px 0; }
+  section { margin-top: 26px; }
+  .karte, .grenze, .meldung, .werk, .saeule, .band div, .abschluss, .zwischenruf { box-shadow: none !important; }
   section, .abschluss, .zwischenruf { break-inside: avoid; }
 }
 </style>
@@ -470,8 +479,10 @@ footer a { color: var(--hell); }
 <section>
   <span class="vor f-amber">Umfang und Preis</span>
   <h2>Was das Aufsetzen umfasst</h2>
-  <p>Das Gehirn wird einmalig aufgesetzt, an Ihrem Geschäftsmodell ausgerichtet und mit den Systemen verbunden, die Sie schon haben. Danach läuft es auf Ihren Rechnern und gehört Ihnen: kein Abo, keine laufende Begleitung nötig.</p>
-  <p>Wie viele Termine das braucht und was es einmalig kostet, hängt an der Größe des Betriebs und daran, wie viele Systeme angebunden werden. Beides klären wir im ersten Gespräch, bevor etwas beginnt.</p>
+  <div class="grenze">
+    <p>Das Gehirn wird einmalig aufgesetzt, an Ihrem Geschäftsmodell ausgerichtet und mit den Systemen verbunden, die Sie schon haben. Danach läuft es auf Ihren Rechnern und gehört Ihnen: kein Abo, keine laufende Begleitung nötig.</p>
+    <p>Wie viele Termine das braucht und was es einmalig kostet, hängt an der Größe des Betriebs und daran, wie viele Systeme angebunden werden. Beides klären wir im ersten Gespräch, bevor etwas beginnt.</p>
+  </div>
 </section>
 
 <div class="abschluss">

@@ -155,6 +155,68 @@ Band und Karte haette das vor dem Bauen gezeigt. Bei geschichteten Oberflaechen
 gehoeren die Werte aller Ebenen nebeneinander gelegt, bevor eine davon geaendert
 wird.
 
+## Runde 3: Runde 2 war falsch verstanden
+
+Yasins Korrektur: "Ich habe zwar gesagt, so in Modulen, aber ich meinte die Inhalte.
+Du solltest keine Module und Container erstellen, wo jetzt ueberall ein einzelner
+Farbverlauf ist. Und der Hintergrund war schon richtig so, nur die Inhalte sollten
+als Module so gepackt werden." Dazu: "Wie die alte Webseite damals."
+
+Ich hatte "Module" als Hintergrundgliederung gelesen und den durchgehenden Flow in
+zehn Streifen zerschnitten, jeder mit seinem eigenen Ausschnitt des Verlaufs. Genau
+das Gegenteil: der Flow ist ein zusammenhaengendes Bild und darf nicht gestueckelt
+werden. Gemeint waren die **Inhalte**, die als Karten gefasst gehoeren.
+
+**Quelle statt Gedaechtnis.** "Wie die alte Webseite damals" heisst: die Service-
+Seiten vor dem Minimal-Auftritt. Die sind am 2026-09-19 geloescht (Commit 10efa9e),
+stehen aber in der Historie. `git show 10efa9e~1:website.html` holt sie zurueck.
+Das Muster darin:
+
+| | alte Site | company-brain vorher |
+|---|---|---|
+| `section` | `padding: 8rem 0`, **kein Rahmen** | Rahmen und Band (Runde 2) |
+| Karten-Flaeche | `rgba(255,255,255,0.04)` | `0.012` |
+| Karten-Rahmen | `rgba(255,255,255,0.15)` | `0.07` |
+| Innenabstand | `2.5rem 2rem` (40/32 px) | 16/18 px |
+| Glanzkante | `inset 0 1px 0 rgba(255,255,255,0.10)` | keine |
+
+Meine Karten waren also rund dreimal zu schwach in der Flaeche, doppelt zu schwach
+im Rahmen, mit halbem Innenabstand und ohne die obere Glanzkante, die den
+Glas-Eindruck ueberhaupt erst erzeugt. Deshalb las sich die Seite als Fliesstext mit
+Andeutung von Rahmen statt als Modulen.
+
+Umgesetzt: Baender und Abschnitts-Container komplett raus (`section { margin-top:
+74px }`, sonst nichts). Vier neue Variablen mit den alten Werten (`--modul`,
+`--modul-linie`, `--modul-glanz`, `--modul-klein`), angewendet auf Karte, Grenze,
+Meldung, Werk, Saeule, Zahlenband, Zwischenruf und Abschluss. Innenabstaende
+verdoppelt. Der Abschlussblock auf 28 px Radius und 44/40 Innenabstand, wie
+`.cta-inner` der alten Site. Die Modulnummern aus Runde 2 bleiben, sie stoerten
+nicht und machen die Gliederung explizit.
+
+Dazu ein Fund beim Durchsehen: Modul 10 "Umfang und Preis" war der einzige
+Abschnitt ohne Karte, also nackter Text zwischen lauter Modulen. In eine `.grenze`
+gepackt, damit die Gliederung durchgehend ist.
+
+### Verify Runde 3
+- verify.py gruen, 10 Seiten.
+- `getComputedStyle(section, '::before').content` → `"none"`: die Baender sind
+  wirklich weg, der Flow laeuft wieder durch.
+- 0 Em-Dashes, kein Ueberstand, kein Querlauf. Desktop 6387 px, mobil 9868 px.
+- Mobil 375 px: Innenabstaende und Abschnittsabstaende eigens zurueckgefahren.
+- Druckregeln: Glanzkante auf allen Modulen abgeschaltet.
+
+### Gelernt
+**"Wie damals" ist eine Quellenangabe, keine Stimmung.** Die alte Site lag die
+ganze Zeit in der Git-Historie. Einmal `git show <commit>~1:<datei>` ersetzt jedes
+Nachempfinden durch exakte Werte. Bei jedem Verweis auf einen frueheren Stand
+zuerst pruefen, ob der Stand noch irgendwo liegt, bevor ich ihn nachbaue.
+
+**Das Wort "Modul" allein war nicht genug, um die Ebene zu bestimmen.** Hintergrund
+oder Inhalt, beides laesst sich darunter verstehen, und ich habe die falsche Ebene
+gewaehlt und ganz ausgebaut, statt die billigere Rueckfrage zu stellen. Bei einer
+Gestaltungsanweisung, die auf zwei Ebenen passt, kostet eine Frage eine Zeile und
+ein falscher Vollausbau eine Runde.
+
 ## Nachtrag: der Deploy ist zweimal gescheitert, nicht an der Seite
 
 Der Push loeste den Workflow aus, und `deploy-pages@v4` brach ab:
