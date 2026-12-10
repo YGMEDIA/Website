@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company Brain — YG MEDIA®</title>
+<meta name="description" content="Company Brain von YG MEDIA: das Unternehmensgehirn, das einmalig aufgesetzt und mit Ihren vorhandenen Systemen verbunden wird. Aufbau, Nutzen, Ablauf und Grenzen auf einen Blick.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Company Brain · YG MEDIA®">
+<meta property="og:description" content="Ihr Betrieb, einmal vollständig aufgeschrieben. Und eine KI, die ihn wirklich kennt. 13 Säulen, 107 Fachbereiche, einmal aufgesetzt.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yg-media.de/company-brain">
+<meta property="og:image" content="https://yg-media.de/assets/og-image-2026.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="YG MEDIA®">
+<meta property="og:locale" content="de_DE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:ital,wght@1,600&display=swap">
+<style>
+/* YG-MEDIA-Gestaltung: dunkler Grund, Flow-Hintergrund, Inter, Playfair-Kursive im Titel.
+   Gegen die Monotonie: fünf Akzentfarben mit Bedeutung und abwechselnde Flächen,
+   damit nicht jeder Abschnitt gleich aussieht. */
+:root {
+  color-scheme: dark;
+  --grund: #020C12;
+  --flaeche: rgba(255,255,255,0.012);
+  --flaeche2: rgba(255,255,255,0.030);
+  --linie: rgba(255,255,255,0.07);
+  --linie2: rgba(255,255,255,0.14);
+  --text: #F0F0F0;
+  --gedaempft: #8B8B94;
+  --akzent: #2B86A7;
+  --hell: #58B6D8;
+  /* Akzente mit Aufgabe, nicht zur Zierde */
+  --amber: #E3A857;   /* Takt, Wiederholung, Routine */
+  --koralle: #E8806A; /* überfällig, Rückstand, Grenze */
+  --mint: #6CC2A0;    /* entschieden, erledigt, Mensch */
+  --lila: #B396D4;    /* Stille, da passiert nichts */
+  --display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--grund); color: var(--text); font-family: var(--display);
+  line-height: 1.6; font-size: 15px; position: relative; overflow-x: hidden;
+}
+/* Flow-Hintergrund, Werte aus index.html von yg-media.de übernommen:
+   weiche blaue Farbfelder, additiv überblendet, unscharf, langsam wandernd.
+   Keine Orbs, kein Raster, keine Partikel, kein zweiter Farbton. */
+.flow { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
+        background: linear-gradient(118deg, #01070B 0%, #020C14 44%, #05263D 100%); }
+.flow span { position: absolute; display: block; mix-blend-mode: screen; filter: blur(52px); }
+.flow-a { width: 76vw; height: 74vh; top: -6vh; left: 40vw; background: radial-gradient(circle at 50% 50%, rgba(16,118,174,0.46), rgba(16,118,174,0) 62%); transform-origin: 38% 64%; animation: flowA 46s linear infinite; }
+.flow-b { width: 64vw; height: 68vh; top: 10vh; left: 56vw; background: radial-gradient(circle at 50% 50%, rgba(10,88,146,0.42), rgba(10,88,146,0) 64%); transform-origin: 62% 36%; animation: flowB 63s linear infinite reverse; }
+.flow-c { width: 88vw; height: 60vh; top: 34vh; left: 34vw; background: radial-gradient(circle at 50% 50%, rgba(22,142,192,0.24), rgba(22,142,192,0) 60%); transform-origin: 44% 56%; animation: flowC 81s linear infinite; }
+.flow-d { width: 58vw; height: 58vh; top: -2vh; left: 66vw; background: radial-gradient(circle at 50% 50%, rgba(8,70,118,0.38), rgba(8,70,118,0) 64%); animation: flowD 54s ease-in-out infinite alternate; }
+@keyframes flowA { to { transform: rotate(360deg); } }
+@keyframes flowB { to { transform: rotate(360deg); } }
+@keyframes flowC { to { transform: rotate(360deg); } }
+@keyframes flowD { from { transform: translate3d(-5vw,-3vh,0); } to { transform: translate3d(3vw,5vh,0); } }
+@media (prefers-reduced-motion: reduce) { .flow span { animation: none; } }
+/* Grain gegen Streifenbildung, wie auf der Website */
+body::after { content: ''; position: fixed; inset: 0; z-index: 3; pointer-events: none; opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E"); }
+.blatt { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 50px 26px 70px; }
+
+header { border-bottom: 1px solid var(--linie); padding-bottom: 28px; }
+.marke { font-size: 0.7rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--hell); font-weight: 600; }
+.marke sup { font-size: 0.62em; vertical-align: 0.42em; letter-spacing: 0; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.85rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.08; text-wrap: balance; margin: 15px 0 0; }
+h1 em { font-family: var(--serif); font-style: italic; font-weight: 600; color: var(--hell); }
+.unter { margin-top: 15px; font-size: 1.02rem; color: var(--gedaempft); max-width: 58ch; }
+
+.band { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--linie); border: 1px solid var(--linie); border-radius: 20px; overflow: hidden; margin-top: 26px; }
+@media (min-width: 560px) { .band { grid-template-columns: repeat(4, 1fr); } }
+.band div { background: var(--flaeche); padding: 17px 16px; backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.band b { display: block; font-size: 1.95rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.band span { font-size: 0.77rem; color: var(--gedaempft); line-height: 1.4; display: block; margin-top: 1px; }
+.band div:nth-child(1) b { color: var(--hell); }
+.band div:nth-child(2) b { color: var(--amber); }
+.band div:nth-child(3) b { color: var(--mint); }
+.band div:nth-child(4) b { color: var(--koralle); }
+
+section { margin-top: 42px; }
+.vor { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; display: block; margin-bottom: 7px; }
+h2 { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.022em; margin: 0; text-wrap: balance; }
+h3 { font-size: 0.94rem; font-weight: 600; margin: 0 0 3px; }
+p { max-width: 66ch; color: var(--gedaempft); font-size: 0.94rem; }
+p + p { margin-top: 12px; }
+.satz { color: var(--text); font-size: 1.04rem; max-width: 54ch; margin-top: 10px; }
+
+.raster { display: grid; gap: 11px; margin-top: 16px; }
+.r2 { grid-template-columns: 1fr; } .r3 { grid-template-columns: 1fr; } .r4 { grid-template-columns: 1fr 1fr; }
+@media (min-width: 680px) { .r2 { grid-template-columns: 1fr 1fr; } .r3 { grid-template-columns: repeat(3, 1fr); } .r4 { grid-template-columns: repeat(4, 1fr); } }
+.karte { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 20px; padding: 16px 18px;
+         backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.karte p { font-size: 0.87rem; margin-top: 2px; line-height: 1.5; }
+.karte .zahl { font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; display: block; line-height: 1.2; }
+.karte .mini { font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; display: block; margin-bottom: 5px; }
+.f-hell { color: var(--hell); } .f-amber { color: var(--amber); } .f-koralle { color: var(--koralle); }
+.f-mint { color: var(--mint); } .f-lila { color: var(--lila); } .f-grau { color: var(--gedaempft); }
+.k-hell { border-top: 2px solid var(--hell); } .k-amber { border-top: 2px solid var(--amber); }
+.k-koralle { border-top: 2px solid var(--koralle); } .k-mint { border-top: 2px solid var(--mint); }
+.k-lila { border-top: 2px solid var(--lila); }
+
+.saeulen { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; margin-top: 16px; }
+@media (min-width: 560px) { .saeulen { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 820px) { .saeulen { grid-template-columns: repeat(7, 1fr); } }
+.saeule { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 14px; padding: 11px 8px; text-align: center;
+          backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.saeule b { display: block; font-size: 1.1rem; font-weight: 800; color: var(--amber); font-variant-numeric: tabular-nums; line-height: 1.2; }
+.saeule span { font-size: 0.69rem; color: var(--gedaempft); display: block; line-height: 1.28; margin-top: 1px; }
+.saeule.summe { background: rgba(43,134,167,0.20); border-color: var(--akzent); }
+.saeule.summe b { color: var(--hell); } .saeule.summe span { color: var(--text); }
+
+.meldung { background: var(--flaeche); border: 1px solid var(--linie); border-left: 2px solid var(--gedaempft); border-radius: 0 20px 20px 0; padding: 12px 16px;
+           backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.meldung b { display: block; font-size: 0.86rem; font-weight: 600; color: var(--text); line-height: 1.45; }
+.meldung span.txt { font-size: 0.83rem; color: var(--gedaempft); line-height: 1.45; display: block; margin-top: 1px; }
+.meldung .typ { font-size: 0.65rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 3px; }
+.m-amber { border-left-color: var(--amber); } .m-amber .typ { color: var(--amber); }
+.m-koralle { border-left-color: var(--koralle); } .m-koralle .typ { color: var(--koralle); }
+.m-hell { border-left-color: var(--hell); } .m-hell .typ { color: var(--hell); }
+.m-mint { border-left-color: var(--mint); } .m-mint .typ { color: var(--mint); }
+.m-lila { border-left-color: var(--lila); } .m-lila .typ { color: var(--lila); }
+
+.marken { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 15px; }
+.marken span { font-size: 0.79rem; color: var(--gedaempft); background: var(--flaeche); border: 1px solid var(--linie); border-radius: 100px; padding: 5px 12px; }
+
+ul.liste { list-style: none; display: grid; gap: 8px; margin-top: 4px; }
+ul.liste li { padding-left: 18px; position: relative; color: var(--gedaempft); max-width: 66ch; font-size: 0.91rem; line-height: 1.5; }
+ul.liste li::before { content: ""; position: absolute; left: 0; top: 0.58em; width: 6px; height: 6px; border-radius: 50%; background: var(--koralle); }
+ul.liste li strong { color: var(--text); font-weight: 600; }
+.grenze { border: 1px solid var(--linie); border-radius: 20px; padding: 18px 21px; margin-top: 16px; background: var(--flaeche);
+          backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.offen { border: 1px dashed var(--amber); border-radius: 20px; padding: 18px 20px; margin-top: 16px; background: rgba(227,168,87,0.07); }
+.offen .mini { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--amber); font-weight: 700; display: block; margin-bottom: 5px; }
+
+svg.bild { width: 100%; height: auto; display: block; margin-top: 16px; }
+svg.bild .fl { fill: rgba(255,255,255,0.035); stroke: var(--linie2); }
+svg.bild .ak { fill: rgba(43,134,167,0.18); stroke: var(--akzent); }
+svg.bild .am { fill: rgba(227,168,87,0.14); stroke: var(--amber); }
+svg.bild text { font-family: var(--display); fill: var(--gedaempft); font-size: 11.5px; }
+svg.bild text.t { fill: var(--text); font-size: 13px; font-weight: 600; }
+svg.bild text.h { fill: var(--gedaempft); font-size: 10px; letter-spacing: 0.16em; font-weight: 700; }
+svg.bild text.ha { fill: var(--amber); font-size: 10px; letter-spacing: 0.16em; font-weight: 700; }
+svg.bild text.ht { fill: var(--hell); font-size: 10px; letter-spacing: 0.16em; font-weight: 700; }
+svg.bild line, svg.bild path { stroke: var(--linie2); fill: none; }
+
+footer { margin-top: 46px; border-top: 1px solid var(--linie); padding-top: 22px; display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: baseline; justify-content: space-between; }
+footer a { color: var(--hell); }
+.kontakt { font-size: 0.92rem; color: var(--text); }
+.fuss { font-size: 0.76rem; color: var(--gedaempft); text-align: right; }
+@media (max-width: 640px) { .blatt { padding: 38px 20px 52px; } .fuss { text-align: left; } }
+@media print {
+  body { background: #fff; color: #111; }
+  .flow, body::after { display: none; }
+  .blatt { max-width: none; padding: 0; }
+  .karte, .grenze, .offen, .saeule, .meldung, .band div, .marken span { background: #fff; border-color: #ccc; }
+  .band { background: #ccc; border-color: #ccc; }
+  p, .karte p, ul.liste li, .band span, .saeule span, .meldung span.txt, .marken span, .fuss { color: #444; }
+  .marke, h1 em, footer a { color: #0A5C7A; }
+  .f-hell, .m-hell .typ, .saeule.summe b { color: #0A5C7A; }
+  .f-amber, .m-amber .typ, .saeule b, .offen .mini { color: #8A5513; }
+  .f-koralle, .m-koralle .typ { color: #9E3B2A; }
+  .f-mint, .m-mint .typ { color: #3F6B4F; }
+  .f-lila, .m-lila .typ { color: #5E4777; }
+  .band div:nth-child(1) b { color: #0A5C7A; } .band div:nth-child(2) b { color: #8A5513; }
+  .band div:nth-child(3) b { color: #3F6B4F; } .band div:nth-child(4) b { color: #9E3B2A; }
+  .saeule.summe { background: #EDF3F5; border-color: #0A5C7A; } .saeule.summe span { color: #111; }
+  ul.liste li::before { background: #9E3B2A; }
+  .offen { background: #FDF8EF; border-color: #8A5513; }
+  svg.bild .fl { fill: #fff; stroke: #bbb; }
+  svg.bild .ak { fill: #EDF3F5; stroke: #0A5C7A; }
+  svg.bild .am { fill: #FBF2E4; stroke: #8A5513; }
+  svg.bild text { fill: #444; } svg.bild text.t { fill: #111; }
+  svg.bild text.h { fill: #666; } svg.bild text.ha { fill: #8A5513; } svg.bild text.ht { fill: #0A5C7A; }
+  svg.bild line, svg.bild path { stroke: #888; }
+  section { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="flow"><span class="flow-a"></span><span class="flow-b"></span><span class="flow-c"></span><span class="flow-d"></span></div>
+
+<div class="blatt">
+
+<header>
+  <div class="marke">YG MEDIA<sup>&reg;</sup> · Company Brain</div>
+  <h1>Ihr Betrieb, einmal vollständig aufgeschrieben. Und eine KI, die ihn <em>wirklich kennt</em>.</h1>
+  <p class="unter">Einmal aufgesetzt, mit Ihren Systemen verbunden, danach gehört er Ihnen. Kein Abo, keine Cloud, kein neues Programm.</p>
+  <div class="band">
+    <div><b>13</b><span>Säulen vom Vertrieb bis Recht</span></div>
+    <div><b>107</b><span>Fachbereiche, einzeln geprüft</span></div>
+    <div><b>535</b><span>vorbereitete Ablagen</span></div>
+    <div><b>22</b><span>Fragen zum Einstieg</span></div>
+  </div>
+</header>
+
+<section>
+  <span class="vor f-koralle">Das Problem</span>
+  <h2>Eine Frage, fünf Orte</h2>
+  <p class="satz">„Was haben wir dem Kunden letztes Jahr berechnet?" ist heute eine Suche durch fünf Systeme und zwei Köpfe.</p>
+  <svg class="bild" viewBox="0 0 840 212" role="img" aria-label="Heute liegt das Wissen verstreut, danach an einem Ort">
+    <text class="h" x="0" y="12">HEUTE</text>
+    <rect class="fl" x="0" y="26" width="148" height="40" rx="7" stroke-width="1"/>
+    <text x="74" y="51" text-anchor="middle">Buchhaltung</text>
+    <rect class="fl" x="0" y="76" width="148" height="40" rx="7" stroke-width="1"/>
+    <text x="74" y="101" text-anchor="middle">Fachsoftware</text>
+    <rect class="fl" x="0" y="126" width="148" height="40" rx="7" stroke-width="1"/>
+    <text x="74" y="151" text-anchor="middle">Tabellen</text>
+    <rect class="fl" x="162" y="51" width="148" height="40" rx="7" stroke-width="1"/>
+    <text x="236" y="76" text-anchor="middle">Mailpostfach</text>
+    <rect class="fl" x="162" y="101" width="148" height="40" rx="7" stroke-width="1"/>
+    <text x="236" y="126" text-anchor="middle">Köpfe</text>
+    <path d="M334 96 L400 96" stroke-width="1.3"/>
+    <path d="M392 90 L400 96 L392 102" stroke-width="1.3"/>
+    <text class="ht" x="426" y="12">DANACH</text>
+    <rect class="ak" x="426" y="26" width="414" height="140" rx="11" stroke-width="1.2"/>
+    <text class="t" x="633" y="53" text-anchor="middle">Ein Ort, an dem alles zusammenläuft</text>
+    <rect class="fl" x="446" y="68" width="122" height="36" rx="7" stroke-width="1"/>
+    <text x="507" y="91" text-anchor="middle">Abläufe</text>
+    <rect class="fl" x="576" y="68" width="114" height="36" rx="7" stroke-width="1"/>
+    <text x="633" y="91" text-anchor="middle">Zahlen</text>
+    <rect class="fl" x="698" y="68" width="122" height="36" rx="7" stroke-width="1"/>
+    <text x="759" y="91" text-anchor="middle">Befugnisse</text>
+    <rect class="fl" x="446" y="112" width="122" height="36" rx="7" stroke-width="1"/>
+    <text x="507" y="135" text-anchor="middle">Entscheidungen</text>
+    <rect class="fl" x="576" y="112" width="114" height="36" rx="7" stroke-width="1"/>
+    <text x="633" y="135" text-anchor="middle">Termine</text>
+    <rect class="fl" x="698" y="112" width="122" height="36" rx="7" stroke-width="1"/>
+    <text x="759" y="135" text-anchor="middle">Verträge</text>
+    <text x="0" y="196">Die Fachsysteme bleiben, wo sie sind. Das Gehirn liest sie und hält zusammen, was zusammengehört.</text>
+  </svg>
+  <div class="raster r4">
+    <div class="karte k-koralle"><span class="zahl f-koralle">1</span><h3>Kopf</h3><p>Alles läuft über den Chef. Zwei Wochen Urlaub sind ein Risiko.</p></div>
+    <div class="karte k-amber"><span class="zahl f-amber">5+</span><h3>Systeme</h3><p>Jedes weiß ein Stück. Keines weiß, wie der Betrieb läuft.</p></div>
+    <div class="karte k-lila"><span class="zahl f-lila">2×</span><h3>Entscheidungen</h3><p>Niemand weiß mehr, warum man es damals so geregelt hat.</p></div>
+    <div class="karte k-hell"><span class="zahl f-hell">0</span><h3>Kontext für KI</h3><p>ChatGPT kennt Ihre Zahlen nicht und erfindet, was ihm fehlt.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="vor f-amber">Der Aufbau</span>
+  <h2>Dreizehn Säulen, 107 Bereiche</h2>
+  <p class="satz">Jeder Bereich wird einzeln geprüft: zählt heute, kommt später, trifft uns nicht. Was nicht zutrifft, bleibt leer und stört nicht.</p>
+  <div class="saeulen">
+    <div class="saeule"><b>9</b><span>Geschäfts&shy;führung</span></div>
+    <div class="saeule"><b>8</b><span>Finanzen</span></div>
+    <div class="saeule"><b>9</b><span>Personal</span></div>
+    <div class="saeule"><b>10</b><span>Marketing</span></div>
+    <div class="saeule"><b>8</b><span>Vertrieb</span></div>
+    <div class="saeule"><b>8</b><span>Produkt</span></div>
+    <div class="saeule"><b>10</b><span>Operations</span></div>
+    <div class="saeule"><b>8</b><span>IT</span></div>
+    <div class="saeule"><b>8</b><span>Recht</span></div>
+    <div class="saeule"><b>8</b><span>Kunden</span></div>
+    <div class="saeule"><b>8</b><span>Einkauf</span></div>
+    <div class="saeule"><b>8</b><span>Verwaltung</span></div>
+    <div class="saeule"><b>5</b><span>Markt</span></div>
+    <div class="saeule summe"><b>107</b><span>Bereiche</span></div>
+  </div>
+  <div class="raster r3">
+    <div class="karte"><span class="mini f-hell">je Bereich</span><h3>Fünf feste Fächer</h3><p>Prozesse, Verantwortung, Kennzahlen, Werkzeuge, Dokumentation. Immer gleich, überall.</p></div>
+    <div class="karte"><span class="mini f-amber">28 Vorlagen</span><h3>Für jedes Objekt</h3><p>Rolle, Ziel, Prozess, Kennzahl, Entscheidung, Befund. Niemand erfindet ein Format.</p></div>
+    <div class="karte"><span class="mini f-mint">geprüft</span><h3>Die Ordnung hält</h3><p>Ein Werkzeug prüft Struktur und Verweise. Kaputt kann sie niemand machen.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="vor f-mint">Der Nutzen</span>
+  <h2>Was sich ab Tag eins ändert</h2>
+  <div class="raster r2">
+    <div class="karte"><h3>Niemand fragt mehr nach, wie das ging</h3><p>Der Ablauf steht geschrieben, mit Schritten, Übergabe und Fertig-Kriterium.</p></div>
+    <div class="karte"><h3>Jeder macht da weiter, wo der andere aufhörte</h3><p>Urlaub, Krankheit, Wechsel: Der Stand steht in der Datei, nicht im Kopf des Kollegen.</p></div>
+    <div class="karte"><h3>Ein Blick, und Sie wissen, wo der Betrieb steht</h3><p>Jede Zahl mit Quelle und Datum. Kein Zusammensuchen vor jedem Gespräch.</p></div>
+    <div class="karte"><h3>Die Dokumentation entsteht nebenbei</h3><p>Was entschieden wird, steht am selben Tag an seinem Platz. Niemand schreibt sie hinterher.</p></div>
+    <div class="karte"><h3>Einarbeitung dauert Tage statt Wochen</h3><p>Der Neue liest Abläufe und Grenzen selbst nach, statt bei jedem Einzelfall zu fragen.</p></div>
+    <div class="karte"><h3>Angebote und Verträge entstehen schneller</h3><p>Die KI arbeitet mit Ihren Preisen und Grenzen, nicht mit Vorlagen aus dem Netz.</p></div>
+  </div>
+  <p style="margin-top:14px">Was das in Stunden und Euro bedeutet, hängt vom Betrieb ab, und wir erfinden dafür keine Zahl. Nach den ersten Wochen liefert Ihr eigenes Gehirn sie, weil es mitzählt, welche Arbeit sich wiederholt.</p>
+</section>
+
+<section>
+  <span class="vor f-hell">Der Ablauf</span>
+  <h2>Vier Schritte, dann läuft es</h2>
+  <svg class="bild" viewBox="0 0 840 130" role="img" aria-label="Vier Schritte vom Ausfüllen bis zum Aufsetzen">
+    <rect class="am" x="0" y="8" width="192" height="62" rx="9" stroke-width="1.2"/>
+    <text class="ha" x="15" y="27">SCHRITT 1</text>
+    <text class="t" x="15" y="47">Ausfüllen</text>
+    <text x="15" y="62">22 Fragen, rund 25 Minuten</text>
+    <rect class="am" x="216" y="8" width="192" height="62" rx="9" stroke-width="1.2"/>
+    <text class="ha" x="231" y="27">SCHRITT 2</text>
+    <text class="t" x="231" y="47">Speichern</text>
+    <text x="231" y="62">eine Datei entsteht</text>
+    <rect class="ak" x="432" y="8" width="192" height="62" rx="9" stroke-width="1.2"/>
+    <text class="ht" x="447" y="27">SCHRITT 3</text>
+    <text class="t" x="447" y="47">Übernehmen</text>
+    <text x="447" y="62">ein Doppelklick</text>
+    <rect class="ak" x="648" y="8" width="192" height="62" rx="9" stroke-width="1.2"/>
+    <text class="ht" x="663" y="27">SCHRITT 4</text>
+    <text class="t" x="663" y="47">Aufsetzen</text>
+    <text x="663" y="62">alle 107 Bereiche</text>
+    <path d="M198 39 L210 39" stroke-width="1.3"/><path d="M204 35 L210 39 L204 43" stroke-width="1.3"/>
+    <path d="M414 39 L426 39" stroke-width="1.3"/><path d="M420 35 L426 39 L420 43" stroke-width="1.3"/>
+    <path d="M630 39 L642 39" stroke-width="1.3"/><path d="M636 35 L642 39 L636 43" stroke-width="1.3"/>
+    <rect class="am" x="0" y="95" width="11" height="11" rx="3" stroke-width="1.2"/>
+    <text x="19" y="104">Ihr Aufwand: 25 Minuten plus die Termine</text>
+    <rect class="ak" x="330" y="95" width="11" height="11" rx="3" stroke-width="1.2"/>
+    <text x="349" y="104">unser Aufwand: alles andere</text>
+  </svg>
+  <div class="raster r2">
+    <div class="karte"><span class="mini f-amber">Schritt 1 und 2</span><h3>Die Einrichtung</h3><p>Eine Oberfläche auf Ihrem Rechner stellt 22 Fragen, eine nach der anderen. Branche, Kunden, Zahlungsziele, Engpässe, Systeme, Entscheidungsgrenzen. Was Sie nicht wissen, überspringen Sie. Hinweise kommen sofort, etwa wenn ein Kunde zu groß geworden ist.</p></div>
+    <div class="karte"><span class="mini f-hell">Schritt 3 und 4</span><h3>Das Aufsetzen</h3><p>Wir gehen alle 107 Bereiche durch, verbinden Ihre Systeme und legen Rollen, Abläufe, Kennzahlen mit Quelle und die Befugnisse an. Am Ende läuft das Gehirn auf Ihrem Rechner, mit Ihrem KI-Zugang, ohne uns.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="vor f-hell">Die Anbindung</span>
+  <h2>Hier laufen Ihre Systeme zusammen</h2>
+  <svg class="bild" viewBox="0 0 840 228" role="img" aria-label="Sechs Systemgruppen führen in das Company Brain">
+    <line x1="170" y1="44" x2="330" y2="106" stroke-width="1"/>
+    <line x1="170" y1="114" x2="330" y2="120" stroke-width="1"/>
+    <line x1="170" y1="184" x2="330" y2="134" stroke-width="1"/>
+    <line x1="670" y1="44" x2="510" y2="106" stroke-width="1"/>
+    <line x1="670" y1="114" x2="510" y2="120" stroke-width="1"/>
+    <line x1="670" y1="184" x2="510" y2="134" stroke-width="1"/>
+    <rect class="fl" x="0" y="24" width="170" height="40" rx="7" stroke-width="1"/>
+    <text x="85" y="49" text-anchor="middle">Ihre Branchensoftware</text>
+    <rect class="fl" x="0" y="94" width="170" height="40" rx="7" stroke-width="1"/>
+    <text x="85" y="119" text-anchor="middle">Buchhaltung, Kanzlei</text>
+    <rect class="fl" x="0" y="164" width="170" height="40" rx="7" stroke-width="1"/>
+    <text x="85" y="189" text-anchor="middle">Kasse, Shop, Lager</text>
+    <rect class="fl" x="670" y="24" width="170" height="40" rx="7" stroke-width="1"/>
+    <text x="755" y="49" text-anchor="middle">Kalender, Termine</text>
+    <rect class="fl" x="670" y="94" width="170" height="40" rx="7" stroke-width="1"/>
+    <text x="755" y="119" text-anchor="middle">Dateiablage</text>
+    <rect class="fl" x="670" y="164" width="170" height="40" rx="7" stroke-width="1"/>
+    <text x="755" y="189" text-anchor="middle">Tabellen und Werkzeuge</text>
+    <rect class="ak" x="330" y="84" width="180" height="72" rx="11" stroke-width="1.4"/>
+    <text class="t" x="420" y="115" text-anchor="middle">Company Brain</text>
+    <text x="420" y="134" text-anchor="middle">liest, führt nicht</text>
+    <text x="0" y="218">Für jeden Wert ist festgelegt, welches System führt. Jede Verbindung steht mit Zweck, Richtung und Stand in einem Verzeichnis.</text>
+  </svg>
+  <div class="raster r2">
+    <div class="karte k-koralle"><span class="mini f-koralle">feste Grenze</span><h3>Gesundheitsdaten bleiben draußen</h3><p>Bei Praxen und Pflegediensten wird die Fachsoftware nicht angebunden. Das ist eingebaut und lässt sich nicht wegklicken.</p></div>
+    <div class="karte k-koralle"><span class="mini f-koralle">feste Grenze</span><h3>Mandantendaten bleiben draußen</h3><p>Bei Kanzleien ebenso. Das Gehirn arbeitet dort mit Abläufen und Zahlen, nicht mit Personen.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="vor f-lila">Die Selbstprüfung</span>
+  <h2>Es meldet, was Ihnen durchgeht</h2>
+  <p class="satz">Jede Arbeit hinterlässt eine Zeile. Einmal im Monat wertet sich das Gehirn selbst aus. So sehen die Meldungen aus:</p>
+  <div class="raster r2">
+    <div class="meldung m-amber"><span class="typ">Routine</span><b>„Materialbestellung Lieferant Süd": 4 mal in 60 Tagen</b><span class="txt">Vorschlag: daraus einen festen Ablauf mit Zuständigkeit machen.</span></div>
+    <div class="meldung m-koralle"><span class="typ">Kennzahl</span><b>Forderungslaufzeit: letzter Wert vor 101 Tagen</b><span class="txt">Vorschlag: Wert nachtragen oder die Zuständigkeit klären.</span></div>
+    <div class="meldung m-koralle"><span class="typ">Ziel</span><b>Termin war der 30.06., kein Ergebnis festgehalten</b><span class="txt">Vorschlag: erreicht oder verfehlt eintragen, mit Grund.</span></div>
+    <div class="meldung m-amber"><span class="typ">Befugnis</span><b>Seit 284 Tagen vorbereitet und nicht gültig</b><span class="txt">Vorschlag: freigeben, zurückziehen oder die Bedingung benennen.</span></div>
+    <div class="meldung m-lila"><span class="typ">Stille</span><b>Säule Recht: seit 115 Tagen kein Eintrag</b><span class="txt">Entweder ist das in Ordnung, oder gerade schaut niemand hin.</span></div>
+    <div class="meldung m-mint"><span class="typ">Entschieden</span><b>Angenommen, abgelehnt oder offen</b><span class="txt">Den Status setzt immer ein Mensch. Nur das zählt.</span></div>
+  </div>
+  <p style="margin-top:14px">Sieben Muster werden gesucht. Vorgeschlagen wird, entschieden wird von Ihnen: Das System ändert von sich aus keine Regel, kein Mandat und keine Struktur.</p>
+</section>
+
+<section>
+  <span class="vor f-mint">Die Passung</span>
+  <h2>Für 22 Branchen vorbereitet</h2>
+  <div class="marken">
+    <span>Bau und Ausbau</span><span>Elektro, SHK und Energie</span><span>Kfz-Werkstatt</span><span>Kfz-Handel</span>
+    <span>Metall und Produktion</span><span>Lebensmittelhandwerk</span><span>Einzelhandel</span><span>Online-Handel</span>
+    <span>Gastronomie und Hotel</span><span>Arzt- oder Zahnarztpraxis</span><span>Therapie und Heilmittel</span>
+    <span>Pflegedienst oder Pflegeheim</span><span>Beratung und Agentur</span><span>IT und Software</span>
+    <span>Steuer, Recht und Finanzen</span><span>Immobilien und Verwaltung</span><span>Logistik und Transport</span>
+    <span>Reinigung und Gebäudedienste</span><span>Garten und Landschaft</span><span>Friseur, Kosmetik und Fitness</span>
+    <span>Bildung und Schulung</span><span>und weitere</span>
+  </div>
+  <div class="raster r3">
+    <div class="karte k-amber"><span class="zahl f-amber">5–50</span><h3>Beschäftigte</h3><p>Groß genug für Zuständigkeiten, klein genug für kurze Wege.</p></div>
+    <div class="karte k-hell"><span class="zahl f-hell">1</span><h3>Rechner, ein KI-Zugang</h3><p>Mehr Technik braucht es nicht. Die Daten bleiben bei Ihnen im Haus.</p></div>
+    <div class="karte k-mint"><span class="zahl f-mint">0</span><h3>Abo, null Abhängigkeit</h3><p>Die Dateien gehören Ihnen und sind in zehn Jahren noch lesbar.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="vor f-koralle">Die Grenzen</span>
+  <h2>Was es nicht ist</h2>
+  <div class="grenze">
+    <ul class="liste">
+      <li><strong>Kein Autopilot.</strong> Das System schlägt vor, bereitet auf und widerspricht. Entschieden wird von Ihnen.</li>
+      <li><strong>Keine Leistungskontrolle.</strong> Was mitgeschrieben wird, ist eine Arbeitsspur des Betriebs, keine Akte über Personen.</li>
+      <li><strong>Keine Rechts-, Steuer- oder Unternehmensberatung.</strong> Ein ausgefülltes Feld ist kein Nachweis, dass etwas zulässig ist.</li>
+      <li><strong>Kein Ersatz für Ihre Fachsysteme.</strong> Buchhaltung und Warenwirtschaft bleiben führend, das Gehirn verweist auf sie.</li>
+      <li><strong>Keine Software zur Miete.</strong> Kein Abo, keine laufende Begleitung nötig, keine Abhängigkeit von uns.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <span class="vor f-amber">Umfang und Preis</span>
+  <h2>Was das Aufsetzen umfasst</h2>
+  <p>Das Gehirn wird einmalig aufgesetzt, an Ihrem Geschäftsmodell ausgerichtet und mit den Systemen verbunden, die Sie schon haben. Danach läuft es auf Ihren Rechnern und gehört Ihnen: kein Abo, keine laufende Begleitung nötig.</p>
+  <p>Wie viele Termine das braucht und was es einmalig kostet, hängt an der Größe des Betriebs und daran, wie viele Systeme angebunden werden. Beides klären wir im ersten Gespräch, bevor etwas beginnt.</p>
+</section>
+
+<footer>
+  <div class="kontakt">
+    <strong>Nächster Schritt:</strong> 30 Minuten Gespräch, in dem wir Ihren größten Engpass benennen.<br>
+    <a href="https://www.yg-media.de">yg-media.de</a> · <a href="mailto:info@yg-media.de">info@yg-media.de</a>
+  </div>
+  <div class="fuss">YG MEDIA<sup>&reg;</sup> · Würzburg · <a href="https://yg-media.de/impressum">Impressum</a> · <a href="https://yg-media.de/datenschutz">Datenschutz</a><br>Beispielmeldungen stammen aus einer fiktiven Demo-Firma.</div>
+</footer>
+
+</div>
+</body>
+</html>

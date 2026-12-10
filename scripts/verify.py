@@ -35,11 +35,14 @@ LEGAL_PAGES = [
     "datenschutz.html", "en/privacy-policy.html",
     "nutzungsbedingungen.html", "en/terms-of-use.html",
 ]
-# Eigenstaendige noindex-Seiten ohne Site-DNA (Yasins Standalone-Uploads). buecher-cw, more-produkt-berater und
+# Eigenstaendige noindex-Seiten ohne Site-DNA (§A1-Scope): tragen bewusst keine Nav/Flow/GA, duerfen
+# nicht in die Sitemap (§C2) und muessen noindex tragen. buecher-cw, more-produkt-berater und
 # yg-media-vision hat Yasin am 2026-09-02 selbst geloescht (Web-Commits).
-# Standalone-Uploads von Yasin: noindex, ohne Site-DNA (§A1-Scope). felgen-brillant.html war am 2026-09-21
-# geloescht und ist am 2026-10-18 per Web-Upload zurueckgekommen (Investmentangebot).
-INTERNAL_PAGES = ["felgen-brillant.html"]
+#   felgen-brillant.html  Standalone-Upload von Yasin, am 2026-09-21 geloescht, am 2026-10-18 per
+#                         Web-Upload zurueckgekommen (Investmentangebot).
+#   company-brain.html    Verkaufsunterlage Company Brain (2026-12-10). Wird als Link an Kunden
+#                         verschickt, daher noindex statt Sitemap: kein eigenes Ziel-Keyword (§C1).
+INTERNAL_PAGES = ["felgen-brillant.html", "company-brain.html"]
 # Kunden-Preview-Seiten: eigenstaendige Kundendesigns, kein YG-Copy — Pruefumfang nur noindex + lang (§A1-Scope, §C2).
 # Automatisch per Muster index_*.html erfasst (Yasin laedt Previews per Web-Upload hoch).
 PREVIEW_PAGES = sorted(
