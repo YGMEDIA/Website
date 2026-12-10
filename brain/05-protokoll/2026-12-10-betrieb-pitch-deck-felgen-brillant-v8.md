@@ -6,3 +6,5 @@
 **Verify:** `python3 scripts/verify.py` grün. noindex bleibt (Kopf der Datei unverändert).
 
 **Nachtrag 10.12.2026:** anderes Foto Daniel Hofmann, Datei erneut aus dem Felgen-Brillant-Brain übernommen, verify.py grün.
+
+**Nachtrag 10.12.2026 (2):** drittes Foto Daniel Hofmann, Datei erneut übernommen, verify.py grün.
