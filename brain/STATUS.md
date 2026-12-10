@@ -5,7 +5,7 @@
 > Lesereihenfolge für neue Sessions: INDEX.md → diese Datei → gezielt weiter.
 > Historie vor dem Brain (Juni bis 19.07.2026) ist unten als Kompakt-Archiv erhalten; Details liegen in den Chat-Verläufen und den Projektanweisungen v5.0.
 
-**Letzte Aktualisierung:** 2026-12-10 (Doku-Abgleich Flow statt Orbs, Constitution v2.2; davor Tab-Titel nur noch "YG MEDIA®", felgen-brillant.html wieder da; davor Ladezeit 100/100/100/100 und Favicon; davor neues Vorschaubild fuers Teilen; davor Startseite nur noch Logo und Footer, totes CSS entfernt; davor Bühne mit Flow-Hintergrund und Karten; davor Karten ohne Text und Schlagwörter, App-Store-Badges für YOU und Paukbox; davor Logo wieder in der Nav mit Milchglas, fast schwarzer Hintergrund mit einem Lichtfleck, Nutzungsbedingungen-H1 "YG MEDIA")
+**Letzte Aktualisierung:** 2026-12-10 (felgen-brillant.html auf Pitch Deck v8 aktualisiert, Yasin als freier Mitarbeiter, neues Foto Daniel; davor Doku-Abgleich Flow statt Orbs, Constitution v2.2; davor Tab-Titel nur noch "YG MEDIA®", felgen-brillant.html wieder da; davor Ladezeit 100/100/100/100 und Favicon; davor neues Vorschaubild fuers Teilen; davor Startseite nur noch Logo und Footer, totes CSS entfernt; davor Bühne mit Flow-Hintergrund und Karten; davor Karten ohne Text und Schlagwörter, App-Store-Badges für YOU und Paukbox; davor Logo wieder in der Nav mit Milchglas, fast schwarzer Hintergrund mit einem Lichtfleck, Nutzungsbedingungen-H1 "YG MEDIA")
 
 ---
 
