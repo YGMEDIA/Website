@@ -102,6 +102,27 @@ baute. Gefunden nur, weil ich für die CTA-Frage nachgesehen habe, ob es einen
 Calendly-Link gibt. Dieselbe Klasse Fehler wie "Orbs" gestern: Doku und Stand laufen
 auseinander, und niemand merkt es, bis jemand zufällig hinsieht.
 
+## Nachtrag: der Deploy ist zweimal gescheitert, nicht an der Seite
+
+Der Push loeste den Workflow aus, und `deploy-pages@v4` brach ab:
+"No artifacts named github-pages were found", obwohl `upload-pages-artifact@v3`
+im selben Job gruen durchgelaufen war. Keine Aenderung an den Dateien, die beiden
+Deploys davor liefen mit demselben Workflow durch. Infrastruktur, nicht Inhalt.
+
+**Dann der Fehler meinerseits:** `gh run rerun <id> --failed`. Danach meldete der
+Lauf "Multiple artifacts named github-pages were unexpectedly found. Artifact
+count is 2." Der Rerun legt ein zweites Artifact mit demselben Namen an, waehrend
+das erste doch noch auftauchte. Aus 0 wurden 2, und `deploy-pages` verweigert
+beides, weil es nicht weiss, welches gilt.
+
+**Richtig ist ein frischer Lauf:** `gh workflow run "Deploy Site" --ref main`
+(der Workflow hat `workflow_dispatch`). 21 Sekunden, gruen, Seite live.
+
+Regel fuers naechste Mal: Bei einem gescheiterten Pages-Deploy **nie** `rerun`,
+immer `gh workflow run`. Ein Rerun kann den Zustand verschlimmern; ein neuer Lauf
+faengt sauber an. Die `.github/workflows/` selbst bleibt unangetastet (Yasin-Gate),
+beides sind nur Ausloeser.
+
 ## Offen bei Yasin
 - **Dezember im Calendly ist leer.** Urlaub, Vorlaufzeit-Einstellung oder nicht
   verbundener Kalender? Solange er leer ist, bleibt Calendly der dritte Weg.
