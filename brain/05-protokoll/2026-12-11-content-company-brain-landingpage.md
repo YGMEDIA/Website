@@ -102,6 +102,59 @@ baute. Gefunden nur, weil ich für die CTA-Frage nachgesehen habe, ob es einen
 Calendly-Link gibt. Dieselbe Klasse Fehler wie "Orbs" gestern: Doku und Stand laufen
 auseinander, und niemand merkt es, bis jemand zufällig hinsieht.
 
+## Runde 2: Module statt durchlaufendes Blatt
+
+Yasins Rueckmeldung auf die erste Runde: "dass die einzelnen Bereiche ein bisschen
+klarer voneinander getrennt sind, wie so eine Landingpage mit einzelnen Modulen".
+Zu Recht. Die Knoepfe waren da, aber die Seite las sich weiter wie ein Dokument:
+alle zehn Abschnitte liefen im selben 900px-Container auf demselben Grund durch,
+getrennt nur durch 42 px Abstand.
+
+**Umgebaut, ohne das Markup anzufassen.** Jede `section` bekommt ein `::before` mit
+`left: calc(50% - 50vw); width: 100vw`, das aus dem zentrierten Container bis an
+beide Fensterraender reicht. `body` traegt bereits `overflow-x: hidden`, deshalb
+entsteht kein Querlauf. Jedes zweite Modul per `:nth-of-type(even)` getoent, Kante
+oben auf `--linie2`, Innenabstand von 42 auf 68 px.
+
+Dazu eine **Modulnummer** vor jeder Abschnittsmarke, per CSS-Counter auf `.blatt`
+(`counter-reset: modul`) und `section > .vor::before`. Aus "DAS PROBLEM" wird
+"01 DAS PROBLEM". Kein Markup, und die Nummerierung kann nie auseinanderlaufen,
+weil sie der Browser zaehlt. Zehn Module: Problem, Aufbau, Nutzen, Ablauf,
+Anbindung, Selbstpruefung, Passung, Grenzen, Wer das aufsetzt, Umfang und Preis.
+Zwischenruf und Abschlussblock sind bewusst `div`, nicht `section`: sie bekommen
+kein Band und keine Nummer, weil sie keine Module sind, sondern Handlungswege.
+
+### Der Fehler im ersten Anlauf
+Erste Fassung toente die geraden Module **heller**: `rgba(255,255,255,0.025)`.
+Im Browser nachgemessen, was die Karten darauf haben: `rgba(255,255,255,0.012)`.
+Das Band war damit heller als die Glas-Karten, die darauf liegen. Die Karten
+versanken in ihrem eigenen Untergrund, die Hierarchie stand auf dem Kopf.
+
+Umgedreht: das Band **dunkelt** jetzt (`rgba(1,7,11,0.62)`), statt aufzuhellen.
+Damit entsteht ein Wechsel, der den Flow-Hintergrund nutzt statt gegen ihn zu
+arbeiten: ein Modul laesst den Flow durchscheinen, das naechste legt eine ruhige
+Flaeche darueber. Die Karten bleiben in beiden Faellen heller als ihr Grund.
+
+Nachtraeglich fiel auf, dass der Fuss am unteren Rand klebte (`scrollHeight -
+footer.bottom == 0`): `.blatt` hatte fuer die randlosen Baender padding-bottom 0
+bekommen, aber Abschluss und Fuss liegen ausserhalb der Baender. 60 px zurueck.
+
+### Verify Runde 2
+- verify.py gruen, 10 Seiten.
+- Browser: 10 Module gezaehlt, Marken in der erwarteten Reihenfolge, 0 Em-Dashes,
+  kein Element ueber den Rand, kein Querlauf. Hoehe 6598 px (vorher 5660).
+- Mobil 375 px: `scrollWidth == clientWidth == 375`, kein Ueberstand; Baender mit
+  48 px Innenabstand weiter als Module erkennbar.
+- Druckregeln nachgezogen: Baender ohne Flaeche, nur Trennlinie, Innenabstand 24 px.
+
+### Gelernt
+**Eine Flaeche ist nie fuer sich hell oder dunkel, sondern immer relativ zu dem,
+was darauf liegt.** Der Griff zum helleren Band war Reflex ("Abschnitt hervorheben
+= aufhellen") und hat die Karten geschluckt. Eine Minute `getComputedStyle` auf
+Band und Karte haette das vor dem Bauen gezeigt. Bei geschichteten Oberflaechen
+gehoeren die Werte aller Ebenen nebeneinander gelegt, bevor eine davon geaendert
+wird.
+
 ## Nachtrag: der Deploy ist zweimal gescheitert, nicht an der Seite
 
 Der Push loeste den Workflow aus, und `deploy-pages@v4` brach ab:

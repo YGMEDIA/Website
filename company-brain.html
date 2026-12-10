@@ -64,7 +64,7 @@ body {
 /* Grain gegen Streifenbildung, wie auf der Website */
 body::after { content: ''; position: fixed; inset: 0; z-index: 3; pointer-events: none; opacity: 0.5;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E"); }
-.blatt { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 50px 26px 70px; }
+.blatt { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 50px 26px 60px; counter-reset: modul; }
 
 header { border-bottom: 1px solid var(--linie); padding-bottom: 28px; }
 .marke { font-size: 0.7rem; letter-spacing: 0.26em; text-transform: uppercase; color: var(--hell); font-weight: 600; }
@@ -83,7 +83,17 @@ h1 em { font-family: var(--serif); font-style: italic; font-weight: 600; color: 
 .band div:nth-child(3) b { color: var(--mint); }
 .band div:nth-child(4) b { color: var(--koralle); }
 
-section { margin-top: 42px; }
+section { position: relative; padding: 68px 0; }
+section::before { content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 50vw); width: 100vw;
+  z-index: -1; border-top: 1px solid var(--linie2); }
+/* Jedes zweite Modul legt sich als ruhige Flaeche ueber den Flow, statt ihn durchscheinen zu lassen.
+   Gedunkelt, nicht aufgehellt: die Glas-Karten (0.012 Weiss) muessen heller bleiben als ihr Untergrund,
+   sonst versinken sie darin. */
+section:nth-of-type(even)::before { background: rgba(1,7,11,0.62); }
+section:first-of-type::before { border-top: none; }
+/* Modulnummer vor der Abschnittsmarke: macht sichtbar, dass die Seite aus Bausteinen besteht. */
+section > .vor::before { counter-increment: modul; content: counter(modul, decimal-leading-zero);
+  margin-right: 10px; opacity: 0.45; font-variant-numeric: tabular-nums; }
 .vor { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 600; display: block; margin-bottom: 7px; }
 h2 { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.022em; margin: 0; text-wrap: balance; }
 h3 { font-size: 0.94rem; font-weight: 600; margin: 0 0 3px; }
@@ -167,12 +177,12 @@ footer a { color: var(--hell); }
 .knopf.neben:hover { border-color: var(--hell); }
 .tat .dazu { font-size: 0.8rem; color: var(--gedaempft); }
 .tat .dazu a { color: var(--hell); }
-.zwischenruf { margin-top: 44px; padding: 20px 24px; border-radius: 20px; background: var(--flaeche);
+.zwischenruf { margin: 44px 0 10px; padding: 20px 24px; border-radius: 20px; background: var(--flaeche);
   border: 1px solid var(--linie); border-left: 2px solid var(--akzent);
   backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .zwischenruf p { max-width: none; color: var(--text); }
 .zwischenruf a { color: var(--hell); font-weight: 600; }
-.abschluss { margin-top: 54px; padding: 30px 28px; border-radius: 20px; background: var(--flaeche2);
+.abschluss { margin: 54px 0 0; padding: 30px 28px; border-radius: 20px; background: var(--flaeche2);
   border: 1px solid var(--linie2); backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
 .abschluss h2 { margin-bottom: 8px; }
 .werke { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 18px; }
@@ -181,7 +191,7 @@ footer a { color: var(--hell); }
 .werk b { display: block; font-size: 0.86rem; color: var(--text); margin-bottom: 3px; }
 .werk span { display: block; font-size: 0.78rem; color: var(--gedaempft); line-height: 1.5; }
 @media (min-width: 620px) { .werke { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 640px) { .blatt { padding: 38px 20px 52px; } }
+@media (max-width: 640px) { .blatt { padding: 38px 20px 46px; } section { padding: 48px 0; } }
 @media print {
   body { background: #fff; color: #111; }
   .flow, body::after { display: none; }
@@ -212,6 +222,9 @@ footer a { color: var(--hell); }
   .zwischenruf p, .werk b { color: #111; }
   .werk span, .tat .dazu { color: #444; }
   .zwischenruf a, .tat .dazu a { color: #0A5C7A; }
+  section::before { background: none !important; border-top-color: #ccc !important; }
+  section > .vor::before { opacity: 0.6; }
+  section { padding: 24px 0; }
   section, .abschluss, .zwischenruf { break-inside: avoid; }
 }
 </style>
