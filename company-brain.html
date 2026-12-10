@@ -149,11 +149,39 @@ svg.bild text.ha { fill: var(--amber); font-size: 10px; letter-spacing: 0.16em; 
 svg.bild text.ht { fill: var(--hell); font-size: 10px; letter-spacing: 0.16em; font-weight: 700; }
 svg.bild line, svg.bild path { stroke: var(--linie2); fill: none; }
 
-footer { margin-top: 46px; border-top: 1px solid var(--linie); padding-top: 22px; display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: baseline; justify-content: space-between; }
+footer { margin-top: 30px; border-top: 1px solid var(--linie); padding-top: 18px; }
 footer a { color: var(--hell); }
 .kontakt { font-size: 0.92rem; color: var(--text); }
-.fuss { font-size: 0.76rem; color: var(--gedaempft); text-align: right; }
-@media (max-width: 640px) { .blatt { padding: 38px 20px 52px; } .fuss { text-align: left; } }
+.fuss { font-size: 0.76rem; color: var(--gedaempft); }
+
+/* Handlungswege. Die Seite wird verschickt: niemand sitzt daneben und erklaert,
+   also muss jeder Abschnitt, der ueberzeugt, auch einen Weg nach vorn anbieten. */
+.tat { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 22px; }
+.knopf { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 99px;
+  font-size: 0.9rem; font-weight: 600; text-decoration: none; border: 1px solid transparent;
+  transition: background 0.2s ease, border-color 0.2s ease; }
+.knopf.haupt { background: var(--akzent); color: #fff; }
+.knopf.haupt:hover { background: var(--hell); }
+.knopf.neben { background: var(--flaeche2); color: var(--text); border-color: var(--linie2);
+  backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.knopf.neben:hover { border-color: var(--hell); }
+.tat .dazu { font-size: 0.8rem; color: var(--gedaempft); }
+.tat .dazu a { color: var(--hell); }
+.zwischenruf { margin-top: 44px; padding: 20px 24px; border-radius: 20px; background: var(--flaeche);
+  border: 1px solid var(--linie); border-left: 2px solid var(--akzent);
+  backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.zwischenruf p { max-width: none; color: var(--text); }
+.zwischenruf a { color: var(--hell); font-weight: 600; }
+.abschluss { margin-top: 54px; padding: 30px 28px; border-radius: 20px; background: var(--flaeche2);
+  border: 1px solid var(--linie2); backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.abschluss h2 { margin-bottom: 8px; }
+.werke { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 18px; }
+.werk { padding: 14px 16px; border-radius: 14px; background: var(--flaeche); border: 1px solid var(--linie);
+  backdrop-filter: blur(28px); -webkit-backdrop-filter: blur(28px); }
+.werk b { display: block; font-size: 0.86rem; color: var(--text); margin-bottom: 3px; }
+.werk span { display: block; font-size: 0.78rem; color: var(--gedaempft); line-height: 1.5; }
+@media (min-width: 620px) { .werke { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .blatt { padding: 38px 20px 52px; } }
 @media print {
   body { background: #fff; color: #111; }
   .flow, body::after { display: none; }
@@ -178,7 +206,13 @@ footer a { color: var(--hell); }
   svg.bild text { fill: #444; } svg.bild text.t { fill: #111; }
   svg.bild text.h { fill: #666; } svg.bild text.ha { fill: #8A5513; } svg.bild text.ht { fill: #0A5C7A; }
   svg.bild line, svg.bild path { stroke: #888; }
-  section { break-inside: avoid; }
+  .knopf { background: #fff !important; color: #0A5C7A !important; border-color: #0A5C7A !important; }
+  .abschluss, .zwischenruf, .werk { background: #fff; border-color: #ccc; }
+  .zwischenruf { border-left-color: #0A5C7A; }
+  .zwischenruf p, .werk b { color: #111; }
+  .werk span, .tat .dazu { color: #444; }
+  .zwischenruf a, .tat .dazu a { color: #0A5C7A; }
+  section, .abschluss, .zwischenruf { break-inside: avoid; }
 }
 </style>
 </head>
@@ -196,6 +230,11 @@ footer a { color: var(--hell); }
     <div><b>107</b><span>Fachbereiche, einzeln geprüft</span></div>
     <div><b>535</b><span>vorbereitete Ablagen</span></div>
     <div><b>22</b><span>Fragen zum Einstieg</span></div>
+  </div>
+  <div class="tat">
+    <a class="knopf haupt" href="tel:+491774476392">Anrufen: 0177 4476392</a>
+    <a class="knopf neben" href="mailto:info@yg-media.de?subject=Company%20Brain">E-Mail schreiben</a>
+    <span class="dazu">30 Minuten, unverbindlich, ohne Vorbereitung. Oder <a href="https://calendly.com/yg-media/30min" target="_blank" rel="noopener">einen Termin aussuchen</a>.</span>
   </div>
 </header>
 
@@ -365,6 +404,11 @@ footer a { color: var(--hell); }
   <p style="margin-top:14px">Sieben Muster werden gesucht. Vorgeschlagen wird, entschieden wird von Ihnen: Das System ändert von sich aus keine Regel, kein Mandat und keine Struktur.</p>
 </section>
 
+<div class="zwischenruf">
+  <p>Ob das zu Ihrem Betrieb passt, sehen wir in einem Telefonat schneller als in jeder Unterlage.
+  <a href="tel:+491774476392">0177 4476392</a></p>
+</div>
+
 <section>
   <span class="vor f-mint">Die Passung</span>
   <h2>Für 22 Branchen vorbereitet</h2>
@@ -399,17 +443,37 @@ footer a { color: var(--hell); }
 </section>
 
 <section>
+  <span class="vor f-hell">Wer das aufsetzt</span>
+  <h2>YG MEDIA, Würzburg</h2>
+  <p>Inhaber Yasin Gündogdu. Wir bauen eigene Software statt Vorlagen von der Stange. Was wir an Struktur
+  und Ablage für Sie aufsetzen, haben wir vorher für unsere eigenen Produkte gebraucht.</p>
+  <div class="werke">
+    <div class="werk"><b>USELY</b><span>Buchhaltung für Selbstständige, live im App Store, iOS und Web. <a href="https://usely.yg-media.de">usely.yg-media.de</a></span></div>
+    <div class="werk"><b>YOU und Paukbox</b><span>Eigene App für Körper und Geist, dazu die Karteikarten-App <a href="https://paukbox.yg-media.de">paukbox.yg-media.de</a></span></div>
+    <div class="werk"><b>Felgen Brillant</b><span>Partner aus der Region: robotergestützte Pulverbeschichtung, von uns mit aufgebaut.</span></div>
+  </div>
+</section>
+
+<section>
   <span class="vor f-amber">Umfang und Preis</span>
   <h2>Was das Aufsetzen umfasst</h2>
   <p>Das Gehirn wird einmalig aufgesetzt, an Ihrem Geschäftsmodell ausgerichtet und mit den Systemen verbunden, die Sie schon haben. Danach läuft es auf Ihren Rechnern und gehört Ihnen: kein Abo, keine laufende Begleitung nötig.</p>
   <p>Wie viele Termine das braucht und was es einmalig kostet, hängt an der Größe des Betriebs und daran, wie viele Systeme angebunden werden. Beides klären wir im ersten Gespräch, bevor etwas beginnt.</p>
 </section>
 
-<footer>
-  <div class="kontakt">
-    <strong>Nächster Schritt:</strong> 30 Minuten Gespräch, in dem wir Ihren größten Engpass benennen.<br>
-    <a href="https://www.yg-media.de">yg-media.de</a> · <a href="mailto:info@yg-media.de">info@yg-media.de</a>
+<div class="abschluss">
+  <span class="vor f-hell">Nächster Schritt</span>
+  <h2>30 Minuten, in denen wir Ihren größten Engpass benennen</h2>
+  <p>Kein Verkaufsgespräch mit Folien. Sie erzählen, wo es bei Ihnen hängt, wir sagen Ihnen,
+  ob ein Company Brain daran etwas ändert. Wenn nicht, sagen wir Ihnen das auch.</p>
+  <div class="tat">
+    <a class="knopf haupt" href="tel:+491774476392">Anrufen: 0177 4476392</a>
+    <a class="knopf neben" href="mailto:info@yg-media.de?subject=Company%20Brain">info@yg-media.de</a>
+    <span class="dazu">Lieber selbst einen Termin aussuchen? <a href="https://calendly.com/yg-media/30min" target="_blank" rel="noopener">Kalender öffnen</a>.</span>
   </div>
+</div>
+
+<footer>
   <div class="fuss">YG MEDIA<sup>&reg;</sup> · Würzburg · <a href="https://yg-media.de/impressum">Impressum</a> · <a href="https://yg-media.de/datenschutz">Datenschutz</a><br>Beispielmeldungen stammen aus einer fiktiven Demo-Firma.</div>
 </footer>
 

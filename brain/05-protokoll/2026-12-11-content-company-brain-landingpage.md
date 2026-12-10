@@ -1,0 +1,113 @@
+# 2026-12-11 · Company Brain: vom Dossier zur Landingpage (content)
+
+## Was
+`/company-brain` hat Handlungswege bekommen: drei CTA-Stellen, einen Vertrauensanker
+und einen echten Abschlussblock. Der Inhalt und seine Reihenfolge sind unverändert.
+
+Auslöser war Yasins Frage: "meinst du es wäre nicht besser das wie eine Landingpage
+aufzubauen?" Antwort: ja, und zwar nicht aus Geschmack.
+
+## Der Befund
+**Die Seite hatte null Knöpfe auf 5000 Pixel.** Maschinell gezählt:
+`grep -c 'class="knopf\|<button\|class="cta'` → 0. Ein Kunde, der den Link per Mail
+bekommt, liest die ganze Unterlage, wird überzeugt, und findet am Ende zwei Textlinks
+im Fuß. Er müsste sein Mailprogramm öffnen und selbst formulieren, warum er schreibt.
+Das ist die höchste Hürde, die man ans Ende einer Verkaufsseite setzen kann.
+
+Zweiter Befund: **es stand nirgends, wer das baut.** Ein Handwerksbetrieb bekommt
+einen Link zu einem Dokument über ein Unternehmensgehirn mit 13 Säulen und hat keinen
+Anhaltspunkt, ob dahinter jemand steht, der liefern kann.
+
+Nicht geändert wurde die Dramaturgie: Problem → Aufbau → Nutzen → Ablauf → Anbindung →
+Selbstprüfung → Passung → Grenzen → Umfang. Das ist bereits Landingpage-Reihenfolge,
+nicht Dossier-Reihenfolge. Es fehlten nur die Mechaniken.
+
+## Wie
+1. **Kopf:** zwei Knöpfe direkt unter dem Zahlenband (Anrufen primär, E-Mail
+   sekundär) plus eine Zeile Reibungsabbau ("30 Minuten, unverbindlich, ohne
+   Vorbereitung") mit Textlink auf den Kalender. Wer nach 15 Sekunden überzeugt ist,
+   soll nicht 5000 Pixel scrollen müssen.
+2. **Mitte:** ein schmaler Streifen `.zwischenruf` nach den Beispielmeldungen, also
+   dort, wo die Überzeugung am höchsten ist. Ein Satz, eine Nummer, kein Kasten.
+3. **Vertrauensanker:** neuer Abschnitt "Wer das aufsetzt" vor dem Preisabschnitt.
+   Würzburg, Inhaber, drei eigene Werke. Steht bewusst spät: erst wenn das Produkt
+   überzeugt hat, stellt sich die Frage, ob der Anbieter es kann.
+4. **Abschluss:** `.abschluss`-Block mit Rahmen statt magerer Fußzeile. Überschrift,
+   was im Gespräch passiert, beide Knöpfe, Kalender als dritter Weg.
+
+Knöpfe sind 49 px hoch (Daumenmaß, Apple-Richtwert 44). Der Print-Block setzt sie auf
+weiß mit Rahmen, damit die Unterlage weiter druckbar bleibt.
+
+## Warum so
+**Telefon ist der primäre Weg, nicht Calendly.** Grund: der Calendly-Link
+`calendly.com/yg-media/30min` lebt (aus dem Framework, Zeile 64), aber im Browser
+geprüft zeigt **der ganze Dezember 2026 "No times available"**; Januar 2027 hat
+21 freie Tage. Ein Kunde, der heute auf einen prominenten "Termin buchen"-Knopf
+klickt, sieht einen leeren Kalender und schließt den Tab. Deshalb steht Calendly nur
+als dritter Textlink da, wo er nichts kaputt macht. Für Handwerk und Mittelstand in
+der Region ist Anrufen ohnehin der natürlichere Weg als ein Kalender-Widget.
+
+**Kein Sticky-CTA.** Technisch wirksam, aber er hätte die Seite billiger gemacht und
+widerspricht der zurückhaltenden Linie der Site. Drei Stellen auf 5600 Pixel reichen.
+
+**Der Vertrauensanker nennt nur Belegtes.** Erster Entwurf stand mit "Rechnungen und
+Belege für Selbstständige" und "zwei weitere Apps aus demselben Haus" da, also mit
+Formulierungen aus dem Gedächtnis. Gegen YG-FRAMEWORK.md Zeile 24 geprüft und
+korrigiert: USELY ist "Buchhaltung, live im App Store, iOS und Web", YOU ist "Körper
+und Geist", Paukbox ist die Karteikarten-App. Beide verlinkten Subdomains live mit
+200 geprüft, bevor der Link gesetzt wurde (§A6.2 Quellen-Treue).
+
+**Framework nachgezogen, und das ist der eigentliche Punkt.** YG-FRAMEWORK.md sagte
+an drei Stellen etwas, das seit dieser Seite nicht mehr stimmt:
+"Dienstleistungen werden nicht mehr beworben" · "kein Erstgespräch-CTA" ·
+"Kontaktwege stehen nur noch im Impressum". Alle drei beschreiben die Entscheidung
+vom 2026-09-02, und `/company-brain` bricht alle drei. Das ist gewollt (Yasin
+verkauft das Company Brain aktiv), aber es darf nicht undokumentiert bleiben. Die
+drei Stellen tragen jetzt die Ausnahme mit Datum und Begründung, und die Begrenzung:
+die indexierbare Site bleibt reine Produkt-Information, die Ausnahme gilt für diese
+eine noindex-Seite.
+
+Constitution §A1 ("kein Calendly-CTA") ist **nicht** berührt: die Regel gilt für Nav
+und Footer der Site, und `/company-brain` trägt als INTERNAL_PAGE beides nicht.
+
+## Verify
+- `python3 scripts/verify.py` → GRUEN, 10 Seiten, 0 Fehler, 0 Warnungen. Vier Mal
+  gelaufen (nach CSS, nach Markup, nach Fuß-Umbau, nach Vertrauensanker-Korrektur).
+- Im Browser: 4 Knöpfe mit den erwarteten `tel:`- und `mailto:`-Zielen, 1 Zwischenruf,
+  1 Abschlussblock, 3 Werk-Kacheln, **0 Em-Dashes**, kein Element über den Rand,
+  kein Querlauf. Seitenhöhe 5660 px.
+- Mobil 375x812: `scrollWidth == clientWidth == 375`, kein Überstand, Knopfhöhe 49 px.
+- Externe Ziele vor dem Verlinken geprüft: calendly.com/yg-media/30min (200, Kalender
+  im Januar belegt), usely.yg-media.de (200), paukbox.yg-media.de (200).
+- `diff -q` Repo gegen Auslieferungs-Fassung: identisch.
+- HTML-Entities vereinheitlicht: die neuen Blöcke kamen mit `&uuml;` herein, der Rest
+  der Datei nutzt echte Umlaute. Jetzt überall echte Zeichen, nur `&reg;` und `&shy;`
+  bleiben wie zuvor.
+
+## Gelernt
+**"Besser als Landingpage?" war keine Geschmacksfrage, sondern ein Funktionsbefund,
+und er ließ sich zählen.** Statt über Gestaltung zu diskutieren, reichte ein grep
+nach Knöpfen: null. Wo eine Designfrage sich in eine zählbare Eigenschaft übersetzen
+lässt, sollte man das zuerst tun.
+
+**Jede verlinkte externe Adresse vorher öffnen, nicht nur ihren Statuscode lesen.**
+Calendly antwortete mit 200 und sah im Framework wie ein fertiger Konversionsweg aus.
+Erst das Öffnen im Browser zeigte den leeren Dezember. Ein prominenter Knopf darauf
+wäre schlimmer gewesen als gar keiner.
+
+**Eine neue Seite kann eine alte Grundsatzentscheidung aushebeln, ohne dass es
+jemandem auffällt.** Die Positionierung "keine Dienstleistungen" stammt vom
+2026-09-02 und stand unverändert im Framework, während ich eine Dienstleistungsseite
+baute. Gefunden nur, weil ich für die CTA-Frage nachgesehen habe, ob es einen
+Calendly-Link gibt. Dieselbe Klasse Fehler wie "Orbs" gestern: Doku und Stand laufen
+auseinander, und niemand merkt es, bis jemand zufällig hinsieht.
+
+## Offen bei Yasin
+- **Dezember im Calendly ist leer.** Urlaub, Vorlaufzeit-Einstellung oder nicht
+  verbundener Kalender? Solange er leer ist, bleibt Calendly der dritte Weg.
+- **Preis und Termine** im Abschnitt "Umfang und Preis" (unverändert offen).
+- **Demo verlinken?** Der gefüllte Demo-Betrieb (Elektro Vierstein) liegt lokal und
+  ist das stärkste Argument der ganzen Unterlage: so sieht ein befülltes Brain aus.
+  Online zu stellen heißt aber, dass jeder Wettbewerber das Produkt im Detail sieht.
+  Geschäftsentscheidung, nicht meine.
+- **Google Fonts** (siehe Protokoll vom 2026-12-10, unverändert offen).
