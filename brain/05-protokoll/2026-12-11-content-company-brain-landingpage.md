@@ -217,6 +217,70 @@ gewaehlt und ganz ausgebaut, statt die billigere Rueckfrage zu stellen. Bei eine
 Gestaltungsanweisung, die auf zwei Ebenen passt, kostet eine Frage eine Zeile und
 ein falscher Vollausbau eine Runde.
 
+## Runde 4: ausduennen
+
+Yasin: "Bisschen weniger Content, das ist auch ein bisschen alles zu ueberladen.
+Da steht zu viel Text, ueberall steht irgendwas. Ein bisschen cleaner gestalten
+auch alles, bisschen einfacher, intuitiver."
+
+**Erst gemessen, dann gestrichen.** Ein kleines Skript hat Woerter, Kacheln und
+Farbklassen pro Abschnitt gezaehlt, statt nach Gefuehl zu kuerzen:
+
+| | vorher | nachher |
+|---|---|---|
+| Woerter | 1057 | 737 |
+| Kacheln (Karte/Meldung/Werk/Grenze) | 47 | 24 |
+| Buntfarben ausser hell und grau | 24 | 12 |
+| Seitenhoehe Desktop | 6387 px | 5552 px |
+
+Die Messung zeigte sofort, wo das Fett sass: "Der Nutzen" 155 Woerter mit sechs
+Karten, "Die Selbstpruefung" 141 mit sechs Meldungen. Zusammen fast dreissig
+Prozent des Textes in zwei Abschnitten.
+
+### Inhalt
+- **Nutzen 6 auf 4 Karten.** "Der Ablauf steht geschrieben" und "Dokumentation
+  entsteht nebenbei" sagten dasselbe wie "Jeder macht da weiter" und
+  "Einarbeitung dauert Tage": gestrichen. Der Schlussabsatz ueber Stunden und
+  Euro stand inhaltlich schon in Modul 10.
+- **Selbstpruefung 6 auf 4 Meldungen.** "Befugnis" lag nah an "Ziel";
+  "Entschieden" war gar keine Meldung, sondern die Regel darunter, und steht
+  jetzt im Schlusssatz. Der kam von 24 auf 7 Woerter.
+- **Passung 3 auf 2 Karten.** "0 Abo, null Abhaengigkeit" steht schon im Kopf
+  ("Kein Abo, keine Cloud").
+- **Anbindung: zwei Kacheln auf eine Zeile.** Gesundheits- und Mandantendaten
+  betreffen 2 von 22 Branchen und doppelten die Grenzen-Sektion. Die Aussage
+  bleibt, der Platz schrumpft von zwei Karten auf einen Satz.
+- **Ablauf, Grenzen, Aufbau, Wer das aufsetzt, Umfang:** Erklaersaetze auf einen
+  Satz. "Umfang und Preis" von zwei Absaetzen auf einen.
+
+### Gestaltung
+Die groesste Unruhe kam nicht vom Text, sondern von den Farben. Gezaehlt:
+**sieben Modulmarken in vier verschiedenen Farben** (amber, koralle, lila, mint),
+dazu **acht farbige Kartenoberkanten** und **sieben farbige Kleinlabels**. Keine
+dieser Farben trug Bedeutung, sie waren Dekoration und liessen jeden Abschnitt
+anders aussehen.
+
+Alle Modulmarken auf eine Farbe, Kartenoberkanten entfernt, Kleinlabels gedaempft.
+Farbe steht jetzt nur noch, wo sie etwas sagt: die vier Meldungstypen der
+Selbstpruefung und die vier Zahlen im Kopfband.
+
+### Verify Runde 4
+- verify.py gruen, 10 Seiten. 0 Em-Dashes, kein Ueberstand, kein Querlauf.
+- Desktop 5552 px (von 6387), mobil 8068 px (von 9868).
+- Zaehlskript vor und nach jedem Schritt gelaufen, Zahlen siehe Tabelle.
+
+### Gelernt
+**"Ueberladen" laesst sich zaehlen.** Woerter pro Abschnitt, Kacheln pro
+Abschnitt, Farbklassen gesamt. Drei Zahlen, zwanzig Zeilen Skript, und das
+Gespraech ueber Gestaltung wird ein Gespraech ueber Werte. Ohne die Messung
+haette ich gleichmaessig ueberall etwas gekuerzt, statt die zwei Abschnitte zu
+finden, die ein Drittel des Textes trugen.
+
+**Dekorative Farbe faellt beim Bauen nicht auf, in der Summe schon.** Jede
+einzelne Markenfarbe war eine begruendete Entscheidung gegen Monotonie. Erst
+`grep -o 'class="vor f-[a-z]*"' | sort | uniq -c` zeigte, dass daraus vier
+verschiedene Farben fuer dieselbe Sache geworden waren.
+
 ## Nachtrag: der Deploy ist zweimal gescheitert, nicht an der Seite
 
 Der Push loeste den Workflow aus, und `deploy-pages@v4` brach ab:
