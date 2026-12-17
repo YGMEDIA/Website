@@ -281,33 +281,39 @@ einzelne Markenfarbe war eine begruendete Entscheidung gegen Monotonie. Erst
 `grep -o 'class="vor f-[a-z]*"' | sort | uniq -c` zeigte, dass daraus vier
 verschiedene Farben fuer dieselbe Sache geworden waren.
 
-## Nachtrag: der Deploy ist zweimal gescheitert, nicht an der Seite
+## Runde 5: Breaker mit Bild
 
-Der Push loeste den Workflow aus, und `deploy-pages@v4` brach ab:
-"No artifacts named github-pages were found", obwohl `upload-pages-artifact@v3`
-im selben Job gruen durchgelaufen war. Keine Aenderung an den Dateien, die beiden
-Deploys davor liefen mit demselben Workflow durch. Infrastruktur, nicht Inhalt.
+Yasin: "Du hast zu viele Dings, es ist zu viel Wischwasch. Da muss zwischendurch
+so ein Breaker sein mit so einem coolen Bild, wo du Vorteile stehen. Weisst du
+nicht, wie man eine Landingpage baut?"
 
-**Dann der Fehler meinerseits:** `gh run rerun <id> --failed`. Danach meldete der
-Lauf "Multiple artifacts named github-pages were unexpectedly found. Artifact
-count is 2." Der Rerun legt ein zweites Artifact mit demselben Namen an, waehrend
-das erste doch noch auftauchte. Aus 0 wurden 2, und `deploy-pages` verweigert
-beides, weil es nicht weiss, welches gilt.
+Berechtigt. Nach vier Runden Kuerzen war die Seite ruhig, aber immer noch eine
+Folge gleich aussehender Kartenblocks ueber 5552 px. Kein einziges Bild, kein
+Wechsel im Rhythmus. Das Standard-Element jeder Landingpage fehlte.
 
-**Richtig ist ein frischer Lauf:** `gh workflow run "Deploy Site" --ref main`
-(der Workflow hat `workflow_dispatch`). 21 Sekunden, gruen, Seite live.
+### Was gebaut wurde
+Drei Bildbaender ueber die volle Fensterbreite, die den Lesefluss unterbrechen
+und je einen Vorteil gross stehen lassen:
 
-Regel fuers naechste Mal: Bei einem gescheiterten Pages-Deploy **nie** `rerun`,
-immer `gh workflow run`. Ein Rerun kann den Zustand verschlimmern; ein neuer Lauf
-faengt sauber an. Die `.github/workflows/` selbst bleibt unangetastet (Yasin-Gate),
-beides sind nur Ausloeser.
+| Position | Bild | Aussage |
+|---|---|---|
+| nach "Das Problem" | Werkstattwand, jedes Werkzeug an seinem Platz | Jeder macht da weiter, wo der andere aufhoerte |
+| nach "Der Ablauf" | Handwerker saegt ein Brett | Ein Blick, und Sie wissen, wo der Betrieb steht |
+| nach "Die Selbstpruefung" | Haende an der Werkbank | Einarbeitung dauert Tage statt Wochen |
 
-## Offen bei Yasin
-- **Dezember im Calendly ist leer.** Urlaub, Vorlaufzeit-Einstellung oder nicht
-  verbundener Kalender? Solange er leer ist, bleibt Calendly der dritte Weg.
-- **Preis und Termine** im Abschnitt "Umfang und Preis" (unverändert offen).
-- **Demo verlinken?** Der gefüllte Demo-Betrieb (Elektro Vierstein) liegt lokal und
-  ist das stärkste Argument der ganzen Unterlage: so sieht ein befülltes Brain aus.
-  Online zu stellen heißt aber, dass jeder Wettbewerber das Produkt im Detail sieht.
-  Geschäftsentscheidung, nicht meine.
-- **Google Fonts** (siehe Protokoll vom 2026-12-10, unverändert offen).
+Der dritte traegt den Telefon-Knopf und ersetzt den Zwischenruf, der vorher als
+Textstreifen an dieser Stelle stand.
+
+**Das Nutzen-Modul ist dafuer aufgeloest.** Seine vier Karten waren genau diese
+Vorteile, nur klein und als Text. Jetzt stehen drei davon gross auf Bildern,
+verteilt ueber die Seite. Aus 10 Modulen wurden 9 plus 3 Breaker: weniger
+Lesearbeit, mehr Rhythmus.
+
+### Technik
+- `width: 100vw; left: calc(50% - 50vw)` bricht aus dem zentrierten Blatt aus.
+  `body` traegt schon `overflow-x: hidden`, deshalb kein Querlauf.
+- Overlay als Verlauf, auf dem Desktop von links (97 Grad, 0.95 auf 0.34), auf
+  dem Handy von oben (170 Grad), weil der Text dort oben steht und nicht links.
+- WebP, 1600 px breit: 74 + 77 + 36 KB = 187 KB fuer alle drei. Als JPEG waeren
+  es 656 KB gewesen.
+- `loading="lazy"` und `decoding="a

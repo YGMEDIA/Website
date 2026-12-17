@@ -194,6 +194,27 @@ footer a { color: var(--hell); }
 .werk b { display: block; font-size: 0.86rem; color: var(--text); margin-bottom: 3px; }
 .werk span { display: block; font-size: 0.78rem; color: var(--gedaempft); line-height: 1.5; }
 @media (min-width: 620px) { .werke { grid-template-columns: repeat(3, 1fr); } }
+
+/* Breaker: Bildband ueber die volle Fensterbreite, das den Lesefluss unterbricht und
+   je einen Vorteil gross stehen laesst. Bricht per calc(50% - 50vw) aus dem zentrierten
+   Blatt aus; body traegt overflow-x: hidden, deshalb kein Querlauf.
+   Bilder: Unsplash-Lizenz (kostenlos, kommerziell, ohne Namensnennung), als WebP im Repo. */
+.breaker { position: relative; width: 100vw; left: calc(50% - 50vw); margin: 74px 0;
+  min-height: 330px; display: flex; align-items: center; overflow: hidden; }
+.breaker img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.breaker::after { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(97deg, rgba(1,7,11,0.95) 0%, rgba(1,7,11,0.86) 42%, rgba(1,7,11,0.34) 100%); }
+.breaker-inhalt { position: relative; z-index: 2; width: 100%; max-width: 900px;
+  margin: 0 auto; padding: 54px 26px; }
+.breaker h2 { font-size: 1.85rem; max-width: 19ch; line-height: 1.22; }
+.breaker p { margin-top: 11px; color: rgba(240,240,240,0.80); max-width: 46ch; }
+.breaker .tat { margin-top: 20px; }
+@media (max-width: 640px) {
+  .breaker { min-height: 290px; margin: 52px 0; }
+  .breaker-inhalt { padding: 40px 20px; }
+  .breaker h2 { font-size: 1.45rem; max-width: none; }
+  .breaker::after { background: linear-gradient(170deg, rgba(1,7,11,0.93) 0%, rgba(1,7,11,0.88) 55%, rgba(1,7,11,0.62) 100%); }
+}
 @media (max-width: 640px) {
   .blatt { padding: 38px 20px 46px; }
   section { margin-top: 52px; }
@@ -233,6 +254,7 @@ footer a { color: var(--hell); }
   .zwischenruf a, .tat .dazu a { color: #0A5C7A; }
   section > .vor::before { opacity: 0.6; }
   section { margin-top: 26px; }
+  .breaker { display: none; }
   .karte, .grenze, .meldung, .werk, .saeule, .band div, .abschluss, .zwischenruf { box-shadow: none !important; }
   section, .abschluss, .zwischenruf { break-inside: avoid; }
 }
@@ -303,6 +325,15 @@ footer a { color: var(--hell); }
   </div>
 </section>
 
+<div class="breaker">
+  <img src="https://yg-media.de/assets/cb-breaker-ordnung.webp" alt="Werkstattwand, an der jedes Werkzeug seinen festen Platz hat" loading="lazy" decoding="async" width="1600" height="686">
+  <div class="breaker-inhalt">
+    <span class="vor f-hell">Vorteil</span>
+    <h2>Jeder macht da weiter, wo der andere aufhörte</h2>
+    <p>Urlaub, Krankheit, Wechsel: Der Stand steht in der Datei, nicht im Kopf des Kollegen.</p>
+  </div>
+</div>
+
 <section>
   <span class="vor f-hell">Der Aufbau</span>
   <h2>Dreizehn Säulen, 107 Bereiche</h2>
@@ -330,16 +361,7 @@ footer a { color: var(--hell); }
   </div>
 </section>
 
-<section>
-  <span class="vor f-hell">Der Nutzen</span>
-  <h2>Was sich ab Tag eins ändert</h2>
-  <div class="raster r2">
-    <div class="karte"><h3>Jeder macht da weiter, wo der andere aufhörte</h3><p>Der Stand steht in der Datei, nicht im Kopf des Kollegen.</p></div>
-    <div class="karte"><h3>Ein Blick, und Sie wissen, wo der Betrieb steht</h3><p>Jede Zahl mit Quelle und Datum.</p></div>
-    <div class="karte"><h3>Einarbeitung dauert Tage statt Wochen</h3><p>Der Neue liest nach, statt bei jedem Fall zu fragen.</p></div>
-    <div class="karte"><h3>Angebote entstehen schneller</h3><p>Die KI rechnet mit Ihren Preisen, nicht mit Vorlagen aus dem Netz.</p></div>
-  </div>
-</section>
+<!-- Nutzen-Modul aufgeloest: die vier Vorteile stehen jetzt auf den Breakern -->
 
 <section>
   <span class="vor f-hell">Der Ablauf</span>
@@ -374,6 +396,15 @@ footer a { color: var(--hell); }
     <div class="karte"><span class="mini f-grau">Schritt 3 und 4</span><h3>Das Aufsetzen</h3><p>Wir gehen alle 107 Bereiche durch und verbinden Ihre Systeme. Am Ende läuft das Gehirn auf Ihrem Rechner, ohne uns.</p></div>
   </div>
 </section>
+
+<div class="breaker">
+  <img src="https://yg-media.de/assets/cb-breaker-handwerk.webp" alt="Handwerker sägt ein Brett in einer Werkstatt" loading="lazy" decoding="async" width="1600" height="686">
+  <div class="breaker-inhalt">
+    <span class="vor f-hell">Vorteil</span>
+    <h2>Ein Blick, und Sie wissen, wo der Betrieb steht</h2>
+    <p>Jede Zahl mit Quelle und Datum. Kein Zusammensuchen vor jedem Gespräch.</p>
+  </div>
+</div>
 
 <section>
   <span class="vor f-hell">Die Anbindung</span>
@@ -418,9 +449,14 @@ footer a { color: var(--hell); }
   <p style="margin-top:14px">Vorgeschlagen wird, entschieden wird von Ihnen.</p>
 </section>
 
-<div class="zwischenruf">
-  <p>Ob das zu Ihrem Betrieb passt, sehen wir in einem Telefonat schneller als in jeder Unterlage.
-  <a href="tel:+491774476392">0177 4476392</a></p>
+<div class="breaker">
+  <img src="https://yg-media.de/assets/cb-breaker-wissen.webp" alt="Hände bei der Arbeit an einer Werkbank" loading="lazy" decoding="async" width="1600" height="686">
+  <div class="breaker-inhalt">
+    <span class="vor f-hell">Vorteil</span>
+    <h2>Einarbeitung dauert Tage statt Wochen</h2>
+    <p>Der Neue liest Abläufe und Grenzen selbst nach, statt bei jedem Fall zu fragen.</p>
+    <div class="tat"><a class="knopf haupt" href="tel:+491774476392">Anrufen: 0177 4476392</a></div>
+  </div>
 </div>
 
 <section>
