@@ -1,0 +1,71 @@
+Betreff: Was hat der Auftrag letztes Jahr wirklich gekostet?
+
+(Betreff-Alternative, wenn ihr euch duzt oder er direkter ist:
+ Ihr Betrieb, einmal vollständig aufgeschrieben)
+
+
+Hallo Herr [[NACHNAME]],
+
+[[ANKNUEPFUNG: ein Satz zu dem, was wir damals gemacht haben. Beispiele:
+ "vor zwei Jahren haben wir Ihre Website gebaut" /
+ "seit dem Shop-Projekt haben wir nicht mehr gesprochen" /
+ "nach der Sache mit dem Logo und den Fahrzeugbeschriftungen"]].
+Bei uns ist seitdem etwas dazugekommen, von dem ich glaube, dass es bei Ihnen
+passt. Ich halte es kurz.
+
+Die Frage im Betreff ist der ganze Punkt. Wenn heute jemand fragt, was ein Auftrag
+vor einem Jahr wirklich gekostet hat, dann ist die Antwort eine Suche durch
+[[FACHSOFTWARE, z.B. Streit / pds / Label / Handwerksoffice]], die Buchhaltung, zwei
+Excel-Listen und einen Anruf bei dem Kollegen, der damals draußen war. Die Zahl
+existiert. Sie liegt nur in Stücken.
+
+Wir setzen Betrieben dafür ein Company Brain auf: ein vollständiges schriftliches
+Abbild des Betriebs, 13 Bereiche von Geschäftsführung bis Markt, auf Ihrem eigenen
+Rechner. Einmalig aufgesetzt, kein Abo, kein weiteres Programm, das jemand pflegen
+muss.
+
+Ihre Systeme laufen darin zusammen: [[FACHSOFTWARE]], Buchhaltung, Lager, Kalender.
+Für jeden Wert ist festgelegt, welches System führt, damit es nie zwei Wahrheiten
+gibt. Die Fachsysteme bleiben, wo sie sind. Das Brain ersetzt sie nicht, es weiß,
+wo was steht.
+
+Was das im Alltag heißt, an drei Stellen, die ich bei Betrieben Ihrer Größe immer
+wieder sehe:
+
+- Nachkalkulation. Angebot, Stundenzettel und Materialabruf liegen nebeneinander,
+  statt dass jemand sie vor dem nächsten ähnlichen Angebot zusammensucht.
+
+- Einarbeitung. Der neue Monteur oder der Azubi liest Abläufe, Zuständigkeiten und
+  Grenzen selbst nach, statt bei jedem Fall anzurufen. Nach unserer Erfahrung Tage
+  statt Wochen.
+
+- Zwei Wochen Urlaub. Jeder macht da weiter, wo der andere aufgehört hat, weil der
+  Stand in der Datei steht und nicht im Kopf von einem.
+
+Der Grund, warum ich gerade jetzt schreibe: KI kommt in den nächsten Jahren in
+jeden Betrieb. Entscheidend ist nicht, ob man sie nutzt, sondern ob sie den eigenen
+Laden kennt. Ohne diese Grundlage bekommen Sie allgemeine Antworten aus dem
+Internet, die mit Ihren Preisen und Ihren Abläufen nichts zu tun haben. Das Brain
+ist genau dieser Unterbau.
+
+Ich zeige Ihnen das am besten an einem aufgesetzten Betrieb, dann sehen Sie in zehn
+Minuten, worüber wir reden. 30 Minuten reichen. Wenn ich sehe, dass es bei Ihnen
+nichts ändert, sage ich Ihnen das auch.
+
+[[TERMIN-ZEILE, je nach Jahreszeit:
+ "Zwischen den Jahren geht bei mir jederzeit, danach finden wir Anfang Januar einen
+  Termin." /
+ "Sagen Sie mir einfach zwei Zeiten, die Ihnen passen."]]
+Rufen Sie mich an unter 0177 4476392, oder schreiben Sie kurz zurück.
+
+[[GRUSS-ZEILE, z.B. "Ihnen und der Mannschaft schöne Feiertage." / weglassen
+ außerhalb der Feiertage]]
+
+Mit freundlichen Grüßen
+Yasin Gündogdu
+
+YG MEDIA
+Würzburg
+0177 4476392
+info@yg-media.de
+www.yg-media.de

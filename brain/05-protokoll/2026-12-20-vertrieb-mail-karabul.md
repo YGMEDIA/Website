@@ -56,3 +56,44 @@ Bei Praxen, Kanzleien und Pflegediensten gehört die Datenschutzgrenze in die
 dort kein Nachteil, den man spät einräumt, sondern das stärkste Verkaufsargument:
 Sie ist der Grund, warum ein Arzt überhaupt weiterliest. Kandidat für die
 Patterns-Sammlung, sobald ein zweites Praxis-Anschreiben dazukommt.
+
+---
+
+# Nachtrag: Muster-Anschreiben Handwerksbetrieb (2026-12-20)
+
+## Was
+Yasin hat die Karabul-Mail verschickt und ein Muster für Handwerksbetriebe
+angefordert, das er selbst auf mehrere Empfänger anpasst.
+`07-material/mail-muster-handwerk.txt` (363 Wörter, fünf Platzhalter) plus `.md`
+mit Anleitung und Gewerk-Varianten.
+
+## Warum so
+**Das Hauptargument dreht sich gegenüber der Praxis-Mail um.** Bei Dr. Karabul war
+die Nicht-Anbindung der Fachsoftware das Verkaufsargument (Gesundheitsdaten). Beim
+Handwerk ist die Anbindung selbst das Argument: Handwerkersoftware, Buchhaltung,
+Lager und Kalender laufen zusammen, für jeden Wert ist festgelegt, welches System
+führt. Wer die Praxis-Mail als Vorlage nimmt, verkauft dem Handwerker ausgerechnet
+die Einschränkung. Das steht ausdrücklich in der Anleitung.
+
+Aufhänger ist der Dossier-Satz "Was haben wir dem Kunden letztes Jahr berechnet?",
+hier als Betreffzeile. Für Handwerksbetriebe der stärkste Einstieg, weil die Antwort
+heute eine Suche durch vier Systeme und einen Anruf ist.
+
+**Die Anknüpfung an die frühere Zusammenarbeit ist als wichtigster Platzhalter
+markiert,** mit der Regel: Fällt einem zu einem Namen nichts ein, ist er der falsche
+Empfänger für diese Runde. Das ist die Lehre aus der Karabul-Mail, wo genau dieser
+erste Satz den Unterschied zu Kaltakquise macht.
+
+**Fachsoftware nur bei Gewissheit einsetzen.** Ein falscher Produktname (pds statt
+Streit) ist schlimmer als die allgemeine Formulierung, weil er zeigt, dass nicht
+hingesehen wurde.
+
+## Offene Abhängigkeit
+Die Zeile "Ich zeige Ihnen das am besten an einem aufgesetzten Betrieb" deckt heute
+nur die fiktive Demo "Elektro Vierstein". Vorschlag an Yasin: das Brain bei Felgen
+Brillant aufsetzen, dann wird daraus ein echter Referenzbetrieb. Entscheidung offen.
+
+## Verify
+- 363 Wörter ohne Platzhalter-Hinweise, 0 Gedankenstriche, 0 Sternchen.
+- Kein Preis, keine Terminzahl, kein Calendly-Link, keine KI-Nutzungs-Behauptung.
+- Fünf Platzhalter, alle in der Anleitung erklärt; Prüfregel "nach [[ suchen".
