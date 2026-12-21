@@ -1,11 +1,12 @@
 # Erste Mails an Prio-A-Betriebe (Stand 2026-12-21)
 
-Geprüft wurden bisher **86 Prio-A-Betriebe** aus `Handwerksbetriebe-Lauda-60km.xlsx`,
-in vier Chargen. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail
-entstand. Ergebnis: **41 versandfertige Mails, 38 Betriebe raus, 6 zurückgestellt.**
+Geprüft wurden bisher **110 Prio-A-Betriebe** aus `Handwerksbetriebe-Lauda-60km.xlsx`,
+in fünf Chargen. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail
+entstand. Ergebnis: **57 versandfertige Mails, 44 Betriebe raus, 9 zurückgestellt.**
 
-Vor dem Versand geprüft: Jede der 41 Empfängerdomains hat einen MX-Eintrag, nimmt also
-Mail an. Keine doppelte Betreffzeile, kein doppelter Empfänger.
+Vor dem Versand geprüft: Jede der 57 Empfängerdomains hat einen MX-Eintrag, nimmt also
+Mail an. Keine doppelte Betreffzeile, kein doppelter Empfänger. Jeder Ansprechpartner
+gegen das Impressum abgeglichen, sechs Mails gehen an eine Geschäftsführerin.
 
 ## Versandfertig, Charge 1 (Rang 1 bis 16)
 
@@ -80,7 +81,28 @@ das auch ein Beauftragter sein. Der Hinweis steht auch im Kopf der Datei.
 | `43-elektro-munz.txt` | ELEKTRO MUNZ GmbH, Mulfingen | Tobias Munz | kontakt@elektro-munz.de | 25,4 | Seit 1963, drei Bereiche: Installation, Photovoltaik, Hausgerätedienst |
 | `44-fischer-dach.txt` | Fischer Dach GmbH, Wertheim-Bettingen | Jonathan Klüpfel | info@fischerdach.de | 25,4 | Flachdach, Steildach, Gründach und Spenglerei, familiengeführter Meisterbetrieb |
 
-## Zurückgestellt: Betrieb passt, eine Angabe fehlt (6)
+## Versandfertig, Charge 5 (Rang 87 bis 110)
+
+| Datei | Betrieb | Ansprechpartner | An | km | Aufhänger |
+|---|---|---|---|---|---|
+| `45-naser.txt` | Naser GmbH & Co. KG, Creglingen | Udo Naser | info@naser-klarer-fall.de | 25,4 | 1896 gegründet, fünfte Generation, Haustechnik und Landtechnik unter einem Dach |
+| `46-mayer-dachdecker.txt` | Mayer Dachdecker GmbH, Wertheim | Christopher Mayer | info@mayer-dachdecker.de | 25,6 | Familienbetrieb in zweiter Generation, sucht gerade Verstärkung |
+| `47-schreinerei-ambiente.txt` | Schreinerei Ambiente GmbH & Co. KG, Uettingen | Richard Kitzing | info@schreinerei-ambiente.de | 25,8 | Outdoor-Küchen und Massivholzmöbel, zwei Geschäftsführer |
+| `48-schaeffner-zenkert.txt` | Schäffner-Zenkert GmbH, Mulfingen | Reinhold und Roland Schäffner | info@schaeffner-zenkert.de | 26 | Seit 1811, als Lorenz Schäffner Maurermeister in Mulfingen war |
+| `49-mueller-grimm.txt` | Müller + Grimm GmbH, Buchen | Konrad Grimm | info@muellergrimm.de | 26,2 | 15 Mitarbeiter, fünf Gewerke, dazu Lohnabbund und Mietgeräte |
+| `50-huber-schreinerei.txt` | Schreinerei Dieter Huber GmbH, Mulfingen-Jagstberg | Dieter Huber | kontakt@schreinermeister-huber.de | 26,3 | Kündigt die Übergabe an die vierte Generation selbst an |
+| `51-igersheim-heller.txt` | Valentin Igersheim - Heller GmbH, Würzburg | Cindy Heller | info@igersheim-heller.de | 26,3 | Dachdecker für Denkmalpflege und Kirchen |
+| `52-roofenergie.txt` | MD roofenergie GmbH, Höpfingen | Mihaela Dosch | kontakt@roofenergie.de | 26,3 | Photovoltaik mit Speicher, jede Anlage anders parametriert |
+| `53-dell-striffler.txt` | Zimmerei Dell-Striffler GmbH, Würzburg | Hans Striffler | zimmerei@dell-striffler.de | 26,4 | Seit 1933, Zimmerarbeiten plus Restaurierung |
+| `54-widmann-barth.txt` | Abdichtungstechnik Widmann & Barth GmbH, Buchen | Bernhard Widmann | info@getifix-wb.de | 26,5 | Über 800 Sanierungen, Sachverständiger für Feuchte- und Schimmelschäden |
+| `55-holzbau-juks.txt` | Holzbau Peter Juks GmbH, Ochsenfurt | Peter Juks | p.juks@holzbau-juks.de | 26,5 | Über 30 Jahre Holzbau, von der Planung bis zur Bauleitung |
+| `56-vollhardt-weis.txt` | Vollhardt + Weis GmbH, Freudenberg-Rauenberg | Bernd Vollhardt | info@vollhardt-weis.de | 26,9 | Bad, Heizung, Klima und Elektro, und kennzeichnet KI-Bilder auf der eigenen Website |
+| `57-ihw-buchen.txt` | IHW GmbH, Buchen | Anita Wiesner | ihw-buchen@web.de | 27 | Vier Heizarten, Sanitär und eigene Blechnerei, herstellerunabhängig |
+| `58-karl-bohn.txt` | Karl Bohn Stuck und Putz GmbH, Buchen | Jürgen Bohn | info@karl-bohn-gmbh.de | 27,3 | Meisterbetrieb in zweiter Generation, Leitung 2006 übernommen |
+| `59-feineis-bedachungen.txt` | Feineis Bedachungs-GmbH, Hettstadt | Monika Feineis | info@feineis-gmbh.de | 27,3 | Seit 2003 Innungs-Fachbetrieb für alles rund ums Dach |
+| `60-emt-elektromontage.txt` | EMT Elektromontage GmbH, Ochsenfurt | Jörg Brock | info@emt-elektromontage.de | 27,4 | 22 Mitarbeiter, zwei Geschäftsführer, dazu E-Mobilität |
+
+## Zurückgestellt: Betrieb passt, eine Angabe fehlt (9)
 
 Liegen in `zurueckgestellt-unklar/` mit Begründung: **Metallbau Konrad** (Größe
 widersprüchlich, 5 und 110 Mitarbeiter auf derselben Website) · **Scheder Ludwig**
@@ -89,7 +111,11 @@ interessant) · **IB Metzger** (Ingenieurbüro, bräuchte eine eigene Fassung) �
 **Alfred Link Hoch und Tiefbau** (keine Zahl auf der Website, aber mehrere Poliere für
 Hochbau und Tiefbau gesucht, also vermutlich über 25) · **Anytime GmbH** (Website trägt
 noch die Platzhalter der Vorlage, Größe unklar) · **Autohaus Ries** (nur Franchise-
-Vorlagentext von 1a autoservice, nichts Eigenes).
+Vorlagentext von 1a autoservice, nichts Eigenes) · **Autech Tesla Automation** (17
+Mitarbeiter, also im Korridor, aber Industrieautomation statt Handwerk, braucht die
+eigene Fassung) · **Jörg Heizmann Bauunternehmung** (Brückenbau und Industriebau, also
+vermutlich über 50) · **Henn Bauunternehmung** (über 100 Jahre, dazu eigenes
+Transportbetonwerk und Gerätevermietung).
 
 ## Raus, Gruppe 1: zu groß (8)
 
@@ -183,9 +209,10 @@ sie nicht führen, und deshalb bleibt der Website-Durchgang vor jeder Mail Pflic
 | 2 (Rang 17 bis 38) | 22 | 12 | 1 | 9 |
 | 3 (Rang 39 bis 62) | 24 | 14 | 2 | 6 (plus 2 zurückgestellt) |
 | 4 (Rang 63 bis 86) | 24 | 9 | 2 | 9 (plus 3 zurückgestellt, 1 Dublette) |
-| **gesamt** | **86** | **41** | **8** | **31 (plus 6 zurückgestellt, 1 Dublette)** |
+| 5 (Rang 87 bis 110) | 24 | 16 | 0 | 5 (plus 3 zurückgestellt) |
+| **gesamt** | **110** | **57** | **8** | **36 (plus 9 zurückgestellt, 1 Dublette)** |
 
-48 Prozent der geprüften Prio-A-Betriebe sind brauchbar. Die Quote schwankt stärker als
+52 Prozent der geprüften Prio-A-Betriebe sind brauchbar. Die Quote schwankt stärker als
 gedacht: Charge 1 brachte 6 von 16, Charge 3 dann 14 von 24, Charge 4 wieder nur 9 von
 24. Der Grund ist nicht die Entfernung allein, sondern wo Gewerbegebiete liegen. In
 Charge 4 saßen auffällig viele Industriebetriebe (Osterburken, Niederstetten,
@@ -193,8 +220,14 @@ Walldürn): ein Schüttgut-Konzern, eine Unternehmensgruppe mit 320 Beschäftigt
 Messtechnik-Hersteller, ein Lohnfertiger für Blech, ein Projektentwickler für
 erneuerbare Energien und ein Veranstaltungsausstatter.
 
-Von den 146 Prio-A-Betrieben (Stand nach dem Lauf vom 2026-12-21) sind noch
-**60 ungeprüft**, daraus wären grob 25 weitere Mails zu erwarten.
+**Charge 5 war mit 16 von 24 die beste bisher**, und sie bestätigt die Erklärung von der
+anderen Seite: Hier lagen fast nur klassische Handwerksorte (Mulfingen, Uettingen,
+Hettstadt, Ochsenfurt, Höpfingen), und entsprechend wenig fiel heraus. Zum ersten Mal
+war kein einziger Betrieb zu groß.
+
+Von den 132 Prio-A-Betrieben ohne Dubletten sind noch **22 ungeprüft**, daraus wären
+grob 10 weitere Mails zu erwarten. Danach ist Prio A abgearbeitet, und Prio B (359
+Betriebe, meist ohne Ansprechpartner) wäre der nächste Schritt.
 
 Welche Betriebe schon geprüft sind, steht in `scripts/akquise/geprueft.txt`. Die nächste
 Charge wählt darüber automatisch nur neue aus.
