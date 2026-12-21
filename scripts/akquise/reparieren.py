@@ -14,6 +14,24 @@ Zwei Fehlerklassen, die beim ersten Lauf (2026-12-20) durchrutschten:
    (family=Inter:wght@100..900) und npm-Paketnamen (splide@4.1.4) enthalten ein
    @ und wurden als Mailadresse gelesen.
 
+3. Angeklebte Impressums-Woerter (2026-12-21). Steht im Impressum
+   "info@betrieb.deWebsite: ..." ohne Trennzeichen, las der Extraktor
+   "info@betrieb.deWebsite". Die Adresse ist richtig, nur zu lang, also wird
+   sie abgeschnitten statt geloescht. mail_gueltig() allein fand das nicht,
+   weil "deWebsite" formal eine Buchstaben-TLD ist. Sieben solcher Adressen
+   waeren beim Versand gebounct.
+
+4. Platzhalter aus Website-Vorlagen und Herstelleradressen (2026-12-21).
+   "max.muster@mann.de" stammt aus einer nicht fertig ausgefuellten Vorlage,
+   "kontakt-citroen@citroen.com" ist die Adresse des Autoherstellers, nicht
+   die des Autohauses. Beide gehoeren geleert.
+
+Ausserdem markiert der Lauf Dubletten: Betriebe, die mit derselben Mailadresse
+und Website mehrfach in der Liste stehen, weil das Verzeichnis sie unter zwei
+Anschriften oder zwei Firmierungen fuehrt. Sie werden nicht geloescht, sondern
+in der Notiz-Spalte vermerkt, damit die naechste Charge sie nicht doppelt
+bearbeitet.
+
 Statt einer Namensliste von Anbietern (die nie vollstaendig wird) greift hier
 eine generische Regel: Ein Kontakt, den sich mehrere Betriebe an verschiedenen
 Anschriften teilen, gehoert keinem von ihnen.
@@ -31,6 +49,32 @@ from openpyxl import load_workbook
 PFAD = "/Users/yasingundogdu/Downloads/Neuer Ordner/Handwerksbetriebe-Lauda-60km.xlsx"
 GETEILT_AB = 3          # ab so vielen verschiedenen Anschriften gilt ein Kontakt als fremd
 KAPITAL = {"GmbH", "GmbH & Co. KG", "AG", "OHG", "e.K."}
+
+# Woerter, die im Impressum direkt hinter der Mailadresse stehen koennen
+ANGEKLEBT = (r'(?i)^([\w.%+-]+@[\w.-]+?\.(?:de|com|net|org|eu|info|biz|at|ch))'
+             r'(?:www\.|internet|website|web|homepage|handelsregister|registergericht|'
+             r'vertreten|telefon|tel\.|fax|ust|umsatzsteuer|geschaeft|inhaber)')
+# Ziffern vor dem lokalen Teil: im Impressum klebt die Telefonnummer an der Adresse
+# ("...3536731office@betrieb.de"). Nur Ziffern abschneiden, nie Buchstaben: ein
+# vermeintliches Praefix wie "web" in "weblocator@krick.com" ist ein echter lokaler Teil.
+VORNE = (r'(?i)^\d{2,}(?=(info|office|kontakt|mail|buero|service|verwaltung|'
+         r'zentrale|post|firma)@)')
+# Platzhalter aus unausgefuellten Website-Vorlagen
+PLATZHALTER = (r'(?i)(max\.?muster|mustermann|musterfrau|beispiel@|example\.|'
+               r'^test@|ihre-?mail|deine-?mail|name@domain|info@domain|@domain\.)')
+# Domains, hinter denen nie ein Handwerksbetrieb steckt. Die statistische Regel oben
+# (GETEILT_AB) faengt nur Kontakte, die sich mehrere Betriebe teilen; ein Dienstleister,
+# der genau einmal vorkommt, rutscht durch. Am 2026-12-21 so gefunden: krick.com
+# (Online-Marketing-Verlag), hirsch-woelfl.de (Website-Agentur fuer Kommunen) und
+# dpo@wordpress.org, der Datenschutzbeauftragte von WordPress aus dem Datenschutztext.
+NIE_BETRIEB = {"wordpress.org", "wordpress.com", "krick.com", "hirsch-woelfl.de",
+               "sellwerk.de", "sutter-local-media.de", "schluetersche.de", "tvg-verlag.de",
+               "googlemail.com", "w3.org", "gstatic.com", "jquery.com", "cloudflare.com",
+               "automattic.com", "wix.com", "jimdo.com", "ionos.de", "strato.de"}
+# Autohersteller: deren Adresse steht auf Vertragshaendler-Seiten statt der eigenen
+HERSTELLER = (r'(?i)@(citroen|volkswagen|vw|opel|ford|renault|peugeot|fiat|toyota|'
+              r'nissan|hyundai|kia|mazda|seat|skoda|dacia|suzuki|mitsubishi|honda|'
+              r'mercedes-benz|bmw|audi)\.')
 
 def norm(wert):
     """Vergleichsform eines Kontakts. Muss beim Zaehlen UND beim Abgleich
@@ -60,6 +104,12 @@ def mail_gueltig(e):
     if re.match(r'^[\d.]+$', dom.rsplit(".", 1)[0]): return False   # splide@4.1.4
     if ".." in dom or dom.startswith(".") or dom.endswith("."): return False
     return True
+
+def mail_kuerzen(e):
+    """Schneidet ein angeklebtes Impressums-Wort ab. Gibt None, wenn nichts anzupassen ist."""
+    m = re.match(ANGEKLEBT, str(e).strip())
+    return m.group(1) if m else None
+
 
 def prio(rechtsform, ap, email, website, km):
     k = rechtsform in KAPITAL
@@ -96,6 +146,31 @@ def main():
                 leeren(ws.cell(r, S[feld]))
                 zahl[feld + " fremd"] += 1
         e = ws.cell(r, S["E-Mail"]).value
+        if e:
+            ohne = re.sub(VORNE, "", str(e).strip())
+            if ohne != str(e).strip():
+                ws.cell(r, S["E-Mail"]).value = ohne
+                ws.cell(r, S["E-Mail"]).hyperlink = None
+                zahl["E-Mail Praefix weg"] += 1
+                e = ohne
+            kurz = mail_kuerzen(e)
+            if kurz and kurz != str(e).strip():
+                ws.cell(r, S["E-Mail"]).value = kurz
+                ws.cell(r, S["E-Mail"]).hyperlink = None
+                zahl["E-Mail gekuerzt"] += 1
+                e = kurz
+        if e and re.search(PLATZHALTER, str(e)):
+            leeren(ws.cell(r, S["E-Mail"]))
+            zahl["E-Mail Platzhalter"] += 1
+            e = None
+        if e and str(e).split("@")[-1].strip().lower().rstrip(".") in NIE_BETRIEB:
+            leeren(ws.cell(r, S["E-Mail"]))
+            zahl["E-Mail Dienstleister"] += 1
+            e = None
+        if e and re.search(HERSTELLER, str(e)):
+            leeren(ws.cell(r, S["E-Mail"]))
+            zahl["E-Mail Hersteller"] += 1
+            e = None
         if e and not mail_gueltig(e):
             leeren(ws.cell(r, S["E-Mail"]))
             zahl["E-Mail ungueltig"] += 1
@@ -112,6 +187,24 @@ def main():
         if alt != neu:
             ws.cell(r, S["Prio"]).value = neu
             zahl["Prio geaendert"] += 1
+
+    # Schritt 2b: Dubletten vermerken, nicht loeschen
+    gleich = defaultdict(list)
+    for r in zeilen:
+        e, w = ws.cell(r, S["E-Mail"]).value, ws.cell(r, S["Website"]).value
+        if e and w:
+            gleich[(norm(e), norm(w))].append(r)
+    for rs in gleich.values():
+        if len(rs) < 2:
+            continue
+        erste = rs[0]
+        for r in rs[1:]:
+            z = ws.cell(r, S["Notiz"])
+            hinweis = "Dublette von Zeile %d (%s)" % (
+                erste, str(ws.cell(erste, S["Betrieb"]).value)[:40])
+            if hinweis not in str(z.value or ""):
+                z.value = (str(z.value) + " · " if z.value else "") + hinweis
+                zahl["Dublette vermerkt"] += 1
 
     # Schritt 3: Auswertungsblatt nachziehen
     if "Auswertung" in wb.sheetnames:

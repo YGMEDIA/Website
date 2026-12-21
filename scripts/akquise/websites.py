@@ -19,6 +19,13 @@ in holen() sieht brauchbarer Text wie kaputte Bytes aus, als waere die Website
 defekt. Das hat am 2026-12-21 beinahe zwei gute Meisterbetriebe aus der Liste
 geworfen (Barta, Martin Haustechnik).
 
+ACHTUNG Zeichensatz: Nicht jede Seite ist UTF-8. Aeltere liefern ISO-8859-1 oder
+-15; hart als UTF-8 gelesen werden Umlaute zu Fragezeichen. Siehe zeichensatz().
+
+ACHTUNG kein HTML: Ohne Pruefung des Content-Type landen die Bytes eines Favicons
+als Text im Seitentext. Am 2026-12-21 steckten so 1700 Zeichen PNG in zwei
+Auswertungen.
+
 Aufruf:  python3 websites.py ziele.json
          ziele.json ist eine Liste von Objekten mit mindestens "name" und "website".
          Ergebnis wird in dieselbe Datei zurueckgeschrieben: "seitentext", "signale",
@@ -52,14 +59,19 @@ def sicher(u):
                                     urllib.parse.quote(sp.path, safe="/%"), "", ""))
 
 
-def holen(u, timeout=25):
-    """Laedt eine Seite und dekomprimiert, was der Server schickt."""
+def holen(u, timeout=25, nur_html=True):
+    """Laedt eine Seite, dekomprimiert sie und dekodiert sie im richtigen Zeichensatz.
+
+    nur_html: wirft alles weg, was kein HTML ist. Ohne das landen die Bytes eines
+    Favicons als Text im Seitentext und verfaelschen die Auswertung.
+    """
     req = urllib.request.Request(sicher(u), headers={
         "User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9",
         "Accept-Encoding": "gzip, deflate"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         roh = r.read(700000)
         enc = (r.headers.get("Content-Encoding") or "").lower()
+        ct = (r.headers.get("Content-Type") or "").lower()
     if enc == "gzip":
         roh = gzip.decompress(roh)
     elif enc == "deflate":
@@ -67,7 +79,37 @@ def holen(u, timeout=25):
             roh = zlib.decompress(roh)
         except zlib.error:
             roh = zlib.decompress(roh, -zlib.MAX_WBITS)
-    return roh.decode("utf-8", "replace")
+    if nur_html and ct and "html" not in ct and "xml" not in ct:
+        raise ValueError("kein HTML, sondern %s" % ct.split(";")[0])
+    return roh.decode(zeichensatz(ct, roh), "replace")
+
+
+def zeichensatz(content_type, roh):
+    """Welcher Zeichensatz gilt: erst der Header, dann das Meta-Tag, sonst UTF-8.
+
+    Aeltere Seiten liefern ISO-8859-1 oder -15. Hart als UTF-8 gelesen wird daraus
+    'M\ufffdglichkeit' statt 'Moeglichkeit', und Umlaute in Namen und Orten gehen
+    kaputt. Gefunden am 2026-12-21 an einer Frames-Seite von 1990er-Machart.
+    """
+    m = re.search(r'charset=["\']?([\w-]+)', content_type or "", re.I)
+    if not m:
+        m = re.search(rb'charset=["\']?([\w-]+)', roh[:4000], re.I)
+        if m:
+            m = re.match(r'(.*)', m.group(1).decode("ascii", "replace"))
+    name = (m.group(1) if m else "utf-8").strip().lower()
+    if name in ("", "none"):
+        name = "utf-8"
+    try:
+        "x".encode(name)
+    except LookupError:
+        name = "utf-8"
+    # Als UTF-8 deklariert, aber nicht dekodierbar: dann ist es fast immer Latin-1.
+    if name.startswith("utf"):
+        try:
+            roh.decode(name)
+        except UnicodeDecodeError:
+            name = "iso-8859-15"
+    return name
 
 
 def text(s):
@@ -84,6 +126,10 @@ def unterseiten(basis, s, hoechstens=4):
         if not re.search(r'(ueber-uns|über-uns|about|unternehmen|firma|team|leistung|'
                          r'service|referenz|projekt|historie|geschichte|karriere|jobs)',
                          h, re.I):
+            continue
+        # Bilder, Schriften und Downloads enthalten kein Wort ueber den Betrieb.
+        if re.search(r'\.(png|jpe?g|gif|svg|webp|ico|pdf|zip|woff2?|ttf|eot|mp4|css|js)'
+                     r'($|[?#])', h, re.I):
             continue
         u = urllib.parse.urljoin(sicher(basis), h)
         if host in u and u not in raus:

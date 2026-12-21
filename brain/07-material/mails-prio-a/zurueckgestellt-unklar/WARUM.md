@@ -1,10 +1,13 @@
 # Zurückgestellt: Betrieb passt, aber eine Angabe fehlt
 
-Keine Mail geschrieben, weil vor dem Schreiben etwas geklärt werden muss. Alle drei
-sind nicht verworfen, nur vertagt. Ein Anruf genügt jeweils.
+Keine Mail geschrieben, weil vor dem Schreiben etwas geklärt werden muss. Keiner ist
+verworfen, nur vertagt. Ein Anruf genügt jeweils.
 
 | Betrieb | Gewerk | km | Was fehlt |
 |---|---|---|---|
 | Metallbau Konrad GmbH, Walldürn | Metall | 22,7 | Größe unklar. Die Website nennt an einer Stelle 5, an anderer 110 Mitarbeiter und spricht von einer Zentrale und mehreren Standorten. Vor einer Mail klären, ob der Betrieb im Korridor 8 bis 25 liegt. |
 | Scheder Ludwig GmbH, Kist | Maler und Stuck | 21,8 | Website besteht nur aus "Hier entsteht in Kürze der Internetauftritt" plus Impressum, also kein Aufhänger und keine Größenangabe. Dazu ist der Ansprechpartner unklar: das Impressum nennt "Geschäftsführer: Track Patrick, Steinbach Eugen", vermutlich zwei Personen mit vorangestelltem Nachnamen. Stuck ist ein seltenes Gewerk und als Aufhänger interessant, deshalb lohnt der Anruf. |
 | IB METZGER Elektro-Planung GmbH, Külsheim | Elektro- und HLSK-Planung | 16,8 | Ingenieurbüro, kein ausführendes Handwerk. Ein Company Brain könnte dort durchaus passen, aber die Handwerker-Argumente (Nachkalkulation, Monteure, Azubis) greifen daneben. Braucht eine eigene Fassung für Planungsbüros. |
+| Alfred Link Hoch und Tiefbau GmbH, Walldürn | Hoch- und Tiefbau | 23,3 | Größe unklar, aber vermutlich über dem Korridor. Die Website nennt keine Zahl, spricht aber von einem mittelständischen Bauunternehmen seit 1945 mit umfangreichem Maschinenpark, arbeitet für Kommunen, Stadtwerke und Industrie und sucht mehrere Vorarbeiter und Poliere für Hochbau und Tiefbau getrennt. Mehrere Kolonnen bedeuten in der Regel mehr als 25 Beschäftigte. Ein Anruf klärt es. Achtung: Der Betrieb stand doppelt in der Liste (Ränge 64 und 76, zwei Anschriften, dieselbe Firma). |
+| Anytime GmbH, Niederstetten | Elektro und Smart Home | 23,8 | Die Website trägt noch die Platzhalter der Vorlage: Telefon 01234 / 567 890, E-Mail max.muster@mann.de und eine verunglückte Zeile "Are erreichbar". Daneben stehen echte Kontaktdaten für Smart Home und IT. Der Betrieb existiert also, die Website ist halbfertig. Keine Größenangabe, kein brauchbarer Aufhänger. Die Platzhalter wären ein Website-Thema, nicht das Thema dieser Mail, deshalb erst klären, was der Betrieb überhaupt macht und wie groß er ist. |
+| Autohaus Ries, Inh. Peter Happ e.K., Wertheim | Kfz | 25,2 | Der gesamte Website-Text stammt aus der Vorlage der Kette 1a autoservice, einschließlich einer Förderangabe mit Stand 9/2016. Nichts Eigenes: keine Mitarbeiterzahl, keine Geschichte, kein Aufhänger. Als e.K. mit Reifen-, Bremsen- und Wartungsservice vermutlich unter 8 Beschäftigten und damit unter dem Korridor. Erst klären, wie viele Leute dort arbeiten. |

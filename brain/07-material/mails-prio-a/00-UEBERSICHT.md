@@ -1,8 +1,11 @@
-# Erste Mails an Prio-A-Betriebe (Stand 2026-12-20)
+# Erste Mails an Prio-A-Betriebe (Stand 2026-12-21)
 
-Geprüft wurden bisher **62 Prio-A-Betriebe** aus `Handwerksbetriebe-Lauda-60km.xlsx`,
-in drei Chargen. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail
-entstand. Ergebnis: **32 versandfertige Mails, 27 Betriebe raus, 3 zurückgestellt.**
+Geprüft wurden bisher **86 Prio-A-Betriebe** aus `Handwerksbetriebe-Lauda-60km.xlsx`,
+in vier Chargen. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail
+entstand. Ergebnis: **41 versandfertige Mails, 38 Betriebe raus, 6 zurückgestellt.**
+
+Vor dem Versand geprüft: Jede der 41 Empfängerdomains hat einen MX-Eintrag, nimmt also
+Mail an. Keine doppelte Betreffzeile, kein doppelter Empfänger.
 
 ## Versandfertig, Charge 1 (Rang 1 bis 16)
 
@@ -63,14 +66,32 @@ nicht dieselbe Mail bekommen.
 stammt aus dem Impressum und passt nicht zum Firmennamen. Bei einem Bauunternehmen kann
 das auch ein Beauftragter sein. Der Hinweis steht auch im Kopf der Datei.
 
-## Zurückgestellt: Betrieb passt, eine Angabe fehlt (3)
+## Versandfertig, Charge 4 (Rang 63 bis 86)
+
+| Datei | Betrieb | Ansprechpartner | An | km | Aufhänger |
+|---|---|---|---|---|---|
+| `36-mueller-wintergaerten.txt` | Müller GmbH Wintergärten und Beschattungen, Buchen-Götzingen | Sebastian Müller | info@beschattungstechnik-mueller.de | 23,2 | Familienbetrieb seit über 30 Jahren, jeder Wintergarten ein Einzelstück, dazu Steuerungen |
+| `37-tf-elektrotechnik.txt` | TF-Elektrotechnik GmbH, Wertheim | Timo Friedrich | info@tf-elektrotechnik.com | 23,3 | Zwei Standorte seit 2003, dazu Prüfungen und Instandhaltung |
+| `38-kappes.txt` | Kappes GmbH, Niederstetten | Hans-Martin Kappes | info@kappes-landtechnik.de | 23,6 | Landtechnik und Heizung/Sanitär unter einem Dach, zwei Standorte |
+| `39-miko-service.txt` | MIKO Service GmbH, Walldürn | Markus Miko | mail@miko-service.de | 23,6 | PKW, LKW und Nutzfahrzeuge, seit 2011 jedes Jahr Werkstatt des Vertrauens |
+| `40-englert-fensterbau.txt` | Englert Fensterbau GmbH & Co. KG, Wertheim-Sachsenhausen | Karsten Englert | info@englert-fensterbau.de | 24 | Seit 1889, fünfte Generation, Glasermeister und Diplom-Ingenieur |
+| `41-dod-maler.txt` | Dod Restaurator und Malerbetrieb GmbH, Niederstetten | Tobias Dod | info@maler-dod.de | 24,2 | 12 Mitarbeiter, vierte Generation, staatlich geprüfter Restaurator |
+| `42-podgorelec.txt` | Karosserie Podgorelec GmbH & Co. KG, Walldürn | Sascha Podgorelec | email@karosserie-podgorelec.de | 24,7 | Zehnköpfiges Team seit 1973, viele frühere Azubis sind geblieben |
+| `43-elektro-munz.txt` | ELEKTRO MUNZ GmbH, Mulfingen | Tobias Munz | kontakt@elektro-munz.de | 25,4 | Seit 1963, drei Bereiche: Installation, Photovoltaik, Hausgerätedienst |
+| `44-fischer-dach.txt` | Fischer Dach GmbH, Wertheim-Bettingen | Jonathan Klüpfel | info@fischerdach.de | 25,4 | Flachdach, Steildach, Gründach und Spenglerei, familiengeführter Meisterbetrieb |
+
+## Zurückgestellt: Betrieb passt, eine Angabe fehlt (6)
 
 Liegen in `zurueckgestellt-unklar/` mit Begründung: **Metallbau Konrad** (Größe
 widersprüchlich, 5 und 110 Mitarbeiter auf derselben Website) · **Scheder Ludwig**
 (Website nur Baustellenseite, Ansprechpartner unklar, aber Stuck als seltenes Gewerk
-interessant) · **IB Metzger** (Ingenieurbüro, bräuchte eine eigene Fassung).
+interessant) · **IB Metzger** (Ingenieurbüro, bräuchte eine eigene Fassung) ·
+**Alfred Link Hoch und Tiefbau** (keine Zahl auf der Website, aber mehrere Poliere für
+Hochbau und Tiefbau gesucht, also vermutlich über 25) · **Anytime GmbH** (Website trägt
+noch die Platzhalter der Vorlage, Größe unklar) · **Autohaus Ries** (nur Franchise-
+Vorlagentext von 1a autoservice, nichts Eigenes).
 
-## Raus, Gruppe 1: zu groß (6)
+## Raus, Gruppe 1: zu groß (8)
 
 | Betrieb | belegte Größe | Stand |
 |---|---|---|
@@ -80,8 +101,10 @@ interessant) · **IB Metzger** (Ingenieurbüro, bräuchte eine eigene Fassung).
 | Lurz GmbH (SHK, 9,0 km) | rund 40 Mitarbeiter | keine Mail geschrieben |
 | Elektra Rosenberg GmbH (Elektro, 20,5 km) | ca. 55 Mitarbeiter, mehrere Standorte | keine Mail geschrieben |
 | Metallbau Konrad (Metall, 22,7 km) | unklar, siehe Zurückgestellt | keine Mail geschrieben |
+| HDAO GIGA Technology GmbH (Bau, 24,2 km) | etwa 320 Beschäftigte, Unternehmensgruppe | keine Mail geschrieben |
+| Lightning Projektierung GmbH (Elektro, 24,9 km) | 35 Mitarbeiter, dazu kein Handwerk | keine Mail geschrieben |
 
-## Raus, Gruppe 2: kein Handwerksbetrieb (21)
+## Raus, Gruppe 2: kein Handwerksbetrieb (31)
 
 Standen in der Excel als Prio A. Die Branchenrubriken der Verzeichnisse sind an
 dieser Stelle unzuverlässig.
@@ -114,6 +137,15 @@ dieser Stelle unzuverlässig.
 Kablitz und Exepd sind Grenzfälle: echte Betriebe in Lauda-Königshofen, denen ein
 Company Brain nützen könnte. Sie bekommen nur keine Handwerker-Mail, weil
 Nachkalkulation, Monteure und Azubis bei ihnen danebengreifen.
+| Friedrich GmbH, Walldürn | Metallbau | Lohnfertiger für Blech: Stanzen, Laserschweißen, Pulverbeschichtung für Industrie, Maschinenbau und Medizintechnik, ISO 9001 |
+| wohnfitz GmbH, Walldürn | Heizung/Sanitär | Küchen- und Möbelhaus mit Konfigurator, Sortiment und Markenauswahl |
+| AZO GmbH & Co. KG, Osterburken | Heizung/Sanitär | Hersteller von Schüttgut-Fördersystemen und Siebmaschinen, weltweit tätig |
+| Autohaus Wild GmbH, Walldürn | Kfz | Die hinterlegte Website ist die Citroën-Händlersuche, die Mailadresse die des Herstellers. Kein eigener Auftritt auffindbar |
+| Ranft Projektpartner GmbH, Creglingen | Bau | Projektentwickler für Photovoltaik, Batteriespeicher und Wasserkraft, dazu Investment, firmiert als Ranft Gruppe |
+| EP Ehrler Prüftechnik Engineering GmbH, Niederstetten | Elektro | Hersteller von Durchfluss-Messtechnik für Automotive, Luftfahrt, Pharma und Wasserstoff |
+| Mix Fördertechnik und Stahlbau GmbH, Niederstetten | Metallbau | Maschinenhersteller, fertigt alle Maschinen in eigener Produktionshalle |
+| AXA AC Service Center Tauber GmbH, Buchen | Heizung/Sanitär | Versicherung, zweiter Eintrag derselben Generalvertretung (Filiale) |
+| Kast Projektmanagement GmbH, Osterburken | Bau | Projektmanagement und Architekturbüro, kein ausführendes Handwerk |
 
 ## Zwei Betriebe, bei denen die Website in die Irre führt
 
@@ -150,12 +182,19 @@ sie nicht führen, und deshalb bleibt der Website-Durchgang vor jeder Mail Pflic
 | 1 (Rang 1 bis 16) | 16 | 6 | 3 | 7 |
 | 2 (Rang 17 bis 38) | 22 | 12 | 1 | 9 |
 | 3 (Rang 39 bis 62) | 24 | 14 | 2 | 6 (plus 2 zurückgestellt) |
-| **gesamt** | **62** | **32** | **6** | **21 (plus 3 zurückgestellt)** |
+| 4 (Rang 63 bis 86) | 24 | 9 | 2 | 9 (plus 3 zurückgestellt, 1 Dublette) |
+| **gesamt** | **86** | **41** | **8** | **31 (plus 6 zurückgestellt, 1 Dublette)** |
 
-52 Prozent der geprüften Prio-A-Betriebe sind brauchbar, und die Quote steigt mit der
-Entfernung: In Charge 3 waren 14 von 24 brauchbar. Von den 140 Prio-A-Betrieben (nach
-Reparatur und Dublettenabgleich) sind noch **78 ungeprüft**, daraus wären grob 40
-weitere Mails zu erwarten.
+48 Prozent der geprüften Prio-A-Betriebe sind brauchbar. Die Quote schwankt stärker als
+gedacht: Charge 1 brachte 6 von 16, Charge 3 dann 14 von 24, Charge 4 wieder nur 9 von
+24. Der Grund ist nicht die Entfernung allein, sondern wo Gewerbegebiete liegen. In
+Charge 4 saßen auffällig viele Industriebetriebe (Osterburken, Niederstetten,
+Walldürn): ein Schüttgut-Konzern, eine Unternehmensgruppe mit 320 Beschäftigten, ein
+Messtechnik-Hersteller, ein Lohnfertiger für Blech, ein Projektentwickler für
+erneuerbare Energien und ein Veranstaltungsausstatter.
+
+Von den 146 Prio-A-Betrieben (Stand nach dem Lauf vom 2026-12-21) sind noch
+**60 ungeprüft**, daraus wären grob 25 weitere Mails zu erwarten.
 
 Welche Betriebe schon geprüft sind, steht in `scripts/akquise/geprueft.txt`. Die nächste
 Charge wählt darüber automatisch nur neue aus.
