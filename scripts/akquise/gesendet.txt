@@ -58,3 +58,16 @@
 60-emt-elektromontage.txt	2026-12-21 14:40:57	info@emt-elektromontage.de	Zweiundzwanzig Leute, zwei Geschäftsführer, ein Wissensstand
 61-eyrich-spenglerei.txt	2026-12-21 14:41:29	info@spenglerei-eyrich.de	Spenglerei ist ein seltenes Gewerk geworden
 62-garten-lindner.txt	2026-12-21 14:42:08	info@garten-lindner.de	Baumkontrolle ist Dokumentationspflicht
+63-belschner.txt	2026-12-21 15:04:54	belschnermetall@aol.com	Meisterbetrieb seit 1882
+64-zimmerei-holzwurm.txt	2026-12-21 15:09:05	Zimmerei@holzwurm-buchen.de	Dach und Bau aus einer Hand, seit 1999
+65-sperber-waermetechnik.txt	2026-12-21 15:12:21	info@sperber-heizung.de	Zwei Betriebe, zwei Orte, ein Wissensstand
+66-holzbau-dobslaff.txt	2026-12-21 15:15:49	info@holzbau-dobslaff.de	Zimmerei und Schreinerei in einem Betrieb
+67-renovierungsservice-schug.txt	2026-12-21 15:19:27	office@renovierungsservice-schug.de	Beratung vor Ort, und das Wissen danach
+68-weierich-haustechnik.txt	2026-12-21 15:23:49	weierich@t-online.de	Heizung, Bad, Klima, Lüftung und Elektro
+69-autoservice-fiolka.txt	2026-12-21 15:27:37	info@autoservice-fiolka.de	Kia-Spezialist, und was daran hängt
+70-elektro-meister.txt	2026-12-21 15:31:14	info@elektro-meister-ek.de	Seit 1951, und eine Werkstatt für Markengeräte dazu
+71-stahlbau-sieber.txt	2026-12-21 15:35:13	info@sieber-stahlbau.de	Maßgeschneidert heißt, jedes Mal neu entschieden
+72-altmann-dinkel.txt	2026-12-21 15:38:40	info@altmann-dinkel.de	Zwei Altmann im Betrieb
+73-elektro-pfeiffer.txt	2026-12-21 15:42:49	info@elektropfeiffer.de	Der letzte Azubi wurde 2015 freigesprochen
+74-koehler-elektrotechnik.txt	2026-12-21 15:45:52	koehler-elektrotechnik@onlinehome.de	Über 80 Jahre Knowhow, und wo es liegt
+75-mainstadt-maler.txt	2026-12-21 15:49:53	info@maler-wuerzburg.de	Zwei Malermeister in der Geschäftsführung

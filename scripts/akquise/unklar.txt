@@ -2,4 +2,8 @@
 # der Gesendet-Ordner. Diese Dateien werden NICHT automatisch wiederholt.
 # Nach der Pruefung: Zeile hier loeschen und, falls die Mail doch nicht raus
 # war, den Versand erneut starten.
-63-belschner.txt	2026-12-21 14:42:40	belschnermetall@aol.com	Zeitueberschreitung beim Abbruch, im Gesendet-Ordner pruefen (Betreff: Meisterbetrieb seit 1882)
+#
+# 2026-12-21 geprueft und aufgeloest: 63-belschner.txt war NICHT im
+# Gesendet-Ordner und auch nicht als Entwurf vorhanden. Der Sendebefehl lief in
+# die Drosselung, die Mail wurde nie abgeschickt. Sie gehoert damit wieder in
+# den normalen Versand. Keine offenen Faelle.

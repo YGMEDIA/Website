@@ -1,9 +1,10 @@
-# 2026-12-21 · Vertrieb: Versand der 72 Mails, von IONOS gedrosselt
+# 2026-12-21 · Vertrieb: Versand der 72 Mails, einmal gedrosselt, dann durch
 
 ## Was
 Die 72 versandfertigen Akquise-Mails gingen über Mail.app vom Rechner raus, aus dem Konto
-YG MEDIA mit `info@yg-media.de`. **59 sind zugestellt, bei Nummer 63 brach es ab**, 12
-stehen noch aus. Kein Datenverlust, keine Mail doppelt, Ursache geklärt.
+YG MEDIA mit `info@yg-media.de`. **Alle 72 sind zugestellt.** Der erste Lauf brach nach 59
+Mails ab, weil IONOS drosselte; der zweite Lauf mit deutlich längerer Pause brachte die
+restlichen 13 ohne einen einzigen Fehler durch.
 
 ## Warum nicht über eine Versand-API
 `yg-media.de` ist bei Resend gar nicht eingerichtet. Verifiziert sind dort nur
@@ -82,10 +83,43 @@ Systemprotokoll gab zur Drosselung nichts her. `lsof` auf Port 25 zeigte sie in 
 Zeile. Bei hängenden Netzwerkprogrammen lohnt der Blick auf die Verbindungen vor dem
 Blick ins Log.
 
+## Der zweite Lauf
+Nach dem Neustart von Mail.app durch Yasin: **13 Mails mit 180 bis 260 Sekunden Pause,
+alle durch, kein Fehler.** Das sind rund 0,27 Mails pro Minute gegenüber 1,5 im ersten
+Lauf, also fünf- bis sechsmal langsamer. Die SMTP-Verbindung stand durchgehend auf
+ESTABLISHED statt auf CLOSE_WAIT. Dauer für 13 Mails: knapp 50 Minuten.
+
+## Belschner: die Vorsicht hat sich gelohnt
+Nach dem Neustart war die Mail **weder im Gesendet-Ordner noch als Entwurf**. Der
+Sendebefehl lief genau in die Drosselung, die Mail wurde nie abgeschickt. Hätte das
+Skript die Zeitüberschreitung als Fehlschlag behandelt und stumpf wiederholt, wäre es
+Zufall gewesen, ob daraus eine doppelte Mail wird. So ging sie regulär als erste des
+zweiten Laufs raus.
+
+## Zwanzig Entwürfe, die keine waren
+Nach dem Neustart lagen 20 Akquise-Mails als Entwurf im Postfach, obwohl das Protokoll
+sie als gesendet führte. Nachgeprüft: **Jede davon steht zusätzlich im Gesendet-Ordner.**
+Mail.app hat beim erzwungenen Beenden Entwurfskopien angelegt. Die Empfänger haben ihre
+Mail bekommen, die Entwürfe sind Artefakte und können weg.
+
+## Abschlussprüfung je Empfänger
+Für jede der 72 Mails wurde einzeln gezählt, wie oft sie mit ihrem Betreff an ihren
+Empfänger im Gesendet-Ordner steht:
+
+| | |
+|---|---|
+| genau einmal zugestellt | 71 |
+| mehrfach abgelegt | 1 (Garten Lindner) |
+| nicht zugestellt | 0 |
+| nicht prüfbar | 0 |
+
+Bei **Garten Lindner** stehen zwei Einträge, **beide mit dem Zeitstempel 14:42:08**. Ein
+echter Zweitversand hätte 25 bis 55 Sekunden Abstand gehabt, das war ja die Pause. Es ist
+dieselbe Sendung, vom IMAP-Abgleich doppelt abgelegt. Der Betrieb hat eine Mail bekommen.
+
 ## Offen
-- Mail.app neu starten (macht Yasin, es ist sein Programm und kann Ungesehenes enthalten).
-- Danach: Belschner im Gesendet-Ordner prüfen und `unklar.txt` auflösen.
-- Die restlichen 12 Mails senden, sinnvollerweise am nächsten Morgen, wenn ein
-  Tageslimit zurückgesetzt ist.
-- Das tatsächliche Sendelimit des IONOS-Tarifs nachsehen, damit die Taktung nicht
-  wieder geschätzt werden muss.
+- Die 20 Entwurfs-Artefakte im Postfach aufräumen (nur nach Yasins Wort, es ist sein
+  Postfach).
+- Das tatsächliche Sendelimit des IONOS-Tarifs nachsehen, damit die Taktung beim nächsten
+  Mal nicht wieder geschätzt werden muss.
+- Antworten abwarten, bevor Prio B mit 359 Betrieben begonnen wird.
