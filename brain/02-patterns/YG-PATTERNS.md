@@ -56,6 +56,13 @@
 **Form:** scripts/verify.py — stdlib-only, Exit 0/1, prüft: DNA-Marker (Nav/Footer/Canvas/Cookie-Regeln) auf jeder Seite, Em-Dash-Scan (Title ausgenommen), hreflang-Trios der 7 Paare, Canonicals, Sitemap beidseitig (XML + Datei-Abgleich, noindex-Ausschluss), interne Links, JSON-LD-Validität, lang-Attribute, CNAME-Invariante.
 **Gesetze:** Teil E.
 
+## P-18 · Atomares-Schreiben-Pattern (seit 2026-12-21)
+**Wann:** Jedes Skript, das eine bestehende Datei des Brains oder der Liste neu schreibt, allen voran `brain/STATUS.md`, Protokolle und JSON-Zwischenstaende.
+**Warum:** Am 2026-12-21 hinterliess ein Abbruch mitten im Schreibvorgang zweimal eine abgeschnittene `STATUS.md` (134 statt 138 Zeilen: Eintraege 7, 6, 4 und das Kompakt-Archiv weg) und einmal ein 0-Byte-Protokoll. Beim ersten Mal sah es wie ein Fork-Artefakt aus, beim zweiten war das Muster eindeutig. Ein `open(p,"w")` kuerzt die Datei sofort auf null; bricht der Prozess vor dem Ende des Schreibens ab, ist der alte Inhalt weg und der neue unvollstaendig.
+**Form:** In eine temporaere Datei **im selben Verzeichnis** schreiben, `flush()` + `os.fsync()`, dann `os.replace(tmp, ziel)`. Das Umbenennen ist auf einem Dateisystem atomar, also ueberlebt bei einem Abbruch die alte Fassung unversehrt. Vorlage: `atomar_schreiben()` in `scripts/akquise/websites.py`.
+**Gegenprobe:** Nach dem Schreiben `git diff --numstat` lesen. Stehen dort geloeschte Zeilen, die niemand loeschen wollte, ist die Datei beschaedigt: Fassung aus `git show HEAD:<pfad>` holen, die neue Zeile dort einsetzen, nicht die kaputte Datei committen.
+**Gesetze:** Teil E.
+
 ## P-8 · GSC-Paket-Pattern
 **Wann:** Jede externe Datenlage (Search Console, GA4, Keyword-Planner).
 **Form:** Yasin liefert Screenshot/Export → Kernzahlen als datierte Notiz in `03-research/raw/gsc/` → Interpretation und Maßnahmen GETRENNT davon in STATUS bzw. als Loop-Items. Rohdaten werden nie überschrieben. Entscheidungen berufen sich auf die datierte Notiz, nie auf erinnerte Zahlen.
@@ -113,4 +120,4 @@
 - Ratgeber-Pattern (Block H — /website-kosten als Vorlage, formalisieren beim zweiten Ratgeber)
 - Kampagnen-Landing-Pattern (falls K1 eigene Varianten braucht)
 
-*YG Pattern-Katalog v1.8 · 2026-09-20 (P-13 Demo-Mandant, P-14 Web-Vitals, P-15 Produktseiten-Tiefe, P-16 Logo-Animation, ruht; v1.6: P-11 kurze Karten mit Subgrid, P-16 ohne filter; v1.7: P-16 ruht; v1.8: P-17 Bühne und Flow)*
+*YG Pattern-Katalog v1.9 · 2026-12-21 (v1.9: P-18 atomares Schreiben nach zwei abgeschnittenen STATUS-Dateien; v1.8: P-13 Demo-Mandant, P-14 Web-Vitals, P-15 Produktseiten-Tiefe, P-16 Logo-Animation, ruht; v1.6: P-11 kurze Karten mit Subgrid, P-16 ohne filter; v1.7: P-16 ruht; v1.8: P-17 Bühne und Flow)*
