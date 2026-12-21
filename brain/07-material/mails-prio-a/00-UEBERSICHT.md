@@ -1,12 +1,13 @@
 # Erste Mails an Prio-A-Betriebe (Stand 2026-12-21)
 
-Geprüft wurden bisher **110 Prio-A-Betriebe** aus `Handwerksbetriebe-Lauda-60km.xlsx`,
-in fünf Chargen. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail
-entstand. Ergebnis: **57 versandfertige Mails, 44 Betriebe raus, 9 zurückgestellt.**
+**Prio A ist vollständig abgearbeitet.** Geprüft wurden **136 Betriebe** aus
+`Handwerksbetriebe-Lauda-60km.xlsx`, in sechs Chargen, und damit alle 132 Prio-A-Betriebe
+ohne Dubletten. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail entstand.
+Ergebnis: **72 versandfertige Mails, 54 Betriebe raus, 10 zurückgestellt.**
 
-Vor dem Versand geprüft: Jede der 57 Empfängerdomains hat einen MX-Eintrag, nimmt also
+Vor dem Versand geprüft: Jede der 72 Empfängerdomains hat einen MX-Eintrag, nimmt also
 Mail an. Keine doppelte Betreffzeile, kein doppelter Empfänger. Jeder Ansprechpartner
-gegen das Impressum abgeglichen, sechs Mails gehen an eine Geschäftsführerin.
+gegen das Impressum abgeglichen, sieben Mails gehen an eine Geschäftsführerin.
 
 ## Versandfertig, Charge 1 (Rang 1 bis 16)
 
@@ -102,7 +103,27 @@ das auch ein Beauftragter sein. Der Hinweis steht auch im Kopf der Datei.
 | `59-feineis-bedachungen.txt` | Feineis Bedachungs-GmbH, Hettstadt | Monika Feineis | info@feineis-gmbh.de | 27,3 | Seit 2003 Innungs-Fachbetrieb für alles rund ums Dach |
 | `60-emt-elektromontage.txt` | EMT Elektromontage GmbH, Ochsenfurt | Jörg Brock | info@emt-elektromontage.de | 27,4 | 22 Mitarbeiter, zwei Geschäftsführer, dazu E-Mobilität |
 
-## Zurückgestellt: Betrieb passt, eine Angabe fehlt (9)
+## Versandfertig, Charge 6 (Rang 107 bis 132, letzte Prio-A-Charge)
+
+| Datei | Betrieb | Ansprechpartner | An | km | Aufhänger |
+|---|---|---|---|---|---|
+| `61-eyrich-spenglerei.txt` | Berthold Eyrich Spenglerei GmbH, Triefenstein | Felix Eyrich | info@spenglerei-eyrich.de | 27,5 | Spenglerei und Metalldacheindeckung, dazu Lohnkantungen für andere |
+| `62-garten-lindner.txt` | Garten Lindner GmbH, Ochsenfurt | Dietmar Lindner | info@garten-lindner.de | 27,5 | Baumkontrolle ist Verkehrssicherungspflicht mit Nachweisbedarf |
+| `63-belschner.txt` | Christoph Belschner GmbH, Ochsenfurt | Christoph Belschner | belschnermetall@aol.com | 28,4 | Meisterbetrieb seit 1882, also 143 Jahre |
+| `64-zimmerei-holzwurm.txt` | Zimmerei Holzwurm GmbH, Buchen | Sam Moe | Zimmerei@holzwurm-buchen.de | 28,4 | Seit 1999 Dach und Bau aus einer Hand |
+| `65-sperber-waermetechnik.txt` | Sperber Wärmetechnik GmbH, Ingelfingen | Max Mayer | info@sperber-heizung.de | 28,5 | Zwei Standorte in Langenburg und Künzelsau, seit 1995 |
+| `66-holzbau-dobslaff.txt` | Dobslaff GmbH Holzbau, Wertheim | Andrea Schindler | info@holzbau-dobslaff.de | 28,9 | Zimmerei und Schreinerei in einem, geteilte Geschäftsführung |
+| `67-renovierungsservice-schug.txt` | Renovierungsservice GmbH, Würzburg | Christian Schug | office@renovierungsservice-schug.de | 29,5 | Malerfachbetrieb seit 2001, Beratung vor Ort als Kern |
+| `68-weierich-haustechnik.txt` | Weierich Haustechnik GmbH & Co. KG, Lengfurt | Jürgen Weierich | weierich@t-online.de | 29,6 | Heizung, Sanitär, Klima, Lüftung und Elektro unter einem Dach |
+| `69-autoservice-fiolka.txt` | Auto-Service-GmbH W. Fiolka, Würzburg | Werner Fiolka | info@autoservice-fiolka.de | 29,8 | Kia-Spezialist, Markenwissen als Vorsprung, sucht Leute |
+| `70-elektro-meister.txt` | Elektro Meister e.K., Würzburg | Robert Krauss | info@elektro-meister-ek.de | 29,8 | Seit 1951, dazu Kundendienst für Braun, Jura und Saeco |
+| `71-stahlbau-sieber.txt` | Stahlbau Sieber GmbH, Seckach | Steffen Sieber | info@sieber-stahlbau.de | 29,9 | Maßgeschneiderter Stahlbau, jedes Stück neu entschieden |
+| `72-altmann-dinkel.txt` | Altmann & Dinkel GmbH, Hasloch | Werner Altmann | info@altmann-dinkel.de | 30 | Zwei Altmann im Betrieb, Übergabe läuft bereits |
+| `73-elektro-pfeiffer.txt` | Elektro Raimund Pfeiffer GmbH & Co. KG, Würzburg | Raimund Pfeiffer | info@elektropfeiffer.de | 30 | Schreibt selbst, dass der letzte Azubi 2015 freigesprochen wurde |
+| `74-koehler-elektrotechnik.txt` | Köhler Elektrotechnik GmbH, Würzburg | Manfred Köhler | koehler-elektrotechnik@onlinehome.de | 30 | Über 80 Jahre, Landesinnungsmeister, Mitarbeiter mit 30 Jahren |
+| `75-mainstadt-maler.txt` | Mainstadt Maler Würzburg GmbH, Zell a. Main | Patrick Steidle | info@maler-wuerzburg.de | 30 | Zwei Malermeister in der Leitung, dazu Schadensanierung |
+
+## Zurückgestellt: Betrieb passt, eine Angabe fehlt (10)
 
 Liegen in `zurueckgestellt-unklar/` mit Begründung: **Metallbau Konrad** (Größe
 widersprüchlich, 5 und 110 Mitarbeiter auf derselben Website) · **Scheder Ludwig**
@@ -115,7 +136,9 @@ Vorlagentext von 1a autoservice, nichts Eigenes) · **Autech Tesla Automation** 
 Mitarbeiter, also im Korridor, aber Industrieautomation statt Handwerk, braucht die
 eigene Fassung) · **Jörg Heizmann Bauunternehmung** (Brückenbau und Industriebau, also
 vermutlich über 50) · **Henn Bauunternehmung** (über 100 Jahre, dazu eigenes
-Transportbetonwerk und Gerätevermietung).
+Transportbetonwerk und Gerätevermietung) · **Marold** (Sanitätshaus und
+Orthopädietechnik, also Gesundheitshandwerk; die Liste führt den Betrieb unter Sanitär,
+weil die Rubrik Sanitär mit Sanitätshaus verwechselt).
 
 ## Raus, Gruppe 1: zu groß (8)
 
@@ -210,9 +233,10 @@ sie nicht führen, und deshalb bleibt der Website-Durchgang vor jeder Mail Pflic
 | 3 (Rang 39 bis 62) | 24 | 14 | 2 | 6 (plus 2 zurückgestellt) |
 | 4 (Rang 63 bis 86) | 24 | 9 | 2 | 9 (plus 3 zurückgestellt, 1 Dublette) |
 | 5 (Rang 87 bis 110) | 24 | 16 | 0 | 5 (plus 3 zurückgestellt) |
-| **gesamt** | **110** | **57** | **8** | **36 (plus 9 zurückgestellt, 1 Dublette)** |
+| 6 (Rang 107 bis 132) | 26 | 15 | 3 | 7 (plus 1 zurückgestellt) |
+| **gesamt** | **136** | **72** | **11** | **43 (plus 10 zurückgestellt, 1 Dublette)** |
 
-52 Prozent der geprüften Prio-A-Betriebe sind brauchbar. Die Quote schwankt stärker als
+53 Prozent der geprüften Prio-A-Betriebe sind brauchbar. Die Quote schwankt stärker als
 gedacht: Charge 1 brachte 6 von 16, Charge 3 dann 14 von 24, Charge 4 wieder nur 9 von
 24. Der Grund ist nicht die Entfernung allein, sondern wo Gewerbegebiete liegen. In
 Charge 4 saßen auffällig viele Industriebetriebe (Osterburken, Niederstetten,
@@ -225,9 +249,17 @@ anderen Seite: Hier lagen fast nur klassische Handwerksorte (Mulfingen, Uettinge
 Hettstadt, Ochsenfurt, Höpfingen), und entsprechend wenig fiel heraus. Zum ersten Mal
 war kein einziger Betrieb zu groß.
 
-Von den 132 Prio-A-Betrieben ohne Dubletten sind noch **22 ungeprüft**, daraus wären
-grob 10 weitere Mails zu erwarten. Danach ist Prio A abgearbeitet, und Prio B (359
-Betriebe, meist ohne Ansprechpartner) wäre der nächste Schritt.
+Charge 6 bestätigt das Muster ein drittes Mal. Sie reichte von 27,5 bis 30 km und lag
+damit am äußeren Rand, brachte aber 15 von 26. Die drei zu großen Betriebe lagen in
+Eibelstadt, Kreuzwertheim und Buchen, also wieder dort, wo Gewerbe sitzt, und die sieben
+Nicht-Handwerker waren durchweg Hersteller und Händler: Messtechnik, Sicherheitstechnik,
+Prüfsysteme, ein Ladekabel-Onlineshop, ein Baustoffhandel und zwei Autohäuser.
+
+**Prio A ist damit vollständig abgearbeitet.** Der nächste Schritt wäre Prio B mit 359
+Betrieben. Dort fehlt bei den meisten der Ansprechpartner, der Aufwand pro Mail liegt
+also höher. Davor sollten die Antworten auf die 72 fertigen Mails abgewartet werden:
+Daraus lässt sich ablesen, welche Aufhänger ziehen, bevor weitere 359 Betriebe
+durchgearbeitet werden.
 
 Welche Betriebe schon geprüft sind, steht in `scripts/akquise/geprueft.txt`. Die nächste
 Charge wählt darüber automatisch nur neue aus.
