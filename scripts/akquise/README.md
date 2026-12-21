@@ -6,12 +6,32 @@ und E-Mail, gefiltert nach Luftlinien-Umkreis.
 
 ## Ablauf
 
+### Liste bauen, einmal je Region
 ```
 python3 -I sammeln.py      # Verzeichnisseiten abrufen, JSON-LD parsen  -> roh.json
 python3 -I filtern.py      # Duplikate zusammenfassen, Umkreis, Ausschluesse -> gefiltert.json
 python3 -I impressum.py    # Website + Impressum je Kapitalgesellschaft -> Ansprechpartner, E-Mail
 <venv>/bin/python excel.py # Arbeitsmappe mit Liste, Legende, Auswertung
 ```
+
+### Liste bereinigen, nach jedem impressum.py-Lauf Pflicht
+```
+<venv>/bin/python reparieren.py   # Fremdkontakte und Parsing-Muell entfernen, Prio neu
+```
+Beim ersten Lauf gehoerten **109 der 469 Mailadressen nicht den Betrieben**, sondern
+ihren Website-Dienstleistern (Sellwerk 49x, Sutter Local Media 14x, Schluetersche 12x,
+TVG-Verlag 10x), deren Impressum auf der Betriebsseite mitsteht. Dazu 18 Adressen, die
+aus Google-Fonts-URLs und npm-Paketnamen geparst waren (`wght@100..900`,
+`splide@4.1.4`). Laeuft idempotent, also gefahrlos mehrfach.
+
+### Vor jeder Mail, je Betrieb
+```
+python3 websites.py ziele.json    # Website lesen, Signale ziehen, Warnzeichen melden
+```
+Liefert Mitarbeiterzahl, Gruendungsjahr, Generation, Ausbildung, Zertifikate und
+Warnzeichen (Niederlassung, weltweit, Franchise). Ersetzt keine Entscheidung, sondern
+liefert die Grundlage dafuer. Wer schon geprueft wurde, steht in `geprueft.txt`, eine
+Zeile je Betrieb; die naechste Charge waehlt darueber reproduzierbar nur neue aus.
 
 `excel.py` braucht openpyxl, das Homebrew-Python global sperrt (PEP 668):
 `python3 -m venv venv && venv/bin/pip install openpyxl`.
@@ -29,14 +49,27 @@ Region, `GEWERKE` auf die gesuchten Rubriken. In `filtern.py` die Umkreisgrenze
   Fahrstrecke.
 - **Ansprechpartner** werden nur fuer Kapitalgesellschaften erhoben: dort ist die
   Angabe im Impressum Pflicht. Trefferquote beim ersten Lauf 339 von 687.
-- **Mitarbeiterzahl steht in keiner Quelle.** Als Ersatz dient die Rechtsform:
-  GmbH und GmbH & Co. KG sprechen fuer Substanz, ein Name ohne Zusatz oft fuer einen
-  Einzelunternehmer. Das Zielprofil des Company Brain sind 5 bis 50 Beschaeftigte.
+- **Mitarbeiterzahl steht in keiner Quelle.** In der Liste dient die Rechtsform als
+  Ersatz: GmbH und GmbH & Co. KG sprechen fuer Substanz, ein Name ohne Zusatz oft fuer
+  einen Einzelunternehmer. Die echte Zahl steht nur dort, wo ein Betrieb sie selbst
+  nennt, also auf der eigenen Website: dafuer `websites.py`.
+- **Zielkorridor 8 bis 25 Beschaeftigte** (seit 2026-12-20, Begruendung in
+  `brain/07-material/mails-prio-a/00-UEBERSICHT.md`). Darunter fehlt der Leidensdruck,
+  darueber entscheidet nicht mehr einer allein.
+- **Eine Verzeichnisrubrik ist keine Qualifikation.** Unter "Heizung/Sanitaer" stand
+  eine Versicherungsagentur, unter "Elektro" ein Wildkamera-App-Anbieter und eine
+  Baeckerei mit 650 Mitarbeitern. Von 62 geprueften Prio-A-Betrieben waren 32
+  brauchbar, also gut die Haelfte.
 - Die Namen sind **maschinell aus Impressen gelesen**. Vor einer persoenlichen Anrede
   gegenpruefen: ein Impressum nennt manchmal den Webmaster statt des Chefs.
 
 ## Technische Fallstricke, die Zeit gekostet haben
 
+0. **gzip ohne Nachfrage.** Manche Server komprimieren, auch wenn der Client kein
+   `Accept-Encoding` sendet, und `urllib` dekomprimiert nicht von sich aus. Der Text
+   sieht dann wie kaputte Bytes aus, als waere die Website defekt. Loesung:
+   `Content-Encoding` auswerten, siehe `holen()` in `websites.py`. Das hat am
+   2026-12-21 beinahe zwei gute Meisterbetriebe aus der Liste geworfen.
 1. **Umlaute in URLs.** Die Detailseiten haben Umlaute im Pfad; `urllib` wirft dort
    `UnicodeEncodeError`, `curl` nicht. Loesung: `sicher()` in `impressum.py`
    prozent-kodiert den Pfad vor dem Abruf.

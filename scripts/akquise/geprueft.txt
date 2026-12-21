@@ -1,0 +1,73 @@
+# Bereits geprueft: Website aufgerufen, qualifiziert, Entscheidung gefallen.
+# Eine Zeile je Betrieb, so wie er in der Excel-Spalte "Betrieb" steht (Teilstring genuegt).
+# Damit waehlt die naechste Charge nur wirklich neue Betriebe aus.
+#
+# --- Charge 1 (2026-12-20), Rang 1 bis 16 ---
+FB Faul + Bethäuser
+Pilz Franz
+Richard Kablitz
+Exepd
+Esse-RS
+Boller-Bau
+Modernhunter
+Rösner Backstube
+Kuhn GmbH & Co. KG Sanitär
+AXA Generalvertretung
+Pfeuffer
+Clean Invest
+Ochmann
+Johann Stumpf
+Elektrotechnik Weiter
+Rudorfer
+# --- Charge 2 (2026-12-21), Rang 17 bis 38 ---
+Dürr Schreinerei
+Stelter Emil
+BBP Projekt
+Dietz Wärmetechnik
+PP-Performance
+RELIUS
+Elektro Frank
+Lurz GmbH
+Edelmann
+Kanal-Türpe
+INTACT Bad-Service
+pro SERVICE
+Benninger Bau
+Soldron
+Klumpf
+Fleischmann Elektrotechnik
+Josef Bauer
+Halbmann
+Deeg Karl
+Eckert Bauteam
+r + p Lackierung
+VD AluSysteme
+MR Service
+Haug + Singer
+Mönikheim
+KS Solar
+# --- Charge 3 (2026-12-21), Rang 39 bis 62 ---
+Elektro Hess
+Roland Maier
+IB METZGER
+Herbst GmbH
+Barta
+EMüller
+Link Helmut
+ELAN Müssig
+Qio GmbH
+sol-technics
+K + T world of cooling
+Elektra Rosenberg
+Johannes Ott
+Wertheimer Juwel
+Gartenservice Weber
+Martin Haustechnik
+RMS Metalwork
+Scheder Ludwig
+Dostmann
+Goldschmitt
+Wolfarth
+Greulich
+Metallbau Konrad
+Pfeil GmbH

@@ -1,8 +1,8 @@
 # Erste Mails an Prio-A-Betriebe (Stand 2026-12-20)
 
-Geprüft wurden bisher **38 Prio-A-Betriebe** aus `Handwerksbetriebe-Lauda-60km.xlsx`,
-in zwei Chargen. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail
-entstand. Ergebnis: **18 versandfertige Mails, 20 Betriebe raus.**
+Geprüft wurden bisher **62 Prio-A-Betriebe** aus `Handwerksbetriebe-Lauda-60km.xlsx`,
+in drei Chargen. Jede Website wurde aufgerufen und ausgewertet, bevor eine Mail
+entstand. Ergebnis: **32 versandfertige Mails, 27 Betriebe raus, 3 zurückgestellt.**
 
 ## Versandfertig, Charge 1 (Rang 1 bis 16)
 
@@ -40,7 +40,37 @@ schreiben die Zahl meist hin.
 Alle 18 Betreffzeilen sind untereinander verschieden, damit zwei Betriebe am selben Ort
 nicht dieselbe Mail bekommen.
 
-## Raus, Gruppe 1: zu groß (4)
+## Versandfertig, Charge 3 (Rang 39 bis 62)
+
+| Datei | Betrieb | Ansprechpartner | An | km | Aufhänger |
+|---|---|---|---|---|---|
+| 22 | Elektro Hess GmbH & Co. KG | Uwe Hess | info@elektro-hess.com | 16,6 | seit 1959, dritte Generation, sechs Techniken von Antenne bis E-Check |
+| 23 | Malerbetrieb Roland Maier | Roland Maier | info@maler-roland-maier.de | 16,7 | seit 1926, vierte Generation, sechs Leistungsfelder |
+| 24 | Herbst GmbH Malerbetrieb | Martin Wojdowski | info@herbstgmbh.com | 17,0 | seit 2002 in Hardheim, im Laufen gewachsen |
+| 25 | Barta GmbH Sanitär Heizung Lüftung | Heiko Barta | info@barta-online.de | 17,2 | Meisterbetrieb seit 1981, bis hin zu Staubsauganlagen |
+| 26 | EMüller Hoch- und Tiefbau GmbH | siehe Warnung | info@emueller-bau.de | 17,5 | über 80 Jahre Bauakten |
+| 27 | Link Helmut GmbH | Daniel Link | info@heizung-sanitaer-link.de | 17,7 | Anlagenwissen steckt in Köpfen und Ordnern |
+| 28 | ELAN Müssig GmbH | Holger Weis | info@elan-muessig.de | 17,9 | kündigt die Firmenübernahme 2027 selbst an |
+| 29 | Johannes Ott GmbH Dach Wand Abdichtungen | Johannes Ott | info@ott-dach.de | 20,5 | fünfte Generation, Flachdach und Dachbegrünung |
+| 30 | Bauprojekt Wertheimer Juwel GmbH | Alexander Obert | info@wertheimerjuwel.de | 21,0 | Malerbetrieb trotz des Bauträger-Namens |
+| 31 | Gartenservice Weber OHG | Dieter Weber | info@gartenservice-weber.de | 21,5 | Meisterbetrieb, Saison bestimmt alles |
+| 32 | Martin Haustechnik GmbH & Co. KG | Dirk Martin | info@martin-haustechnik-kg.de | 21,5 | Meisterbetrieb seit 1988, fünf Felder mit Förderlogik |
+| 33 | Maler Goldschmitt GmbH | Marco Goldschmitt | info@maler-goldschmitt.de | 22,1 | 145 Jahre, fünfte Generation, stellt die Zahlen selbst heraus |
+| 34 | Greulich GmbH, ehemals Ackermann | Harald Greulich | kontakt@greulich-haustechnik.de | 22,5 | Übernahme in der Geschichte, fünf Gewerke |
+| 35 | Pfeil GmbH | Sebastian Busch | info@pfeil-gmbh.de | 22,9 | Kundendienst als eigenes Standbein |
+
+**Vor dem Versand von Mail 26 klären:** Der Ansprechpartner "Dr. Maximilian Hollerbach"
+stammt aus dem Impressum und passt nicht zum Firmennamen. Bei einem Bauunternehmen kann
+das auch ein Beauftragter sein. Der Hinweis steht auch im Kopf der Datei.
+
+## Zurückgestellt: Betrieb passt, eine Angabe fehlt (3)
+
+Liegen in `zurueckgestellt-unklar/` mit Begründung: **Metallbau Konrad** (Größe
+widersprüchlich, 5 und 110 Mitarbeiter auf derselben Website) · **Scheder Ludwig**
+(Website nur Baustellenseite, Ansprechpartner unklar, aber Stuck als seltenes Gewerk
+interessant) · **IB Metzger** (Ingenieurbüro, bräuchte eine eigene Fassung).
+
+## Raus, Gruppe 1: zu groß (6)
 
 | Betrieb | belegte Größe | Stand |
 |---|---|---|
@@ -48,8 +78,10 @@ nicht dieselbe Mail bekommen.
 | Boller-Bau GmbH | 56 Mitarbeiter | Mail fertig, in `zurueckgestellt-zu-gross/` |
 | Esse-RS GmbH Regalsysteme | 35 Mann | Mail fertig, in `zurueckgestellt-zu-gross/` |
 | Lurz GmbH (SHK, 9,0 km) | rund 40 Mitarbeiter | keine Mail geschrieben |
+| Elektra Rosenberg GmbH (Elektro, 20,5 km) | ca. 55 Mitarbeiter, mehrere Standorte | keine Mail geschrieben |
+| Metallbau Konrad (Metall, 22,7 km) | unklar, siehe Zurückgestellt | keine Mail geschrieben |
 
-## Raus, Gruppe 2: kein Handwerksbetrieb (16)
+## Raus, Gruppe 2: kein Handwerksbetrieb (21)
 
 Standen in der Excel als Prio A. Die Branchenrubriken der Verzeichnisse sind an
 dieser Stelle unzuverlässig.
@@ -72,6 +104,12 @@ dieser Stelle unzuverlässig.
 | INTACT Bad-Service GmbH | Heizung/Sanitär | Franchise-Zentrale mit Partnerbetrieben |
 | BBP Projekt GmbH | Bau | Generalunternehmen, Bauträger ohne eigene Ausführung |
 | VD AluSysteme Dietrich GmbH | Bau | Hersteller von Terrassenüberdachungen |
+| Qio GmbH Niederlassung Mitte | Heizung/Sanitär | Vermietung mobiler Heizzentralen, Kette mit 0800-Nummer |
+| sol-technics-solutions GmbH | Elektro | Photovoltaik-Sachverständige, 2 bis 5 Mitarbeiter |
+| K + T world of cooling systems GmbH | Heizung/Sanitär | Kältetechnik, weltweit tätig |
+| RMS Metalwork GmbH | Metall | Motorrad-Koffersysteme und Motorsportteile mit Shop |
+| Dostmann GmbH | Elektro | TFA Dostmann, Hersteller von Messgeräten |
+| Friedrich Wolfarth GmbH & Co. KG | Heizung/Sanitär | WOLFA, Hersteller von Lichtschacht- und Stahlbauelementen |
 
 Kablitz und Exepd sind Grenzfälle: echte Betriebe in Lauda-Königshofen, denen ein
 Company Brain nützen könnte. Sie bekommen nur keine Handwerker-Mail, weil
@@ -111,11 +149,16 @@ sie nicht führen, und deshalb bleibt der Website-Durchgang vor jeder Mail Pflic
 |---|---|---|---|---|
 | 1 (Rang 1 bis 16) | 16 | 6 | 3 | 7 |
 | 2 (Rang 17 bis 38) | 22 | 12 | 1 | 9 |
-| **gesamt** | **38** | **18** | **4** | **16** |
+| 3 (Rang 39 bis 62) | 24 | 14 | 2 | 6 (plus 2 zurückgestellt) |
+| **gesamt** | **62** | **32** | **6** | **21 (plus 3 zurückgestellt)** |
 
-47 Prozent der geprüften Prio-A-Betriebe sind brauchbar. Von den 140 Prio-A-Betrieben
-(nach Reparatur und Dublettenabgleich) sind damit noch rund 102 ungeprüft, daraus wären
-grob 48 weitere Mails zu erwarten.
+52 Prozent der geprüften Prio-A-Betriebe sind brauchbar, und die Quote steigt mit der
+Entfernung: In Charge 3 waren 14 von 24 brauchbar. Von den 140 Prio-A-Betrieben (nach
+Reparatur und Dublettenabgleich) sind noch **78 ungeprüft**, daraus wären grob 40
+weitere Mails zu erwarten.
+
+Welche Betriebe schon geprüft sind, steht in `scripts/akquise/geprueft.txt`. Die nächste
+Charge wählt darüber automatisch nur neue aus.
 
 ## Unterschied zur Muster-Mail
 
