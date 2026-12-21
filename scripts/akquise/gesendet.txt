@@ -1,0 +1,60 @@
+# Gesendete Akquise-Mails. Datei	Zeitpunkt	Empfaenger	Betreff
+02-franz-pilz.txt	2026-12-21 14:03:44	info@franz-pilz.de	Wenn der Senior in Rente geht, geht das Wissen mit
+04-kuhn-gas-wasser-heizung.txt	2026-12-21 14:04:36	info@fa-juergen-kuhn.de	Ihre Azubis fragen dieselben Dinge immer wieder
+05-pfeuffer.txt	2026-12-21 14:05:03	info@pfeuffer-gmbh.de	Was die historischen Baustoffe im Lager wirklich wert sind
+06-johann-stumpf.txt	2026-12-21 14:05:42	info@johann-stumpf-gmbh.de	Was hat der Auftrag letztes Jahr wirklich gekostet?
+07-elektrotechnik-weiter.txt	2026-12-21 14:06:08	info@et-kw.de	Ihre Prüfprotokolle wissen mehr als Ihre Angebote
+08-rudorfer-dach.txt	2026-12-21 14:06:34	email@dach-rudorfer.de	Wenn jemand ausfällt, fehlt mehr als eine Arbeitskraft
+10-duerr-schreinerei.txt	2026-12-21 14:07:20	info@duerr-t.de	Was hat die Lohnarbeit letztes Jahr wirklich eingebracht?
+11-stelter.txt	2026-12-21 14:07:59	info@emil-stelter-gmbh.de	Sieben Leistungsfelder, ein Terminkalender
+12-elektro-frank.txt	2026-12-21 14:08:25	info@elektro-service-frank.de	Keine bösen Überraschungen, auch nach drei Jahren
+13-benninger-bau.txt	2026-12-21 14:08:53	info@benninger-bau.de	Zwanzig Jahre gewachsen, und die Abläufe im Kopf
+14-klumpf.txt	2026-12-21 14:09:26	firma@klumpf-farben.de	Förderlage beim Dämmen ändert sich, Ihre Erfahrungswerte nicht
+15-josef-bauer.txt	2026-12-21 14:10:12	info@josef-bauer-gmbh.de	Zwei Gewerke, eine Baustelle, ein Nachweis
+16-halbmann-zimmerei.txt	2026-12-21 14:10:56	info@zimmereihalbmann.de	Das Wissen Ihrer Zimmerei steht nirgends geschrieben
+17-deeg-bau.txt	2026-12-21 14:11:25	info@deegbau.de	Über jeden Schritt informieren, ohne jedes Mal nachzufragen
+18-eckert-bauteam.txt	2026-12-21 14:12:20	info@eckert-bauteam.de	Von der Planung bis zum Ausbauhaus, und zurück zur Kalkulation
+19-rp-lackierung.txt	2026-12-21 14:13:11	info@rp-lackierung.de	Sechs Leute, und die Versicherung fragt nach Details von vorletztem Jahr
+20-haug-singer.txt	2026-12-21 14:13:57	info@haug-singer.de	Vierzig Jahre Anlagen beim Kunden, und wer weiß noch welche
+21-moenikheim.txt	2026-12-21 14:14:30	info@fm-energiezentrum.de	Sieben Techniken, und bei jeder ändert sich die Förderung
+22-elektro-hess.txt	2026-12-21 14:15:00	info@elektro-hess.com	Sechs Techniken unter einem Dach, von Antenne bis Wallbox
+23-roland-maier.txt	2026-12-21 14:15:49	info@maler-roland-maier.de	Hundert Jahre Erfahrung, und nichts davon steht geschrieben
+24-herbst-maler.txt	2026-12-21 14:16:43	info@herbstgmbh.com	Was hat der Auftrag im Frühjahr wirklich gekostet?
+25-barta.txt	2026-12-21 14:17:18	info@barta-online.de	Wartung, Förderung, Staubsauganlage: drei Gedächtnisse
+26-emueller-bau.txt	2026-12-21 14:18:12	info@emueller-bau.de	Achtzig Jahre Bauakten, und die Frage von gestern
+27-helmut-link.txt	2026-12-21 14:18:43	info@heizung-sanitaer-link.de	Ihre Anlagen beim Kunden wissen mehr als Ihre Unterlagen
+28-elan-muessig.txt	2026-12-21 14:19:30	info@elan-muessig.de	Vor einer Übernahme ist der beste Zeitpunkt, alles aufzuschreiben
+29-johannes-ott.txt	2026-12-21 14:20:19	info@ott-dach.de	Fünf Generationen Dachwissen, und keine Datei dazu
+30-wertheimer-juwel.txt	2026-12-21 14:21:11	info@wertheimerjuwel.de	Was hat das Objekt im Sommer wirklich gekostet?
+31-gartenservice-weber.txt	2026-12-21 14:21:51	info@gartenservice-weber.de	Die Saison plant sich nicht von allein
+32-martin-haustechnik.txt	2026-12-21 14:22:38	info@martin-haustechnik-kg.de	Förderung, Wartung, Photovoltaik: drei Gedächtnisse
+33-maler-goldschmitt.txt	2026-12-21 14:23:18	info@maler-goldschmitt.de	145 Jahre, fünf Generationen, und das Wissen in Köpfen
+34-greulich.txt	2026-12-21 14:23:46	kontakt@greulich-haustechnik.de	Aus Ackermann wurde Greulich, und das Wissen davor?
+35-pfeil.txt	2026-12-21 14:24:12	info@pfeil-gmbh.de	Der Kundendienst weiß es, aber nur solange er da ist
+36-mueller-wintergaerten.txt	2026-12-21 14:24:54	info@beschattungstechnik-mueller.de	Dreißig Jahre Wintergärten, und jedes Maß ein Einzelstück
+37-tf-elektrotechnik.txt	2026-12-21 14:25:50	info@tf-elektrotechnik.com	Zwei Standorte, und an beiden derselbe Wissensstand?
+38-kappes.txt	2026-12-21 14:26:17	info@kappes-landtechnik.de	Landtechnik und Sanitär unter einem Dach, zwei Standorte
+39-miko-service.txt	2026-12-21 14:27:01	mail@miko-service.de	PKW, LKW und Nutzfahrzeuge: drei Welten in einer Werkstatt
+40-englert-fensterbau.txt	2026-12-21 14:27:47	info@englert-fensterbau.de	Seit 1889 im Glaserhandwerk, fünfte Generation
+41-dod-maler.txt	2026-12-21 14:28:39	info@maler-dod.de	Zwölf Leute, vierte Generation, und Restaurierungswissen
+42-podgorelec.txt	2026-12-21 14:29:29	email@karosserie-podgorelec.de	Zehn Leute, und die Azubis bleiben
+43-elektro-munz.txt	2026-12-21 14:30:00	kontakt@elektro-munz.de	Installation, Photovoltaik und Hausgeräte: dreimal anderes Wissen
+44-fischer-dach.txt	2026-12-21 14:30:57	info@fischerdach.de	Flachdach, Steildach, Gründach und Spenglerei
+45-naser.txt	2026-12-21 14:31:30	info@naser-klarer-fall.de	Seit 1896, fünfte Generation, und zwei Geschäftsfelder
+46-mayer-dachdecker.txt	2026-12-21 14:32:02	info@mayer-dachdecker.de	Feste Kollegen, und das Wissen in ihren Köpfen
+47-schreinerei-ambiente.txt	2026-12-21 14:32:43	info@schreinerei-ambiente.de	Outdoor-Küchen und Massivholz: jedes Stück ein Unikat
+48-schaeffner-zenkert.txt	2026-12-21 14:33:35	info@schaeffner-zenkert.de	1811 war Lorenz Schäffner Maurermeister in Mulfingen
+49-mueller-grimm.txt	2026-12-21 14:34:28	info@muellergrimm.de	Fünfzehn Leute, fünf Standbeine, ein Betrieb
+50-huber-schreinerei.txt	2026-12-21 14:34:56	kontakt@schreinermeister-huber.de	In einigen Jahren steht die vierte Generation an
+51-igersheim-heller.txt	2026-12-21 14:35:29	info@igersheim-heller.de	Kirchen und Denkmalpflege: Wissen, das nirgends steht
+52-roofenergie.txt	2026-12-21 14:35:58	kontakt@roofenergie.de	Jede Anlage anders parametriert
+53-dell-striffler.txt	2026-12-21 14:36:33	zimmerei@dell-striffler.de	Seit 1933 Zimmerarbeiten, und Restaurierung dazu
+54-widmann-barth.txt	2026-12-21 14:37:05	info@getifix-wb.de	Achthundert Sanierungen, und jede war ein Sonderfall
+55-holzbau-juks.txt	2026-12-21 14:37:35	p.juks@holzbau-juks.de	Dreißig Jahre Holzbau, von der Planung bis zur Bauleitung
+56-vollhardt-weis.txt	2026-12-21 14:38:16	info@vollhardt-weis.de	Bad, Heizung, Klima und Elektro unter einem Dach
+57-ihw-buchen.txt	2026-12-21 14:38:54	ihw-buchen@web.de	Vier Heizarten, Sanitär und Blechnerei
+58-karl-bohn.txt	2026-12-21 14:39:47	info@karl-bohn-gmbh.de	Seit 2006 in zweiter Generation
+59-feineis-bedachungen.txt	2026-12-21 14:40:24	info@feineis-gmbh.de	Alles rund ums Dach, seit 2003
+60-emt-elektromontage.txt	2026-12-21 14:40:57	info@emt-elektromontage.de	Zweiundzwanzig Leute, zwei Geschäftsführer, ein Wissensstand
+61-eyrich-spenglerei.txt	2026-12-21 14:41:29	info@spenglerei-eyrich.de	Spenglerei ist ein seltenes Gewerk geworden
+62-garten-lindner.txt	2026-12-21 14:42:08	info@garten-lindner.de	Baumkontrolle ist Dokumentationspflicht

@@ -69,10 +69,15 @@ end tell'''.format(betreff=as_escape(betreff), text=as_escape(text),
 
 
 def schon_gesendet():
-    if not os.path.exists(PROTOKOLL):
-        return set()
-    return set(l.split("\t")[0] for l in io.open(PROTOKOLL, encoding="utf-8")
-               if l.strip() and not l.startswith("#"))
+    """Gesendete und unklare Faelle. Unklare werden nicht blind wiederholt."""
+    namen = set()
+    for datei in (PROTOKOLL, os.path.join(HIER, "unklar.txt")):
+        if not os.path.exists(datei):
+            continue
+        for l in io.open(datei, encoding="utf-8"):
+            if l.strip() and not l.startswith("#"):
+                namen.add(l.split("\t")[0])
+    return namen
 
 
 def vermerken(datei, an, betreff):
@@ -91,8 +96,10 @@ def main():
     p.add_argument("--alle", action="store_true", help="alles noch nicht Gesendete")
     p.add_argument("--von", type=int, default=0)
     p.add_argument("--bis", type=int, default=99)
-    p.add_argument("--pause", type=int, nargs=2, default=(25, 55),
+    p.add_argument("--pause", type=int, nargs=2, default=(180, 260),
                    help="zufaellige Pause zwischen zwei Mails, in Sekunden")
+    p.add_argument("--grenze", type=int, default=40,
+                   help="hoechstens so viele Mails pro Lauf, gegen Provider-Drosselung")
     a = p.parse_args()
 
     dateien = sorted(glob.glob(os.path.join(MAILS, "[0-9][0-9]-*.txt")))
@@ -124,6 +131,10 @@ def main():
             continue
         todo.append(d)
 
+    if len(todo) > a.grenze:
+        print("%d Mails offen, dieser Lauf nimmt die ersten %d (Grenze gegen Drosselung)"
+              % (len(todo), a.grenze))
+        todo = todo[:a.grenze]
     print("%d Mails zu senden (%d bereits gesendet, werden uebersprungen)" % (len(todo), len(fertig)))
     # Erst alles einlesen und pruefen, dann senden. Ein Formatfehler soll
     # auffallen, bevor die erste Mail raus ist.
@@ -148,8 +159,19 @@ def main():
         try:
             senden(an, betreff, text)
         except Exception as e:
-            print("  FEHLER bei %s: %s" % (name, e))
-            print("  Abbruch. %d von %d gesendet." % (i - 1, len(geprueft)))
+            unklar = "timed out" in str(e) or "-1712" in str(e)
+            print("  FEHLER bei %s: %s" % (name, str(e)[:160]))
+            if unklar:
+                # Mail.app hat nicht geantwortet. Ob die Mail raus ist, weiss nur
+                # der Gesendet-Ordner. Als unklar vermerken, damit kein zweiter
+                # Lauf sie blind noch einmal verschickt.
+                with io.open(os.path.join(HIER, "unklar.txt"), "a", encoding="utf-8") as f:
+                    f.write(u"%s\t%s\t%s\tZeitueberschreitung, im Gesendet-Ordner pruefen\n"
+                            % (name, datetime.now().strftime("%Y-%m-%d %H:%M:%S"), an))
+                print("  -> als unklar vermerkt in unklar.txt, bitte im Gesendet-Ordner pruefen")
+                print("  Wahrscheinliche Ursache: der Mailserver hat gedrosselt.")
+                print("  Mail.app einmal neu starten, dann diesen Aufruf wiederholen.")
+            print("  Abbruch. %d von %d in diesem Lauf gesendet." % (i - 1, len(geprueft)))
             return 1
         vermerken(name, an, betreff)
         print("  %2d/%d  %-32s -> %s" % (i, len(geprueft), name, an), flush=True)

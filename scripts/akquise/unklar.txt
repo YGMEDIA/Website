@@ -1,0 +1,5 @@
+# Mails, bei denen Mail.app nicht geantwortet hat. Ob sie raus sind, weiss nur
+# der Gesendet-Ordner. Diese Dateien werden NICHT automatisch wiederholt.
+# Nach der Pruefung: Zeile hier loeschen und, falls die Mail doch nicht raus
+# war, den Versand erneut starten.
+63-belschner.txt	2026-12-21 14:42:40	belschnermetall@aol.com	Zeitueberschreitung beim Abbruch, im Gesendet-Ordner pruefen (Betreff: Meisterbetrieb seit 1882)
