@@ -2,7 +2,7 @@
 
 ## Was
 Die 72 versandfertigen Akquise-Mails gingen über Mail.app vom Rechner raus, aus dem Konto
-YG MEDIA mit `info@yg-media.de`. **Alle 72 sind zugestellt.** Der erste Lauf brach nach 59
+YG MEDIA mit `info@yg-media.de`. **Alle 72 sind versendet.** Der erste Lauf brach nach 59
 Mails ab, weil IONOS drosselte; der zweite Lauf mit deutlich längerer Pause brachte die
 restlichen 13 ohne einen einzigen Fehler durch.
 
@@ -108,14 +108,19 @@ Empfänger im Gesendet-Ordner steht:
 
 | | |
 |---|---|
-| genau einmal zugestellt | 71 |
+| genau einmal versendet | 71 |
 | mehrfach abgelegt | 1 (Garten Lindner) |
-| nicht zugestellt | 0 |
+| nicht versendet | 0 |
 | nicht prüfbar | 0 |
 
 Bei **Garten Lindner** stehen zwei Einträge, **beide mit dem Zeitstempel 14:42:08**. Ein
 echter Zweitversand hätte 25 bis 55 Sekunden Abstand gehabt, das war ja die Pause. Es ist
 dieselbe Sendung, vom IMAP-Abgleich doppelt abgelegt. Der Betrieb hat eine Mail bekommen.
+
+**Korrektur vom 2026-12-22:** Hier stand zuerst „zugestellt“. Das war zu viel behauptet, denn der
+Gesendet-Ordner belegt nur den Versand. Nachgeprüft in Posteingang und Spam-Ordner: Eine Mail (Nr. 27)
+kam als unzustellbar zurück, bei den anderen 71 gibt es keinen Rückläufer. Gelernt: Zustellung erst
+melden, wenn die Rückläufer geprüft sind.
 
 ## Offen
 - Die 20 Entwurfs-Artefakte im Postfach aufräumen (nur nach Yasins Wort, es ist sein
