@@ -7,3 +7,5 @@
 **Gelernt:** Neue eigenständige noindex-Seiten müssen in `INTERNAL_PAGES` stehen, sonst prüft verify.py sie nicht.
 
 **Nachtrag 23.12.2026:** Folie 07 „Proof of Concept 2026“ mit Zahlen vom 23.12. (Google, Meta, Shop, Partnervideo) aktualisiert, Datei erneut übernommen, verify.py grün.
+
+**Nachtrag 23.12.2026 (2):** Folie 07: Google-Umsatz auf 18 Verkäufe mit 30.386 € ergänzt (Zuordnung Yasin), Datei erneut übernommen, verify.py grün. Der Deploy davor scheiterte einmal an GitHub (Artefakt nicht gefunden), ein erneuter Lauf half.
