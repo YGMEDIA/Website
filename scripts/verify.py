@@ -42,7 +42,8 @@ LEGAL_PAGES = [
 #                         Web-Upload zurueckgekommen (Investmentangebot).
 #   company-brain.html    Verkaufsunterlage Company Brain (2026-12-10). Wird als Link an Kunden
 #                         verschickt, daher noindex statt Sitemap: kein eigenes Ziel-Keyword (§C1).
-INTERNAL_PAGES = ["felgen-brillant.html", "company-brain.html"]
+#   pitch-deck-bank.html  Bank-Fassung des Pitch Decks Felgen Brillant (2026-12-23), noindex, nur per Link.
+INTERNAL_PAGES = ["felgen-brillant.html", "pitch-deck-bank.html", "company-brain.html"]
 # Kunden-Preview-Seiten: eigenstaendige Kundendesigns, kein YG-Copy — Pruefumfang nur noindex + lang (§A1-Scope, §C2).
 # Automatisch per Muster index_*.html erfasst (Yasin laedt Previews per Web-Upload hoch).
 PREVIEW_PAGES = sorted(
