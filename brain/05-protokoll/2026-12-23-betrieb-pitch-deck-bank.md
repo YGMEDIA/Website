@@ -5,3 +5,5 @@
 **Warum so:** Auftrag Yasin 23.12.2026: zweite Variante für die Bank, Investor und Anteile raus, nur Kredit, Investitionssumme bleibt. Eigene Datei, damit beide Links nebeneinander gelten. noindex, nicht in der Sitemap, wie bei der Investor-Fassung.
 **Verify:** `python3 scripts/verify.py` grün. Im Browser geprüft: 23 Folien, am Handy kein Überlauf, Konsole ohne Fehler.
 **Gelernt:** Neue eigenständige noindex-Seiten müssen in `INTERNAL_PAGES` stehen, sonst prüft verify.py sie nicht.
+
+**Nachtrag 23.12.2026:** Folie 07 „Proof of Concept 2026“ mit Zahlen vom 23.12. (Google, Meta, Shop, Partnervideo) aktualisiert, Datei erneut übernommen, verify.py grün.
