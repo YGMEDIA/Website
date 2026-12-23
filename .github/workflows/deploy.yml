@@ -22,7 +22,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment2.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -43,5 +43,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # GitHub findet das Artefakt manchmal erst Sekunden nach dem Upload ("Found 0 artifact(s)").
+      # Deshalb: scheitert Versuch 1, 30 Sekunden warten und einmal wiederholen. Scheitert auch
+      # Versuch 2, wird der Lauf rot (2026-12-23, Freigabe Yasin).
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Warten vor zweitem Versuch
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment2
+        name: Zweiter Versuch
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
